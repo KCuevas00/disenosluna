@@ -2371,49 +2371,6 @@ details[open] .faq-question::after {
    QR ADD-ON PROMO, VALUE HIGHLIGHTS, & FACEBOOK REVIEWS
    ══════════════════════════════════════════════════════════════ */
 
-/* Mobile Quick-Jump Strip */
-.mobile-quick-nav {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 8px 16px;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: none;
-  background: rgba(255, 255, 255, 0.96);
-  border-bottom: 1px solid rgba(248, 202, 213, 0.45);
-}
-
-.mobile-quick-nav::-webkit-scrollbar {
-  display: none;
-}
-
-@media (min-width: 860px) {
-  .mobile-quick-nav {
-    display: none;
-  }
-}
-
-.mqn-pill {
-  flex-shrink: 0;
-  padding: 6px 13px;
-  border-radius: 999px;
-  font-size: 0.78rem;
-  font-weight: 700;
-  color: #3a3532;
-  background: #fff8fa;
-  border: 1px solid #f5d0da;
-  text-decoration: none;
-  transition: all 0.16s ease;
-}
-
-.mqn-pill:hover,
-.mqn-pill:active {
-  background: #f7a8be;
-  color: #111111;
-  border-color: #f49bb3;
-}
-
 /* Clickable Hero Phone Frame Link */
 .phone-frame-link {
   display: block;
