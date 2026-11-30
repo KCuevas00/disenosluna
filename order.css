@@ -413,7 +413,8 @@
 }
 
 .input-styled.has-error,
-.select-styled.has-error {
+.select-styled.has-error,
+.textarea-styled.has-error {
   border-color: #c43b3b !important;
   background: #fff8f8;
 }
@@ -946,8 +947,11 @@
   color: #7d7770;
 }
 
-.dynamic-feature-block.is-locked {
-  opacity: 0.65;
+.dynamic-feature-block.is-locked input,
+.dynamic-feature-block.is-locked select,
+.dynamic-feature-block.is-locked textarea,
+.dynamic-feature-block.is-locked .field-hint {
+  opacity: 0.72;
 }
 
 .dynamic-feature-block.is-locked input,
@@ -1633,4 +1637,521 @@
 
 .order-footer-dot {
   color: #94a3b8;
+}
+
+.order-footer-credit {
+  margin-top: 10px;
+  font-size: 0.78rem;
+  color: #64748b;
+}
+
+.order-footer-credit a {
+  color: #b83258;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.order-footer-credit a:hover {
+  color: #8c2543;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   STREAMLINED FORM UX: DRAFT BAR, ADD-ON, CHIPS & STEP 3 RECORD
+   ══════════════════════════════════════════════════════════════ */
+
+/* Draft Auto-Save Status Bar */
+.draft-status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 16px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #166534;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.draft-status-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.draft-actions {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-resume-step2 {
+  background: #166534;
+  color: #ffffff;
+  border: 1px solid #166534;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.18s ease;
+}
+
+.btn-resume-step2:hover {
+  background: #14532d;
+  border-color: #14532d;
+}
+
+.feature-badge-group {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-inline-upgrade {
+  background: #b83258;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 4px 11px;
+  font-size: 0.73rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.16s ease;
+  pointer-events: auto !important;
+}
+
+.btn-inline-upgrade:hover {
+  background: #962545;
+  transform: translateY(-1px);
+}
+
+.dynamic-feature-block.is-locked .feature-label-row {
+  opacity: 1;
+}
+
+.btn-clear-draft {
+  background: #ffffff;
+  color: #166534;
+  border: 1px solid #86efac;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.18s ease;
+}
+
+.btn-clear-draft:hover {
+  background: #dcfce7;
+  border-color: #4ade80;
+}
+
+/* Optional QR Table Cards Add-On */
+.addon-option-card {
+  margin-top: 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: 14px;
+  border: 1.5px solid var(--wedding-card-border);
+  background: #fffafb;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.addon-option-card:hover {
+  border-color: #f7a8be;
+  background: #fff5f8;
+}
+
+.addon-option-card.is-selected {
+  border-color: #b83258;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(184, 50, 88, 0.12);
+}
+
+.addon-checkbox {
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  accent-color: #b83258;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.addon-content {
+  flex: 1;
+}
+
+.addon-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.addon-title {
+  font-size: 0.94rem;
+  font-weight: 800;
+  color: #242220;
+}
+
+.addon-price-pill {
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #fff0f4;
+  color: #b83258;
+  border: 1px solid #f8cad5;
+}
+
+.addon-desc {
+  font-size: 0.82rem;
+  color: #615c56;
+  line-height: 1.45;
+  margin: 0;
+}
+
+/* Step 2 Help Bar */
+.step2-help-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  background: #fff8fa;
+  border: 1px dashed #f49bb3;
+  font-size: 0.84rem;
+  color: #554f4b;
+}
+
+.step2-help-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-save-progress {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #ffffff;
+  color: #242220;
+  border: 1.5px solid #e6cfd6;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.18s ease;
+}
+
+.btn-save-progress:hover {
+  border-color: #b83258;
+  color: #b83258;
+  background: #fff0f4;
+}
+
+.btn-save-progress.is-saved {
+  background: #f0fdf4;
+  color: #166534;
+  border-color: #86efac;
+}
+
+.btn-step2-wa {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #25d366;
+  color: #ffffff !important;
+  border: 1.5px solid #25d366;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.18s ease;
+}
+
+.btn-step2-wa:hover {
+  background: #20ba5a;
+  border-color: #20ba5a;
+  transform: translateY(-1px);
+}
+
+.step2-addons-heading {
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: #242220;
+  margin: 18px 0 6px;
+}
+
+/* Quick Chips (Color Swatches, Timeline Prefills, Dress Code, Registry) */
+.quick-chips-label {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #615c56;
+  margin-bottom: 6px;
+}
+
+.quick-chips-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.quick-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #fff8fa;
+  border: 1px solid #f2cfd8;
+  color: #2c2724;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.16s ease;
+}
+
+.quick-chip:hover {
+  background: #fff0f4;
+  border-color: #f49bb3;
+  transform: translateY(-1px);
+}
+
+.quick-chip.is-active {
+  background: #b83258;
+  color: #ffffff;
+  border-color: #b83258;
+  box-shadow: 0 2px 8px rgba(184, 50, 88, 0.25);
+}
+
+.label-action-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-inline-helper {
+  background: #fff0f4;
+  color: #b83258;
+  border: 1px solid #f8cad5;
+  border-radius: 999px;
+  padding: 4px 11px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.16s ease;
+}
+
+.btn-inline-helper:hover {
+  background: #b83258;
+  color: #ffffff;
+  border-color: #b83258;
+}
+
+/* Step 2 Record / Copy Reassurance Box */
+.copy-record-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  margin-top: 16px;
+  border-radius: 12px;
+  background: #fff8fa;
+  border: 1px solid #f8cad5;
+  font-size: 0.84rem;
+  color: #4a4440;
+  line-height: 1.45;
+}
+
+.copy-record-notice svg {
+  flex-shrink: 0;
+  color: #b83258;
+  margin-top: 2px;
+}
+
+.copy-record-notice strong {
+  color: #242220;
+}
+
+/* Step 2 Error Fallback Actions */
+.error-fallback-actions {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-error-wa {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #25d366;
+  color: #ffffff !important;
+  border: none;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.btn-error-wa:hover {
+  background: #20ba5a;
+}
+
+/* Step 3: Save a Copy / Record Actions */
+.step3-record-box {
+  max-width: 560px;
+  margin: 0 auto 24px;
+  padding: 20px;
+  border-radius: 16px;
+  background: #fff8fa;
+  border: 1.5px solid #f8cad5;
+  text-align: center;
+}
+
+.step3-record-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #242220;
+  margin: 0 0 4px;
+}
+
+.step3-record-sub {
+  font-size: 0.84rem;
+  color: #615c56;
+  margin: 0 0 14px;
+}
+
+.step3-record-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-copy-summary,
+.btn-record-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #ffffff;
+  color: #b83258;
+  border: 1.5px solid #f8cad5;
+  border-radius: 24px;
+  padding: 10px 18px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  text-decoration: none;
+}
+
+.btn-copy-summary:hover,
+.btn-record-action:hover {
+  background: #f7a8be;
+  color: #111111 !important;
+  border-color: #f49bb3;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(247, 168, 190, 0.35);
+}
+
+.btn-record-primary {
+  background: #b83258;
+  color: #ffffff !important;
+  border-color: #b83258;
+}
+
+.btn-record-primary:hover {
+  background: #9f294b;
+  color: #ffffff !important;
+  border-color: #9f294b;
+}
+
+.btn-copy-summary.is-copied {
+  background: #2e7d32;
+  color: #ffffff !important;
+  border-color: #2e7d32;
+}
+
+.summary-preview-details {
+  margin-top: 14px;
+  text-align: left;
+  border-top: 1px dashed #f4cad4;
+  padding-top: 12px;
+}
+
+.summary-preview-details summary {
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #b83258;
+  text-align: center;
+  list-style: none;
+}
+
+.summary-preview-pre {
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid #f2cfd8;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: #242220;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.confirmation-return-wrap {
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .step3-record-actions {
+    flex-direction: column;
+  }
+  .btn-copy-summary,
+  .btn-record-action {
+    width: 100%;
+  }
 }

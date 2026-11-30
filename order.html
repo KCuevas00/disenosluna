@@ -29,170 +29,6 @@
 
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="order.css" />
-
-  <style>
-    /* Embedded bulletproof styling for Step 2 Recap Card & Cloud Link */
-    .order-recap-card {
-      background: #ffffff !important;
-      border: 1.5px solid #f8cad5 !important;
-      border-radius: 16px !important;
-      box-shadow: 0 4px 18px rgba(247, 168, 190, 0.12) !important;
-      padding: 24px !important;
-      margin-bottom: 24px !important;
-    }
-    @media (min-width: 768px) {
-      .order-recap-card { padding: 28px 32px !important; }
-    }
-    .recap-header {
-      display: flex !important;
-      align-items: center !important;
-      justify-content: space-between !important;
-      flex-wrap: wrap !important;
-      gap: 14px !important;
-      margin-bottom: 20px !important;
-      padding-bottom: 16px !important;
-      border-bottom: 1px solid #f8cad5 !important;
-    }
-    .recap-header-left {
-      display: flex !important;
-      align-items: center !important;
-      gap: 14px !important;
-    }
-    .step-circle-check {
-      width: 36px !important;
-      height: 36px !important;
-      border-radius: 50% !important;
-      background: #b83258 !important;
-      color: #ffffff !important;
-      border: 1.5px solid #b83258 !important;
-      display: flex !important;
-      align-items: center !important;
-      justify-content: center !important;
-      font-size: 1.05rem !important;
-      font-weight: 800 !important;
-      flex-shrink: 0 !important;
-      box-shadow: 0 2px 8px rgba(184, 50, 88, 0.25) !important;
-    }
-    .btn-recap-edit {
-      display: inline-flex !important;
-      align-items: center !important;
-      gap: 7px !important;
-      background: #fff0f4 !important;
-      color: #b83258 !important;
-      border: 1.5px solid #f8cad5 !important;
-      border-radius: 24px !important;
-      padding: 8px 16px !important;
-      font-size: 0.82rem !important;
-      font-weight: 700 !important;
-      cursor: pointer !important;
-      transition: all 0.2s ease !important;
-      font-family: inherit !important;
-    }
-    .btn-recap-edit:hover {
-      background: #b83258 !important;
-      color: #ffffff !important;
-      border-color: #b83258 !important;
-      transform: translateY(-1px) !important;
-      box-shadow: 0 4px 12px rgba(184, 50, 88, 0.25) !important;
-    }
-    .recap-grid {
-      display: grid !important;
-      grid-template-columns: 1fr !important;
-      gap: 12px !important;
-    }
-    @media (min-width: 580px) {
-      .recap-grid { grid-template-columns: repeat(2, 1fr) !important; }
-    }
-    @media (min-width: 768px) {
-      .recap-grid { grid-template-columns: repeat(3, 1fr) !important; gap: 14px !important; }
-    }
-    .recap-item {
-      background: #fffbfa !important;
-      border: 1px solid #f8cad5 !important;
-      border-radius: 12px !important;
-      padding: 12px 16px !important;
-      display: flex !important;
-      flex-direction: column !important;
-      gap: 4px !important;
-      transition: all 0.2s ease !important;
-    }
-    .recap-item:hover {
-      background: #ffffff !important;
-      border-color: #f7a8be !important;
-      box-shadow: 0 3px 10px rgba(247, 168, 190, 0.18) !important;
-    }
-    .recap-label {
-      font-size: 0.7rem !important;
-      font-weight: 800 !important;
-      text-transform: uppercase !important;
-      letter-spacing: 0.08em !important;
-      color: #8c737a !important;
-      display: block !important;
-    }
-    .recap-value {
-      font-size: 0.94rem !important;
-      font-weight: 700 !important;
-      color: #242220 !important;
-      line-height: 1.35 !important;
-      word-break: break-word !important;
-      display: block !important;
-    }
-    .cloud-link-feedback {
-      margin-top: 8px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 14px;
-      border-radius: 20px;
-      background: #f0fdf4;
-      color: #166534;
-      border: 1px solid #bbf7d0;
-      transition: all 0.2s ease;
-    }
-    .cloud-link-feedback.is-hint {
-      background: #fffbeb;
-      color: #92400e;
-      border-color: #fde68a;
-    }
-    .cloud-link-feedback.is-neutral {
-      background: #f1f5f9;
-      color: #334155;
-      border-color: #cbd5e1;
-    }
-    .confirmation-copy-wrap {
-      margin: 16px auto 20px;
-      display: flex;
-      justify-content: center;
-    }
-    .btn-copy-summary {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: #fff0f4;
-      color: #b83258;
-      border: 1.5px solid #f8cad5;
-      border-radius: 24px;
-      padding: 10px 22px;
-      font-size: 0.88rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      font-family: inherit;
-    }
-    .btn-copy-summary:hover {
-      background: #f7a8be;
-      color: #111111;
-      transform: translateY(-1px);
-      box-shadow: 0 4px 14px rgba(247, 168, 190, 0.35);
-    }
-    .btn-copy-summary.is-copied {
-      background: #2e7d32;
-      color: #ffffff;
-      border-color: #2e7d32;
-    }
-  </style>
 </head>
 
 <body class="order-page">
@@ -207,7 +43,7 @@
           <line x1="19" y1="12" x2="5" y2="12"></line>
           <polyline points="12 19 5 12 12 5"></polyline>
         </svg>
-        <span>Back to Homepage</span>
+        <span data-i18n="order_back_home">Back to Homepage</span>
       </a>
 
       <div class="order-brand">
@@ -223,7 +59,6 @@
          HERO INTRO
     ══════════════════════════════════════════════════════════════ -->
     <section class="order-hero">
-      <!-- Romantic Botanical Garden Corner Sprays -->
       <img src="photos/flowers-mint.png" alt="" class="order-hero-flower flower-left" aria-hidden="true" />
       <img src="photos/flowers-blush-top.png" alt="" class="order-hero-flower flower-right" aria-hidden="true" />
 
@@ -232,11 +67,11 @@
           <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" style="display:inline-block; vertical-align:middle; margin-right:4px;">
             <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
           </svg>
-          CUSTOM DIGITAL STATIONERY &bull; WEDDINGS &bull; QUINCEAÑERAS
+          <span data-i18n="order_hero_eyebrow">CUSTOM DIGITAL STATIONERY • WEDDINGS • QUINCEAÑERAS</span>
         </span>
         <h1 class="order-hero-title" id="order-flow-title" data-i18n="order_hero_title">Order your custom invitation.</h1>
         <p class="order-hero-desc" id="order-flow-desc" data-i18n="order_hero_sub">
-          Choose your package, enter your celebration details, and submit your order. We’ll review your specifications and contact you directly to confirm your order and arrange your deposit before design work begins!
+          Choose your package, enter your celebration details, and submit your order. No payment is required today — we’ll review your details and reach out to confirm before design begins.
         </p>
 
         <!-- Progress Stepper Indicator -->
@@ -261,11 +96,24 @@
 
     <div class="order-form-container">
 
+      <!-- Auto-Saved Draft Banner (Visible when saved progress exists) -->
+      <div id="draft-status-bar" class="draft-status-bar is-hidden">
+        <div class="draft-status-left">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <span data-i18n="draft_saved_notice">Progress saved automatically on this device.</span>
+        </div>
+        <div class="draft-actions">
+          <button type="button" id="btn-resume-step2" class="btn-resume-step2 is-hidden" data-i18n="draft_resume_step2_btn">Resume Step 2 →</button>
+          <button type="button" id="btn-clear-draft" class="btn-clear-draft" data-i18n="draft_clear_btn">Start Fresh / Clear Form</button>
+        </div>
+      </div>
+
       <!-- ══════════════════════════════════════════════════════════════
            STEP 1 VIEW: PACKAGE SELECTION & BASIC INFORMATION
       ══════════════════════════════════════════════════════════════ -->
       <section id="step-1-section" class="flow-step-section">
-        <!-- Optional Alert Notice (Cancelled, Unverified, etc.) -->
         <div id="step-1-notice" class="order-notice-banner is-hidden"></div>
 
         <form id="step-1-form" novalidate>
@@ -304,7 +152,7 @@
 
               <!-- Premium ($70) -->
               <label class="package-option-label is-selected" id="pkg-label-premium">
-                <span class="pkg-tag" data-i18n="pkg_popular_tag">Most Popular</span>
+                <span class="pkg-tag" data-i18n="pkg_popular_tag">RECOMMENDED</span>
                 <input type="radio" name="package" value="Premium" checked />
                 <div class="pkg-header-row">
                   <span class="pkg-title" data-i18n="pkg_premium_title">Premium</span>
@@ -318,7 +166,8 @@
                   <li data-i18n="pkg_premium_f3">Falling celebration petals / particles</li>
                   <li data-i18n="pkg_premium_f4">Court of honor / party members section</li>
                   <li data-i18n="pkg_premium_f5">Additional photo sections</li>
-                  <li data-i18n="pkg_premium_f6">More design customization</li>
+                  <li data-i18n="pkg_premium_f6">Custom landing page &amp; envelope backgrounds</li>
+                  <li data-i18n="pkg_premium_f7">More design customization &amp; bilingual (EN/ES)</li>
                 </ul>
               </label>
             </div>
@@ -336,28 +185,34 @@
 
             <div class="form-grid-2">
               <div class="form-field">
-                <label for="step1-name" data-i18n="lbl_client_name">Your Full Name <span class="req">*</span></label>
-                <input type="text" id="step1-name" name="clientName" class="input-styled" placeholder="e.g. Maria Gonzalez" required />
-                <span class="error-msg" id="err-step1-name">Please enter your full name.</span>
+                <label for="step1-name">
+                  <span><span data-i18n="lbl_client_name">Your Full Name</span> <span class="req">*</span></span>
+                </label>
+                <input type="text" id="step1-name" name="clientName" class="input-styled" placeholder="e.g. Maria Gonzalez" data-i18n-placeholder="ph_client_name" autocomplete="name" required />
+                <span class="error-msg" id="err-step1-name" data-i18n="err_client_name">Please enter your full name.</span>
               </div>
 
               <div class="form-field">
-                <label for="step1-phone" data-i18n="lbl_client_phone">Phone / WhatsApp Number <span class="req">*</span></label>
-                <input type="tel" id="step1-phone" name="clientPhone" class="input-styled" placeholder="(555) 000-0000" required />
-                <span class="error-msg" id="err-step1-phone">Please enter your phone number.</span>
+                <label for="step1-phone">
+                  <span><span data-i18n="lbl_client_phone">Phone / WhatsApp Number</span> <span class="req">*</span></span>
+                </label>
+                <input type="tel" id="step1-phone" name="clientPhone" class="input-styled" placeholder="(555) 000-0000" data-i18n-placeholder="ph_client_phone" autocomplete="tel" required />
+                <span class="error-msg" id="err-step1-phone" data-i18n="err_client_phone">Please enter a valid phone number.</span>
               </div>
             </div>
 
             <div class="form-grid-2">
               <div class="form-field">
-                <label for="step1-email" data-i18n="lbl_client_email">Email Address <span class="req">*</span></label>
-                <input type="email" id="step1-email" name="clientEmail" class="input-styled" placeholder="maria@example.com" required />
-                <span class="error-msg" id="err-step1-email">Please enter a valid email address.</span>
+                <label for="step1-email">
+                  <span><span data-i18n="lbl_client_email">Email Address</span> <span class="req">*</span></span>
+                </label>
+                <input type="email" id="step1-email" name="clientEmail" class="input-styled" placeholder="maria@example.com" data-i18n-placeholder="ph_client_email" autocomplete="email" required />
+                <span class="error-msg" id="err-step1-email" data-i18n="err_client_email">Please enter a valid email address.</span>
               </div>
 
               <div class="form-field">
-                <label for="step1-handle" data-i18n="lbl_social_handle">Instagram or TikTok <span class="opt">(Optional)</span></label>
-                <input type="text" id="step1-handle" name="socialHandle" class="input-styled" placeholder="@username" />
+                <label for="step1-handle" data-i18n="lbl_social_handle">Instagram or TikTok (Optional)</label>
+                <input type="text" id="step1-handle" name="socialHandle" class="input-styled" placeholder="@username" data-i18n-placeholder="ph_social_handle" />
               </div>
             </div>
 
@@ -385,7 +240,9 @@
 
             <div class="form-grid-3">
               <div class="form-field">
-                <label for="step1-event-type" data-i18n="lbl_event_type">Event Type <span class="req">*</span></label>
+                <label for="step1-event-type">
+                  <span><span data-i18n="lbl_event_type">Celebration Type</span> <span class="req">*</span></span>
+                </label>
                 <select id="step1-event-type" name="eventType" class="select-styled" required>
                   <option value="" disabled selected data-i18n="opt_evt_select">Select celebration...</option>
                   <option value="Quinceañera" data-i18n="opt_evt_quince">Quinceañera (15th Birthday)</option>
@@ -397,19 +254,23 @@
                   <option value="Anniversary" data-i18n="opt_evt_anniversary">Anniversary</option>
                   <option value="Other Celebration" data-i18n="opt_evt_other">Other Celebration</option>
                 </select>
-                <span class="error-msg" id="err-step1-event-type">Please select an event type.</span>
+                <span class="error-msg" id="err-step1-event-type" data-i18n="err_event_type">Please select an event type.</span>
               </div>
 
               <div class="form-field">
-                <label for="step1-celebrant" data-i18n="lbl_celebrant_name">Celebrant or Couple Name(s) <span class="req">*</span></label>
-                <input type="text" id="step1-celebrant" name="celebrantName" class="input-styled" placeholder="e.g. Camila Navarro or Maria &amp; Carlos" required />
-                <span class="error-msg" id="err-step1-celebrant">Please enter the celebrant or couple name(s).</span>
+                <label for="step1-celebrant">
+                  <span><span data-i18n="lbl_celebrant_name">Celebrant or Couple Name(s)</span> <span class="req">*</span></span>
+                </label>
+                <input type="text" id="step1-celebrant" name="celebrantName" class="input-styled" placeholder="e.g. Camila Navarro or Maria &amp; Carlos" data-i18n-placeholder="ph_celebrant_name" required />
+                <span class="error-msg" id="err-step1-celebrant" data-i18n="err_celebrant_name">Please enter the celebrant or couple name(s).</span>
               </div>
 
               <div class="form-field">
-                <label for="step1-date" data-i18n="lbl_event_date">Event Date <span class="req">*</span></label>
+                <label for="step1-date">
+                  <span><span data-i18n="lbl_event_date">Event Date</span> <span class="req">*</span></span>
+                </label>
                 <input type="date" id="step1-date" name="eventDate" class="input-styled" required />
-                <span class="error-msg" id="err-step1-date">Please select your event date.</span>
+                <span class="error-msg" id="err-step1-date" data-i18n="err_event_date">Please select your event date.</span>
               </div>
             </div>
           </div>
@@ -418,11 +279,11 @@
           <div class="payment-checkout-card">
             <div class="order-summary-box">
               <div class="summary-line">
-                <span class="summary-label">Selected Package:</span>
-                <span class="summary-val" id="summary-pkg-name">Premium Package ($70)</span>
+                <span class="summary-label" data-i18n="summary_selected_pkg">Selected Package:</span>
+                <span class="summary-val" id="summary-pkg-name">Premium ($70)</span>
               </div>
               <div class="summary-line">
-                <span class="summary-label">Package Price:</span>
+                <span class="summary-label" data-i18n="summary_total_label">Estimated Total:</span>
                 <span class="summary-val summary-price" id="summary-pkg-price">$70.00</span>
               </div>
             </div>
@@ -433,18 +294,14 @@
                 <line x1="12" y1="16" x2="12" y2="12"></line>
                 <line x1="12" y1="8" x2="12.01" y2="8"></line>
               </svg>
-              <span><strong>No payment required now:</strong> You’ll complete your invitation details on the next step. We will contact you directly to confirm your order — a deposit is required before custom design work begins.</span>
+              <span data-i18n-html="payment_notice_html"><strong>No payment required now:</strong> You’ll add your venues, colors, and music on the next step. We’ll contact you directly to confirm before any deposit or design work begins.</span>
             </div>
 
             <button type="submit" id="continue-step2-btn" class="submit-btn">
               <span data-i18n="btn_continue_step2">Continue to Step 2: Event Details →</span>
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
             </button>
 
-            <p class="submit-note">
+            <p class="submit-note" data-i18n="step1_submit_note">
               You will complete your invitation timeline, song choice, venues, and photos on the next step.
             </p>
           </div>
@@ -460,15 +317,15 @@
         <!-- Step 2 Header & Package Indicator -->
         <div class="order-step2-header">
           <div class="osh-content">
-            <span class="osh-badge">Step 2 of 2</span>
-            <h2 class="osh-title">Invitation Specifications</h2>
-            <p class="osh-desc">
-              Fill out your celebration details below. Once submitted, we will review your specifications and contact you directly to confirm details and arrange your deposit before design begins.
+            <span class="osh-badge" data-i18n="step2_badge">Step 2 of 2</span>
+            <h2 class="osh-title" data-i18n="step2_title">Invitation Specifications</h2>
+            <p class="osh-desc" data-i18n="step2_desc">
+              Fill out your celebration details below. Anything marked optional can be skipped or sent later.
             </p>
           </div>
           <div class="osh-package-pill-wrap">
             <div class="osh-package-pill">
-              <span class="osh-label">Selected Package:</span>
+              <span class="osh-label" data-i18n="step2_badge_prefix">Selected Package:</span>
               <strong id="step2-pkg-badge">Premium ($70)</strong>
             </div>
             <button type="button" class="osh-change-btn" id="btn-change-pkg" data-i18n="step2_back_btn">
@@ -477,8 +334,31 @@
           </div>
         </div>
 
-        <!-- Step 2 Submission Alert / Error Box (Hidden by default) -->
-        <div id="step-2-error" class="order-notice-banner notice-error is-hidden"></div>
+        <!-- Quick Reassurance / Save Progress & WhatsApp Actions -->
+        <div class="step2-help-bar">
+          <span data-i18n="step2_help_text">Missing an address or song choice right now?</span>
+          <div class="step2-help-actions">
+            <button type="button" class="btn-save-progress" id="btn-save-progress">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.3">
+                <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+                <polyline points="17 21 17 13 7 13 7 21"></polyline>
+                <polyline points="7 3 7 8 15 8"></polyline>
+              </svg>
+              <span id="save-progress-text" data-i18n="step2_btn_save_progress">Save Progress</span>
+            </button>
+            <a href="https://wa.me/18152427556" target="_blank" rel="noopener noreferrer" class="btn-step2-wa" id="step2-wa-help-link" data-i18n="step2_btn_whatsapp">
+              Message Us on WhatsApp →
+            </a>
+          </div>
+        </div>
+
+        <!-- Step 2 Submission Alert / Error Box -->
+        <div id="step-2-error" class="order-notice-banner notice-error is-hidden">
+          <div id="step-2-error-msg"></div>
+          <div class="error-fallback-actions">
+            <button type="button" class="btn-error-wa" id="btn-error-wa-fallback">Copy Details &amp; Send on WhatsApp</button>
+          </div>
+        </div>
 
         <form id="step-2-details-form" action="https://api.web3forms.com/submit" method="POST">
           <!-- Web3Forms Controls -->
@@ -487,11 +367,12 @@
           <input type="hidden" name="from_name" value="Diseños Luna" />
           <input type="hidden" name="replyto" id="w3-replyto" value="" />
           <input type="checkbox" name="botcheck" id="w3-botcheck" style="display: none;" />
-          
-          <!-- Hidden tracking & Step 1 values submitted to FormSubmit -->
+
+          <!-- Hidden tracking & Step 1 values -->
           <input type="hidden" id="field-order-ref" name="Order_Reference" value="" />
           <input type="hidden" id="field-selected-package" name="Selected_Package" value="Premium ($70)" />
           <input type="hidden" id="field-package-price" name="Package_Price" value="$70.00" />
+          <input type="hidden" id="field-qr-addon" name="QR_Table_Cards_Addon" value="No" />
           <input type="hidden" id="field-client-name" name="Client_Name" value="" />
           <input type="hidden" id="field-client-phone" name="Client_Phone" value="" />
           <input type="hidden" id="field-client-email" name="email" value="" />
@@ -501,14 +382,14 @@
           <input type="hidden" id="field-celebrant-name" name="Celebrant_Name" value="" />
           <input type="hidden" id="field-event-date" name="Event_Date" value="" />
 
-          <!-- Client & Event Recap Card (Clean, Read-Only with Edit Action) -->
+          <!-- Client & Event Recap Card -->
           <div class="order-card order-recap-card">
             <div class="card-step-header recap-header">
               <div class="recap-header-left">
                 <div class="step-circle step-circle-check">✓</div>
                 <div class="step-text">
-                  <h2>Client &amp; Celebration Summary</h2>
-                  <p>Captured from Step 1. Click edit if you need to adjust any contact or date details.</p>
+                  <h2 data-i18n="recap_title">Client &amp; Celebration Summary</h2>
+                  <p data-i18n="recap_sub">Captured from Step 1. Click edit if you need to adjust any contact or date details.</p>
                 </div>
               </div>
               <button type="button" class="btn-recap-edit" id="btn-recap-edit" aria-label="Edit contact and celebration details">
@@ -516,58 +397,63 @@
                   <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
                   <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
                 </svg>
-                <span>Edit Details</span>
+                <span data-i18n="recap_edit_btn">Edit Details</span>
               </button>
             </div>
 
             <div class="recap-grid">
               <div class="recap-item">
-                <span class="recap-label">Client Name</span>
+                <span class="recap-label" data-i18n="recap_lbl_name">Client Name</span>
                 <span class="recap-value" id="recap-name">—</span>
               </div>
               <div class="recap-item">
-                <span class="recap-label">Phone / WhatsApp</span>
+                <span class="recap-label" data-i18n="recap_lbl_phone">Phone / WhatsApp</span>
                 <span class="recap-value" id="recap-phone">—</span>
               </div>
               <div class="recap-item">
-                <span class="recap-label">Email Address</span>
+                <span class="recap-label" data-i18n="recap_lbl_email">Email Address</span>
                 <span class="recap-value" id="recap-email">—</span>
               </div>
               <div class="recap-item">
-                <span class="recap-label">Preferred Contact</span>
+                <span class="recap-label" data-i18n="recap_lbl_contact">Preferred Contact</span>
                 <span class="recap-value" id="recap-contact-method">—</span>
               </div>
               <div class="recap-item">
-                <span class="recap-label">Celebrant / Couple</span>
+                <span class="recap-label" data-i18n="recap_lbl_celebrant">Celebrant / Couple</span>
                 <span class="recap-value" id="recap-celebrant">—</span>
               </div>
               <div class="recap-item">
-                <span class="recap-label">Event Type &amp; Date</span>
+                <span class="recap-label" data-i18n="recap_lbl_event">Event Type &amp; Date</span>
                 <span class="recap-value" id="recap-event-meta">—</span>
               </div>
             </div>
           </div>
 
-          <!-- Event Theme & Styling -->
+          <!-- 1. Event Theme & Styling -->
           <div class="order-card">
             <div class="card-step-header">
-              <div class="step-circle">2</div>
+              <div class="step-circle">1</div>
               <div class="step-text">
                 <h2 data-i18n="step2_card1_title">Theme, Colors &amp; Language</h2>
-                <p data-i18n="step2_card1_sub">We will match the invitation palette to your celebration colors.</p>
+                <p data-i18n="step2_card1_sub">Any colors you want — we’ll custom-match the entire invitation to your dress, flowers, or theme.</p>
               </div>
             </div>
 
             <div class="form-grid-2">
               <div class="form-field">
-                <label for="det-theme-colors" data-i18n="lbl_theme_colors">Theme &amp; Colors <span class="req">*</span></label>
-                <input type="text" id="det-theme-colors" name="Theme_and_Colors" class="input-styled" placeholder="e.g. Blush Pink &amp; Gold, Mint Green, Royal Navy &amp; Silver" required />
-                <span class="error-msg" id="err-det-theme-colors">Please enter your celebration theme and colors.</span>
-                <span class="field-hint" data-i18n="lbl_theme_hint">Include main color, accent metal (gold, silver, rose gold), and floral vibe.</span>
+                <label for="det-theme-colors">
+                  <span><span data-i18n="lbl_theme_colors">Theme &amp; Colors</span> <span class="req">*</span></span>
+                </label>
+                <input type="text" id="det-theme-colors" name="Theme_and_Colors" class="input-styled" placeholder="Any colors! e.g. Sage Green &amp; Gold, Burgundy &amp; Champagne, Blush Pink..." data-i18n-placeholder="ph_theme_colors" required />
+                <span class="error-msg" id="err-det-theme-colors" data-i18n="err_theme_colors">Please enter your celebration theme and colors.</span>
+                <span class="field-hint" data-i18n="lbl_theme_hint">Share any main color(s), accent metal (gold, silver, rose gold), and floral or theme vibe.</span>
               </div>
 
               <div class="form-field" id="field-language-wrapper">
-                <label for="det-language" data-i18n="lbl_invitation_language">Invitation Language</label>
+                <div class="feature-label-row">
+                  <label for="det-language" data-i18n="lbl_invitation_language">Invitation Language</label>
+                  <button type="button" class="btn-inline-upgrade is-hidden" data-i18n="btn_upgrade_premium">Switch to Premium (+$15)</button>
+                </div>
                 <select id="det-language" name="Language_Preference" class="select-styled">
                   <option value="English Only" id="opt-english">English Only</option>
                   <option value="Spanish Only" id="opt-spanish">Spanish Only</option>
@@ -578,41 +464,49 @@
             </div>
           </div>
 
-          <!-- Venues, Addresses & Schedule -->
+          <!-- 2. Venues, Addresses & Schedule -->
           <div class="order-card">
             <div class="card-step-header">
-              <div class="step-circle">3</div>
+              <div class="step-circle">2</div>
               <div class="step-text">
                 <h2 data-i18n="step2_card2_title">Venues, Addresses &amp; Schedule</h2>
                 <p data-i18n="step2_card2_sub">We configure 1-tap Google &amp; Apple Maps directions for your guests.</p>
               </div>
             </div>
 
-            <div class="form-field">
-              <label for="det-church" data-i18n="lbl_church">Ceremony / Church Information <span class="opt">(Optional)</span></label>
-              <textarea id="det-church" name="Ceremony_Venue_and_Address" class="textarea-styled" rows="3" placeholder="Church / Ceremony Venue Name, Full Address, and Start Time&#10;e.g. Saint Patrick Catholic Church, Chicago, IL — 2:00 PM"></textarea>
-              <span class="field-hint">Leave blank if ceremony and reception are at the same location.</span>
+            <div class="form-field" id="block-ceremony">
+              <label for="det-church" id="lbl-det-church" data-i18n="lbl_church">Ceremony / Church Information (Optional)</label>
+              <textarea id="det-church" name="Ceremony_Venue_and_Address" class="textarea-styled" rows="3" placeholder="Church / Ceremony Venue Name, Full Address, and Start Time&#10;e.g. Saint Patrick Catholic Church, Chicago, IL — 2:00 PM" data-i18n-placeholder="ph_church"></textarea>
+              <span class="field-hint" data-i18n="hint_church">Leave blank if ceremony and reception are at the same location.</span>
             </div>
 
             <div class="form-field">
-              <label for="det-reception" data-i18n="lbl_reception">Reception / Banquet Hall Information <span class="req">*</span></label>
-              <textarea id="det-reception" name="Reception_Venue_and_Address" class="textarea-styled" rows="3" placeholder="Hall / Venue Name, Full Address, and Start Time&#10;e.g. The Grand Palace Ballroom, Chicago, IL — 5:00 PM" required></textarea>
-              <span class="error-msg" id="err-det-reception">Please enter your reception hall or banquet venue information.</span>
+              <div class="label-action-row">
+                <label for="det-reception">
+                  <span><span id="lbl-det-reception" data-i18n="lbl_reception">Reception / Banquet Hall Information</span> <span class="req">*</span></span>
+                </label>
+                <button type="button" class="btn-inline-helper is-hidden" id="btn-same-venue" data-i18n="btn_same_venue">Same as Ceremony</button>
+              </div>
+              <textarea id="det-reception" name="Reception_Venue_and_Address" class="textarea-styled" rows="3" placeholder="Hall / Venue Name, Full Address, and Start Time&#10;e.g. The Grand Palace Ballroom, Chicago, IL — 5:00 PM" data-i18n-placeholder="ph_reception" required></textarea>
+              <span class="error-msg" id="err-det-reception" data-i18n="err_reception">Please enter your reception hall or banquet venue information.</span>
             </div>
 
             <div class="form-field">
-              <label for="det-milestones" data-i18n="lbl_milestones">Schedule Timeline Milestones <span class="opt">(Optional)</span></label>
-              <textarea id="det-milestones" name="Schedule_Milestones" class="textarea-styled" rows="3" placeholder="e.g.&#10;5:00 PM — Cocktail &amp; Welcome&#10;6:00 PM — Grand Entrance&#10;6:30 PM — Dinner&#10;8:00 PM — Waltz &amp; Toast / Vals y Brindis&#10;9:00 PM — Dance &amp; Party"></textarea>
+              <label for="det-milestones" data-i18n="lbl_milestones">Schedule Timeline Milestones (Optional)</label>
+              <div class="quick-chips-row">
+                <button type="button" class="quick-chip" id="btn-fill-sample-timeline" data-i18n="btn_fill_quince_timeline">✨ Fill Sample Quinceañera Timeline</button>
+              </div>
+              <textarea id="det-milestones" name="Schedule_Milestones" class="textarea-styled" rows="5" placeholder="e.g.&#10;5:00 PM — Cocktail &amp; Welcome&#10;6:00 PM — Grand Entrance&#10;6:30 PM — Dinner&#10;8:00 PM — Waltz &amp; Toast / Vals y Brindis&#10;9:00 PM — Dance &amp; Party" data-i18n-placeholder="ph_milestones"></textarea>
             </div>
           </div>
 
-          <!-- Personalization & Dynamic Features -->
+          <!-- 3. Personalization & Dynamic Features -->
           <div class="order-card">
             <div class="card-step-header">
-              <div class="step-circle">4</div>
+              <div class="step-circle">3</div>
               <div class="step-text">
-                <h2 data-i18n="step2_card4_title">Personalization, Music &amp; Court</h2>
-                <p data-i18n="step2_card4_sub">Tailor the interactive features of your digital stationery.</p>
+                <h2 id="step2-card4-title-el" data-i18n="step2_card4_title">Personalization, Music &amp; Court</h2>
+                <p data-i18n="step2_card4_sub">Tailor the interactive features of your digital invitation.</p>
               </div>
             </div>
 
@@ -620,7 +514,10 @@
             <div class="form-field dynamic-feature-block" id="block-music">
               <div class="feature-label-row">
                 <label for="det-song" data-i18n="lbl_music">Background Song Request</label>
-                <span class="feature-badge" id="badge-music">Included with Premium ✓</span>
+                <div class="feature-badge-group">
+                  <span class="feature-badge" id="badge-music">Included with Premium ✓</span>
+                  <button type="button" class="btn-inline-upgrade is-hidden" data-i18n="btn_upgrade_premium">Switch to Premium (+$15)</button>
+                </div>
               </div>
               <input type="text" id="det-song" name="Background_Song_Request" class="input-styled" placeholder="Artist and Song Title (or YouTube/Spotify link)" />
               <span class="field-hint" id="hint-music">Plays automatically when guests open the virtual envelope (Included in Premium).</span>
@@ -630,7 +527,10 @@
             <div class="form-field dynamic-feature-block" id="block-countdown">
               <div class="feature-label-row">
                 <label for="det-countdown" data-i18n="lbl_countdown">Live Event Countdown</label>
-                <span class="feature-badge" id="badge-countdown">Included with Premium ✓</span>
+                <div class="feature-badge-group">
+                  <span class="feature-badge" id="badge-countdown">Included with Premium ✓</span>
+                  <button type="button" class="btn-inline-upgrade is-hidden" data-i18n="btn_upgrade_premium">Switch to Premium (+$15)</button>
+                </div>
               </div>
               <select id="det-countdown" name="Live_Countdown_Enabled" class="select-styled">
                 <option value="Yes, include live countdown">Yes, include live countdown clock</option>
@@ -641,15 +541,18 @@
 
             <!-- Dedication Quote -->
             <div class="form-field">
-              <label for="det-quote" data-i18n="lbl_dedication">Quote, Bible Verse, or Dedication Message <span class="opt">(Optional)</span></label>
-              <textarea id="det-quote" name="Dedication_Message" class="textarea-styled" rows="2" placeholder="e.g. 'A special day to celebrate family, love, and new beginnings...' or your favorite verse"></textarea>
+              <label for="det-quote" data-i18n="lbl_dedication">Quote, Bible Verse, or Dedication Message (Optional)</label>
+              <textarea id="det-quote" name="Dedication_Message" class="textarea-styled" rows="2" placeholder="e.g. 'A special day to celebrate family, love, and new beginnings...' or your favorite verse" data-i18n-placeholder="ph_dedication"></textarea>
             </div>
 
             <!-- Court of Honor (Dynamic) -->
             <div class="form-field dynamic-feature-block" id="block-court">
               <div class="feature-label-row">
-                <label for="det-court" data-i18n="lbl_court">Court of Honor / Padrinos / Party Members <span class="opt">(Optional)</span></label>
-                <span class="feature-badge" id="badge-court">Included with Premium ✓</span>
+                <label for="det-court" id="lbl-det-court" data-i18n="lbl_court">Court of Honor / Padrinos / Party Members (Optional)</label>
+                <div class="feature-badge-group">
+                  <span class="feature-badge" id="badge-court">Included with Premium ✓</span>
+                  <button type="button" class="btn-inline-upgrade is-hidden" data-i18n="btn_upgrade_premium">Switch to Premium (+$15)</button>
+                </div>
               </div>
               <textarea id="det-court" name="Court_of_Honor" class="textarea-styled" rows="3" placeholder="List names and roles, e.g.:&#10;Chambelán de Honor: Mateo Ramirez&#10;Damas: Camila, Valentina, Sofia&#10;Padrinos: Juan &amp; Carmen Gomez"></textarea>
               <span class="field-hint" id="hint-court">Dedicated roster section highlighting court members and godparents.</span>
@@ -657,28 +560,27 @@
 
             <div class="form-grid-2">
               <div class="form-field">
-                <label for="det-dress-code" data-i18n="lbl_dress_code">Dress Code Guidelines <span class="opt">(Optional)</span></label>
-                <input type="text" id="det-dress-code" name="Dress_Code" class="input-styled" placeholder="e.g. Formal Attire / Please avoid white &amp; navy blue" />
+                <label for="det-dress-code" data-i18n="lbl_dress_code">Dress Code Guidelines (Optional)</label>
+                <input type="text" id="det-dress-code" name="Dress_Code" class="input-styled" placeholder="Any dress code — e.g. Formal, Semi-formal, Vaquero, or colors to avoid" data-i18n-placeholder="ph_dress_code" />
               </div>
 
               <div class="form-field">
-                <label for="det-registry" data-i18n="lbl_registry">Gift Registry / Wishing Well <span class="opt">(Optional)</span></label>
-                <input type="text" id="det-registry" name="Gift_Registry" class="input-styled" placeholder="e.g. Zelle, Cash App, Amazon link, or 'Envelopes preferred'" />
+                <label for="det-registry" data-i18n="lbl_registry">Gift Registry / Wishing Well (Optional)</label>
+                <input type="text" id="det-registry" name="Gift_Registry" class="input-styled" placeholder="Any preference — e.g. Cash / envelopes, Zelle, Venmo, or registry link" data-i18n-placeholder="ph_registry" />
               </div>
             </div>
           </div>
 
-          <!-- Send Photos via WhatsApp (Card 5 - Information & Reassurance) -->
+          <!-- 4. Send Photos via WhatsApp -->
           <div class="order-card order-whatsapp-photos-card">
             <div class="card-step-header">
-              <div class="step-circle">5</div>
+              <div class="step-circle">4</div>
               <div class="step-text">
                 <h2 data-i18n="step2_card5_title">Photos &amp; Images</h2>
-                <p data-i18n="step2_card5_sub">No need to upload now — send easily after submitting.</p>
+                <p data-i18n="step2_card5_sub">No need to upload now — send easily right after submitting.</p>
               </div>
             </div>
 
-            <!-- Reassurance Callout: Submit First, Send Photos on Confirmation Screen -->
             <div class="card-photos-reassurance">
               <div class="photos-reassurance-icon">
                 <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -689,37 +591,79 @@
               <div class="photos-reassurance-text">
                 <h3 data-i18n="lbl_photos_after_submit_title">Photos: Send After Submitting Your Order</h3>
                 <p data-i18n="lbl_photos_after_submit_desc">
-                  To avoid file upload limits or losing your typed details, complete and submit your event information first. Right on the confirmation screen, you will get a direct 1-tap link to send your photos via WhatsApp or Facebook!
+                  To avoid file upload limits or losing your typed details, submit your event information first. Right on the next screen, you’ll get a 1-tap button to send your photos on WhatsApp, Facebook, or Instagram!
                 </p>
               </div>
             </div>
 
-            <!-- Cloud Album Link (Optional) -->
             <div class="form-field" style="margin-top: 20px;">
               <label for="det-cloud-link" data-i18n="lbl_cloud_link">Or Share a Cloud Album Link (Optional — Google Photos, iCloud, Drive, Dropbox)</label>
-              <input type="text" inputmode="url" id="det-cloud-link" name="Cloud_Album_Link" class="input-styled" placeholder="drive.google.com/... or photos.app.goo.gl/... or icloud.com/..." />
-              <span class="field-hint" data-i18n="hint_cloud_link">Have your photos in Google Drive, Google Photos, or iCloud? You can paste the link here.</span>
+              <input type="text" inputmode="url" id="det-cloud-link" name="Cloud_Album_Link" class="input-styled" placeholder="drive.google.com/... or photos.app.goo.gl/... or icloud.com/..." data-i18n-placeholder="ph_cloud_link" />
+              <div id="cloud-link-feedback" class="cloud-link-feedback is-hidden"></div>
+              <span class="field-hint" data-i18n="hint_cloud_link">Have your photos in Google Drive, Google Photos, or iCloud? Paste the link here and we’ll recognize it automatically.</span>
             </div>
           </div>
 
-          <!-- Special Notes -->
+          <!-- 5. Special Notes & Record Notice -->
           <div class="order-card">
             <div class="card-step-header">
-              <div class="step-circle">6</div>
+              <div class="step-circle">5</div>
               <div class="step-text">
-                <h2>Special Notes &amp; Final Review</h2>
-                <p>Any additional instructions or requests for our design team.</p>
+                <h2 data-i18n="step2_card6_title">Special Notes &amp; Final Review</h2>
+                <p data-i18n="step2_card6_sub">Any extra requests, plus a copy of your order for your records.</p>
               </div>
             </div>
 
             <div class="form-field">
-              <label for="det-notes" data-i18n="lbl_notes">Additional Notes or Requests <span class="opt">(Optional)</span></label>
-              <textarea id="det-notes" name="Special_Notes" class="textarea-styled" rows="3" placeholder="Tell us about any specific animations, fonts, colors to avoid, or questions..."></textarea>
+              <label for="det-notes" data-i18n="lbl_notes">Additional Notes or Requests (Optional)</label>
+              <textarea id="det-notes" name="Special_Notes" class="textarea-styled" rows="3" placeholder="Tell us about any specific animations, fonts, colors to avoid, or questions..." data-i18n-placeholder="ph_notes"></textarea>
+            </div>
+
+            <div class="step2-addons-heading" data-i18n="step2_addons_heading">Optional Add-Ons (Before You Submit)</div>
+
+            <!-- Optional Add-On: Print-Ready QR Table Cards + Photo Album (+$20) -->
+            <label class="addon-option-card" id="addon-qr-label" for="addon-qr-cards">
+              <input type="checkbox" id="addon-qr-cards" name="qrCardsAddon" class="addon-checkbox" />
+              <div class="addon-content">
+                <div class="addon-top-row">
+                  <span class="addon-title" data-i18n="addon_title">Optional Add-On: QR Table Cards + Shared Photo Album</span>
+                  <span class="addon-price-pill" data-i18n="addon_badge">+$20</span>
+                </div>
+                <p class="addon-desc" data-i18n="addon_desc">
+                  Print-ready 4×6 &amp; 5×7 table signage with a custom QR code so guests can scan at your reception to upload and share photos to your private event photo album.
+                </p>
+              </div>
+            </label>
+
+            <div class="copy-record-notice">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <div>
+                <strong data-i18n="copy_notice_title">Want a copy for your own records?</strong><br />
+                <span data-i18n-html="copy_notice_desc_html">Right after submitting, you’ll be able to <strong>email a copy to yourself</strong>, <strong>download a receipt file</strong>, or <strong>copy your full order summary</strong> in one tap.</span>
+              </div>
             </div>
           </div>
 
           <!-- SUBMIT INVITATION DETAILS BUTTON -->
           <div class="submit-card">
+            <div class="order-summary-box" style="margin-bottom: 20px;">
+              <div class="summary-line">
+                <span class="summary-label" data-i18n="summary_selected_pkg">Selected Package:</span>
+                <span class="summary-val" id="step2-summary-pkg-name">Premium ($70)</span>
+              </div>
+              <div class="summary-line is-hidden" id="summary-addon-row">
+                <span class="summary-label" data-i18n="summary_addon_label">QR Table Cards &amp; Photo Album:</span>
+                <span class="summary-val">+$20.00</span>
+              </div>
+              <div class="summary-line">
+                <span class="summary-label" data-i18n="summary_total_label">Estimated Total:</span>
+                <span class="summary-val summary-price" id="step2-summary-total">$70.00</span>
+              </div>
+            </div>
+
             <button type="submit" class="submit-btn" id="submit-final-details-btn">
               <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5">
                 <path d="M22 2L11 13"></path>
@@ -727,8 +671,8 @@
               </svg>
               <span data-i18n="btn_submit_order">Submit Invitation Order</span>
             </button>
-            <p class="submit-note">
-              Once submitted, we’ll review your invitation specifications and contact you directly to confirm your order and arrange your deposit before design work begins!
+            <p class="submit-note" data-i18n="step2_submit_note">
+              Once submitted, we’ll review your specifications and contact you directly to confirm your order and arrange your deposit before design work begins.
             </p>
           </div>
 
@@ -748,7 +692,7 @@
 
           <h2 class="confirmation-title" data-i18n="step3_title">Order received!</h2>
           <p class="confirmation-msg" data-i18n="step3_sub">
-            We've received your invitation details. We'll review everything and contact you directly to confirm your order and arrange your deposit before design work begins.
+            We’ve received your invitation details. We’ll review everything and contact you directly to confirm your order and arrange your deposit before design work begins.
           </p>
 
           <!-- HERO: Send Photos Next Step -->
@@ -757,7 +701,7 @@
               <span class="step3-badge" data-i18n="step3_badge_next">Next Step</span>
               <h3 data-i18n="step3_photos_action_title">Send Your Celebration Photos</h3>
               <p data-i18n="step3_photos_action_desc">
-                Now send your favorite photos (cover photo, court of honor, and gallery) directly to us via WhatsApp or Facebook so our design team can begin your preview:
+                Now send your favorite photos (cover photo, court of honor, and gallery) directly to us via WhatsApp, Facebook, or Instagram so our design team can begin your preview:
               </p>
             </div>
 
@@ -770,7 +714,7 @@
               </a>
 
               <div class="step3-secondary-actions">
-                <a href="https://www.facebook.com/disenosluna" target="_blank" rel="noopener noreferrer" class="btn btn-social-outline btn-facebook">
+                <a href="https://www.facebook.com/profile.php?id=61594353924706" target="_blank" rel="noopener noreferrer" class="btn btn-social-outline btn-facebook">
                   <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
                     <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
                   </svg>
@@ -788,39 +732,71 @@
 
           <div class="confirmation-receipt-box">
             <div class="receipt-row">
-              <span class="r-label">Client Name:</span>
+              <span class="r-label" data-i18n="rec_lbl_client">Client Name:</span>
               <span class="r-val" id="conf-client-name">—</span>
             </div>
             <div class="receipt-row">
-              <span class="r-label">Celebrant / Couple:</span>
+              <span class="r-label" data-i18n="rec_lbl_celebrant">Celebrant / Couple:</span>
               <span class="r-val" id="conf-celebrant">—</span>
             </div>
             <div class="receipt-row">
-              <span class="r-label">Selected Package:</span>
-              <span class="r-val" id="conf-package">Premium Package ($70)</span>
+              <span class="r-label" data-i18n="rec_lbl_event_date">Event Date:</span>
+              <span class="r-val" id="conf-event-date">—</span>
             </div>
             <div class="receipt-row">
-              <span class="r-label">Order Reference:</span>
+              <span class="r-label" data-i18n="rec_lbl_package">Selected Package:</span>
+              <span class="r-val" id="conf-package">Premium ($70)</span>
+            </div>
+            <div class="receipt-row">
+              <span class="r-label" data-i18n="rec_lbl_order_ref">Order Reference:</span>
               <span class="r-val" id="conf-order-id">—</span>
             </div>
             <div class="receipt-row is-hidden" id="conf-cloud-row">
-              <span class="r-label">Photos Link:</span>
+              <span class="r-label" data-i18n="rec_lbl_cloud">Photos Link:</span>
               <span class="r-val" id="conf-cloud-link" style="word-break: break-all; font-size: 0.86rem;">—</span>
             </div>
             <div class="receipt-row">
-              <span class="r-label">Status:</span>
-              <span class="r-val" style="color: #b83258; font-weight: 700;">Details Submitted • Deposit Pending</span>
+              <span class="r-label" data-i18n="rec_lbl_status">Status:</span>
+              <span class="r-val" style="color: #b83258; font-weight: 700;" data-i18n="rec_val_status">Details Submitted • Deposit Pending</span>
             </div>
           </div>
 
-          <div class="confirmation-copy-wrap">
-            <button type="button" class="btn-copy-summary" id="btn-copy-order-summary">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-              </svg>
-              <span id="copy-summary-text">Copy Order Details</span>
-            </button>
+          <!-- Save a Copy for Your Records -->
+          <div class="step3-record-box">
+            <h3 class="step3-record-title" data-i18n="step3_save_title">Save a Copy for Your Records</h3>
+            <p class="step3-record-sub" data-i18n="step3_save_sub">Keep a copy of everything you just submitted for easy reference:</p>
+
+            <div class="step3-record-actions">
+              <a href="#" class="btn-record-action btn-record-primary" id="btn-email-copy">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <span data-i18n="btn_email_copy">Email Copy to Myself</span>
+              </a>
+
+              <button type="button" class="btn-record-action" id="btn-download-receipt">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span data-i18n="btn_download_receipt">Download Receipt (.txt)</span>
+              </button>
+
+              <button type="button" class="btn-copy-summary" id="btn-copy-order-summary">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span id="copy-summary-text" data-i18n="btn_copy_summary">Copy Order Details</span>
+              </button>
+            </div>
+
+            <details class="summary-preview-details">
+              <summary data-i18n="summary_preview_toggle">View full submitted details</summary>
+              <pre class="summary-preview-pre" id="summary-preview-pre"></pre>
+            </details>
           </div>
 
           <div class="confirmation-channels-box">
@@ -854,6 +830,7 @@
           </div>
 
           <div class="confirmation-return-wrap">
+            <button type="button" class="btn-return-home" id="btn-start-new-order" data-i18n="btn_new_order">Start Another Order</button>
             <a href="index.html" class="btn-return-home">
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
@@ -877,12 +854,15 @@
       <img src="photos/wedding-grass-lawn.jpg" alt="Lush green garden lawn grass" class="wedding-grass-img" />
     </div>
     <div class="container order-footer-inner">
-      <p class="order-footer-text">Diseños Luna &bull; Handcrafted Digital Wedding &amp; Event Invitations</p>
+      <p class="order-footer-text" data-i18n="order_footer_text">Diseños Luna &bull; Handcrafted Digital Wedding &amp; Event Invitations</p>
       <div class="order-footer-links">
         <a href="privacy.html" data-i18n="footer_privacy">Privacy Policy</a>
         <span class="order-footer-dot">&bull;</span>
         <a href="terms.html" data-i18n="footer_terms">Terms &amp; Deposit Policy</a>
       </div>
+      <p class="order-footer-credit" data-i18n-html="footer_credit_html">
+        Website made by <a href="https://kevincuevas.com" target="_blank" rel="noopener noreferrer">Kevin Cuevas</a>
+      </p>
     </div>
   </footer>
 

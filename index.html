@@ -79,6 +79,7 @@
       <nav class="desktop-nav" aria-label="Main Navigation">
         <a href="#pricing" data-i18n="nav_packages">Packages</a>
         <a href="#examples" data-i18n="nav_examples">Examples</a>
+        <a href="#reviews" data-i18n="nav_reviews">Reviews</a>
         <a href="#how-it-works" data-i18n="nav_how_it_works">How It Works</a>
         <a href="#contact" data-i18n="nav_order_contact">Order / Contact</a>
         <a href="#faq" data-i18n="nav_faq">FAQ</a>
@@ -91,6 +92,15 @@
       </div>
     </div>
   </header>
+
+  <!-- Mobile Quick-Jump Nav Bar -->
+  <nav class="mobile-quick-nav" aria-label="Mobile Quick Navigation">
+    <a href="#pricing" class="mqn-pill" data-i18n="nav_packages">Packages</a>
+    <a href="#examples" class="mqn-pill" data-i18n="nav_examples">Examples</a>
+    <a href="#reviews" class="mqn-pill" data-i18n="nav_reviews">Reviews</a>
+    <a href="#how-it-works" class="mqn-pill" data-i18n="nav_how_it_works">How It Works</a>
+    <a href="#faq" class="mqn-pill" data-i18n="nav_faq">FAQ</a>
+  </nav>
 
   <main>
 
@@ -117,8 +127,8 @@
           <p class="hero-subhead" data-i18n="hero_subhead">
             Weddings, quinceañeras, birthdays &amp; more.
           </p>
-          <div class="hero-price-badge" data-i18n-html="hero_price_badge">
-            Starting at <span class="price-val">$55</span>
+          <div class="hero-price-badge">
+            <span data-i18n="hero_starting_at">Starting at</span> <span class="price-val">$55</span>
           </div>
 
           <div class="hero-ctas">
@@ -140,7 +150,57 @@
               </svg>
               <span data-i18n="hero_bullet_2">Easy to share via text, WhatsApp &amp; social media</span>
             </div>
+            <div class="hf-item">
+              <svg class="hf-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span data-i18n="hero_bullet_3">Preview ready in 2–3 days • Active for 12 months</span>
+            </div>
           </div>
+        </div>
+
+        <!-- Hero Floating Crossfade Showcase (Thumbnails Only, Single-Focus Card) -->
+        <div class="hero-float-stage">
+          <a href="tiktok/index.html" target="_blank" rel="noopener noreferrer" class="hero-float-card" id="hero-float-card" aria-label="Open live invitation preview">
+            <div class="hero-float-media-wrap">
+              <img
+                src="tiktok/photos/celebrant-stairs-gold-center.jpg"
+                alt="Gold Premium Invitation Preview"
+                class="hero-float-slide is-active"
+                data-href="tiktok/index.html"
+                data-label-key="hero_reel_1"
+                data-label-fallback="Gold • Premium"
+              />
+              <img
+                src="photos/portrait-blush.jpg"
+                alt="Blush Premium Invitation Preview"
+                class="hero-float-slide"
+                data-href="https://pinkquincetemplate.disenos-luna.workers.dev/"
+                data-label-key="hero_reel_2"
+                data-label-fallback="Blush • Premium"
+              />
+              <img
+                src="photos/portrait-mint.jpg"
+                alt="Mint Basic Invitation Preview"
+                class="hero-float-slide"
+                data-href="https://mintgreenquincetemplate.disenos-luna.workers.dev/"
+                data-label-key="hero_reel_3"
+                data-label-fallback="Mint • Basic"
+              />
+            </div>
+            <span class="hero-float-top-pill" data-i18n="hero_float_badge">Live Demo ↗</span>
+            <div class="hero-float-footer">
+              <span class="hero-float-label" id="hero-float-label" data-i18n="hero_reel_1">Gold • Premium</span>
+              <span class="hero-float-play" aria-hidden="true">↗</span>
+            </div>
+          </a>
+
+          <div class="hero-float-dots" role="tablist" aria-label="Switch invitation preview theme">
+            <button type="button" class="hero-float-dot is-active" data-slide="0" aria-label="Gold theme preview"></button>
+            <button type="button" class="hero-float-dot" data-slide="1" aria-label="Blush theme preview"></button>
+            <button type="button" class="hero-float-dot" data-slide="2" aria-label="Mint theme preview"></button>
+          </div>
+          <p class="hero-reels-hint" data-i18n="hero_reels_hint">Tap preview to open &amp; test the live invitation ↗</p>
         </div>
       </div>
     </section>
@@ -153,7 +213,7 @@
         <div class="section-head scroll-fade-in">
           <span class="eyebrow" data-i18n="pricing_eyebrow">SIMPLE TRANSPARENT PRICING</span>
           <h2 class="section-title" data-i18n="pricing_title">Choose your invitation package.</h2>
-          <p class="section-desc" data-i18n="pricing_desc">One flat fee. No subscriptions. Your website stays online through your event date.</p>
+          <p class="section-desc" data-i18n="pricing_desc">One flat fee. No subscriptions. Your website stays online for a full 12 months.</p>
         </div>
 
         <div class="pricing-grid">
@@ -196,7 +256,7 @@
               </li>
               <li>
                 <svg class="check-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span data-i18n="pkg_basic_f7">Online RSVP form for guests</span>
+                <span data-i18n="pkg_basic_f7">Online RSVP with live Google Sheets tracker</span>
               </li>
               <li>
                 <svg class="check-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
@@ -254,7 +314,11 @@
               </li>
               <li>
                 <svg class="check-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span data-i18n="pkg_premium_f6"><strong>More design customization</strong></span>
+                <span data-i18n="pkg_premium_f6"><strong>Custom landing page &amp; envelope backgrounds</strong></span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span data-i18n="pkg_premium_f7"><strong>More design customization &amp; bilingual (EN/ES)</strong></span>
               </li>
             </ul>
 
@@ -267,8 +331,47 @@
 
         </div>
 
-        <div class="pricing-note scroll-fade-in delay-2">
-          <span data-i18n-html="pricing_note_html">Bilingual support (EN/ES) included with Premium ($70). Custom requests? <a href="https://www.instagram.com/disenosluna815/" target="_blank" rel="noopener">Contact us on Instagram</a>.</span>
+        <!-- Value & Turnaround Highlights Strip -->
+        <div class="pricing-highlights-strip scroll-fade-in delay-2">
+          <div class="ph-item">
+            <span class="ph-bullet" aria-hidden="true"></span>
+            <div class="ph-body">
+              <strong class="ph-title" data-i18n="hl_1_title">2–3 Day Preview</strong>
+              <span class="ph-sub" data-i18n="hl_1_sub">Fast turnaround with revisions before you share</span>
+            </div>
+          </div>
+          <div class="ph-item">
+            <span class="ph-bullet" aria-hidden="true"></span>
+            <div class="ph-body">
+              <strong class="ph-title" data-i18n="hl_2_title">Unlimited Shares</strong>
+              <span class="ph-sub" data-i18n="hl_2_sub">Send via text, WhatsApp &amp; Instagram DMs</span>
+            </div>
+          </div>
+          <div class="ph-item">
+            <span class="ph-bullet" aria-hidden="true"></span>
+            <div class="ph-body">
+              <strong class="ph-title" data-i18n="hl_3_title">Google Sheets RSVP</strong>
+              <span class="ph-sub" data-i18n="hl_3_sub">Every guest response tracked automatically</span>
+            </div>
+          </div>
+          <div class="ph-item">
+            <span class="ph-bullet" aria-hidden="true"></span>
+            <div class="ph-body">
+              <strong class="ph-title" data-i18n="hl_4_title">Active 12 Months</strong>
+              <span class="ph-sub" data-i18n="hl_4_sub">Online a full year as a digital keepsake</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add-Ons (Pure Text List) -->
+        <div class="pricing-addons scroll-fade-in delay-2">
+          <div class="pricing-addons-heading" data-i18n="pricing_addons_heading">ADD ONS:</div>
+          <ul class="pricing-addons-list">
+            <li class="pricing-addon-row">
+              <span class="pricing-addon-name" data-i18n="pricing_addon_qr_name">Table Card QR Code + Shared photo album</span>
+              <span class="pricing-addon-price">$20</span>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
@@ -298,7 +401,7 @@
             </div>
             <div class="example-info">
               <h3 class="example-name" data-i18n="ex1_name">Mint &amp; Silver Signature</h3>
-              <p class="example-meta" data-i18n="ex1_meta">Quinceañera • Chicago, IL</p>
+              <p class="example-meta" data-i18n="ex1_meta">Quinceañera • Single Language</p>
               <div class="example-actions">
                 <a href="https://mintgreenquincetemplate.disenos-luna.workers.dev/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-block" data-i18n="ex1_btn">
                   Open Live Demo ↗
@@ -307,24 +410,124 @@
             </div>
           </div>
 
-          <!-- Example 2: Blush & Gold Signature (Premium Package Example — $70) -->
+          <!-- Example 2: Gold Signature (Premium Package Example — $70) -->
           <div class="example-card featured-example scroll-fade-in delay-2">
             <div class="example-img-wrap">
-              <img src="photos/preview-blush.jpg" alt="Blush & Gold Signature Quinceañera Invitation" class="example-img" />
-              <div class="example-theme-tag" data-i18n="ex2_tag">Blush Pink &amp; Gold</div>
+              <img src="tiktok/photos/og-preview.jpg" alt="Gold Signature Premium Quinceañera Invitation Preview" class="example-img" />
+              <div class="example-theme-tag" data-i18n="ex2_tag">Champagne Gold</div>
               <div class="example-tier-pill tier-premium" data-i18n="ex2_tier">Premium — $70</div>
             </div>
             <div class="example-info">
-              <h3 class="example-name" data-i18n="ex2_name">Blush &amp; Gold Signature</h3>
-              <p class="example-meta" data-i18n="ex2_meta">Quinceañera &amp; Sweet 16</p>
+              <h3 class="example-name" data-i18n="ex2_name">Gold Signature — Premium Preview</h3>
+              <p class="example-meta" data-i18n="ex2_meta">Quinceañera • Bilingual (EN/ES) &amp; Music</p>
               <div class="example-actions">
-                <a href="https://pinkquincetemplate.disenos-luna.workers.dev/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block" data-i18n="ex2_btn">
+                <a href="tiktok/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block" data-i18n="ex2_btn">
                   Open Live Demo ↗
                 </a>
               </div>
             </div>
           </div>
 
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+         SECTION 3.5: VERIFIED FACEBOOK REVIEWS
+    ══════════════════════════════════════════════════════════════ -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-head scroll-fade-in">
+          <span class="eyebrow" data-i18n="reviews_eyebrow">CLIENT REVIEWS</span>
+          <h2 class="section-title" data-i18n="reviews_title">Loved by families &amp; celebrants.</h2>
+          <p class="section-desc" data-i18n="reviews_desc">
+            Real recommendations from families who celebrated with Diseños Luna on Facebook.
+          </p>
+          <div class="reviews-summary-pill" data-i18n="reviews_summary_pill">★ 5.0 / 5 • Recommended on Facebook</div>
+        </div>
+
+        <div class="reviews-grid">
+          <!-- Review 1: Yesenia -->
+          <article class="review-card scroll-fade-in delay-1">
+            <div class="review-card-top">
+              <div class="reviewer-meta">
+                <div>
+                  <strong class="reviewer-name">Yesenia</strong>
+                  <span class="review-fb-meta">
+                    <svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    <span data-i18n="review_badge_fb">Recommends on Facebook</span>
+                  </span>
+                </div>
+              </div>
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “Came out just as I envisioned! Fast, easy process and great communication. 10/10 recommend!”
+            </p>
+          </article>
+
+          <!-- Review 2: Mosley -->
+          <article class="review-card scroll-fade-in delay-2">
+            <div class="review-card-top">
+              <div class="reviewer-meta">
+                <div>
+                  <strong class="reviewer-name">Mosley</strong>
+                  <span class="review-fb-meta">
+                    <svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    <span data-i18n="review_badge_fb">Recommends on Facebook</span>
+                  </span>
+                </div>
+              </div>
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “Amazing communication and easy to work with — loved their work! :)”
+            </p>
+          </article>
+
+          <!-- Review 3: Gris -->
+          <article class="review-card scroll-fade-in delay-1">
+            <div class="review-card-top">
+              <div class="reviewer-meta">
+                <div>
+                  <strong class="reviewer-name">Gris</strong>
+                  <span class="review-fb-meta">
+                    <svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    <span data-i18n="review_badge_fb">Recommends on Facebook</span>
+                  </span>
+                </div>
+              </div>
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “Beautiful, elegant, and exceeded my expectations for my daughter’s quinceañera. Amazing attention to detail — highly recommend! 💜✨”
+            </p>
+          </article>
+
+          <!-- Review 4: Eli -->
+          <article class="review-card scroll-fade-in delay-2">
+            <div class="review-card-top">
+              <div class="reviewer-meta">
+                <div>
+                  <strong class="reviewer-name">Eli</strong>
+                  <span class="review-fb-meta">
+                    <svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    <span data-i18n="review_badge_fb">Recommends on Facebook</span>
+                  </span>
+                </div>
+              </div>
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “Amazingly decorated invitations with good prices and very kind service. 10/10 would recommend! 😊”
+            </p>
+          </article>
+        </div>
+
+        <div class="reviews-cta-wrap scroll-fade-in">
+          <a href="https://www.facebook.com/profile.php?id=61594353924706&sk=reviews" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="reviews_cta_btn">
+            Read All Reviews on Facebook ↗
+          </a>
         </div>
       </div>
     </section>
@@ -344,19 +547,19 @@
           <div class="step-card scroll-fade-in delay-1">
             <div class="step-num">1</div>
             <h3 data-i18n="step1_h">Send your details</h3>
-            <p data-i18n="step1_p">Message us or submit our form with your event type, date, venue addresses, colors, photo, and song choice.</p>
+            <p data-i18n="step1_p">Message us or submit our quick 2-step form with your event type, date, venues, colors, photo, and song choice.</p>
           </div>
 
           <div class="step-card scroll-fade-in delay-2">
             <div class="step-num">2</div>
             <h3 data-i18n="step2_h">We build your invitation</h3>
-            <p data-i18n="step2_p">We build your custom website and send you a private preview link to test the envelope and music.</p>
+            <p data-i18n="step2_p">We build your custom website in 2–3 days and send you a private preview link to test the envelope, music, and RSVP.</p>
           </div>
 
           <div class="step-card scroll-fade-in delay-3">
             <div class="step-num">3</div>
             <h3 data-i18n="step3_h">Share your link</h3>
-            <p data-i18n="step3_p">Once approved, send your personalized link to family and friends via text message, WhatsApp, or Instagram DMs.</p>
+            <p data-i18n="step3_p">Once approved, share freely with unlimited guests via text, WhatsApp, or DMs — active for 12 months with live RSVP tracking.</p>
           </div>
         </div>
       </div>
@@ -523,7 +726,7 @@
           <details class="faq-item scroll-fade-in delay-4">
             <summary class="faq-question" data-i18n="faq_q4">How long does my invitation website stay active?</summary>
             <div class="faq-answer">
-              <p data-i18n="faq_a4">Your invitation website stays online and accessible throughout your event and for several weeks after your celebration.</p>
+              <p data-i18n="faq_a4">Your invitation website stays online and accessible throughout your event and for a full year (12 months) after your celebration as an interactive digital keepsake.</p>
             </div>
           </details>
 
@@ -565,6 +768,9 @@
           <span class="footer-legal-dot">&bull;</span>
           <a href="terms.html" data-i18n="footer_terms">Terms &amp; Deposit Policy</a>
         </div>
+        <p class="footer-credit" data-i18n-html="footer_credit_html">
+          Website made by <a href="https://kevincuevas.com" target="_blank" rel="noopener noreferrer">Kevin Cuevas</a>
+        </p>
       </div>
     </div>
   </footer>

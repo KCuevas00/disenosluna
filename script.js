@@ -6,76 +6,12 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
-  initPricingButtons();
-  initInquiryForm();
   initHeaderScroll();
   initFloatingChatMenu();
   initHeroPetals();
+  initHeroFloatingShowcase();
   initScrollFadeIn();
 });
-
-/**
- * Connects "Order [Package]" buttons in the pricing table directly to
- * the contact form, auto-selecting the chosen package.
- */
-function initPricingButtons() {
-  // Plan buttons now link directly to order.html?package=...
-  // with pre-selected package query parameters.
-}
-
-/**
- * Handles the quick inquiry form by building a formatted order note,
- * copying it to the client's clipboard, and opening social DMs.
- */
-function initInquiryForm() {
-  const form = document.getElementById('order-inquiry-form');
-  const feedback = document.getElementById('form-feedback');
-
-  if (!form) return;
-
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-
-    const name = document.getElementById('client-name')?.value.trim() || '';
-    const contact = document.getElementById('client-contact')?.value.trim() || '';
-    const eventType = document.getElementById('event-type')?.value || '';
-    const eventDate = document.getElementById('event-date')?.value || 'Not set yet';
-    const packageChosen = document.getElementById('package-select')?.value || '';
-    const notes = document.getElementById('event-notes')?.value.trim() || 'None';
-
-    if (!name) {
-      document.getElementById('client-name')?.focus();
-      return;
-    }
-    if (!contact) {
-      document.getElementById('client-contact')?.focus();
-      return;
-    }
-    if (!eventType) {
-      document.getElementById('event-type')?.focus();
-      return;
-    }
-
-    const message = `Hello Diseños Luna! I want to order a digital invitation.\n\n` +
-      `• Name: ${name}\n` +
-      `• Contact: ${contact}\n` +
-      `• Event: ${eventType}\n` +
-      `• Date: ${eventDate}\n` +
-      `• Package: ${packageChosen}\n` +
-      `• Notes: ${notes}`;
-
-    // Copy formatted text to clipboard
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(message).catch(() => {});
-    }
-
-    // Show feedback box
-    if (feedback) {
-      feedback.removeAttribute('hidden');
-      feedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    }
-  });
-}
 
 /**
  * Transparent Navbar Controller:
@@ -266,5 +202,67 @@ function initScrollFadeIn() {
   });
 
   fadeElements.forEach(el => observer.observe(el));
+}
+
+/**
+ * Floating Single-Focus Hero Showcase:
+ * Smoothly crossfades between themed previews while floating gently.
+ */
+function initHeroFloatingShowcase() {
+  const card = document.getElementById('hero-float-card');
+  const slides = document.querySelectorAll('.hero-float-slide');
+  const dots = document.querySelectorAll('.hero-float-dot');
+  const labelEl = document.getElementById('hero-float-label');
+
+  if (!card || !slides.length) return;
+
+  let activeIndex = 0;
+  let timer = null;
+
+  const updateSlide = (idx) => {
+    const nextIndex = (idx + slides.length) % slides.length;
+    slides.forEach((slide, i) => {
+      slide.classList.toggle('is-leaving', i === activeIndex && nextIndex !== activeIndex);
+      slide.classList.toggle('is-active', i === nextIndex);
+    });
+    activeIndex = nextIndex;
+    dots.forEach((dot, i) => dot.classList.toggle('is-active', i === activeIndex));
+
+    const currentSlide = slides[activeIndex];
+    const href = currentSlide.getAttribute('data-href');
+    const labelKey = currentSlide.getAttribute('data-label-key');
+    const fallback = currentSlide.getAttribute('data-label-fallback') || '';
+
+    if (href) card.setAttribute('href', href);
+    if (labelEl) {
+      if (labelKey) labelEl.setAttribute('data-i18n', labelKey);
+      const translated = (window.DlTranslations && labelKey)
+        ? window.DlTranslations.getTranslation(labelKey)
+        : '';
+      labelEl.textContent = translated || fallback;
+    }
+  };
+
+  const startLoop = () => {
+    if (timer) clearInterval(timer);
+    timer = setInterval(() => {
+      updateSlide(activeIndex + 1);
+    }, 4000);
+  };
+
+  dots.forEach((dot) => {
+    dot.addEventListener('click', () => {
+      const idx = parseInt(dot.getAttribute('data-slide') || '0', 10);
+      updateSlide(idx);
+      startLoop();
+    });
+  });
+
+  window.addEventListener('dl_language_changed', () => {
+    updateSlide(activeIndex);
+  });
+
+  updateSlide(0);
+  startLoop();
 }
 
