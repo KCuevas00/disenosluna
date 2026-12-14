@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Disenos Luna//Kiara Vargas Quinceanera//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kiara-vargas-quinceanera-20270220@disenosluna.com
+DTSTAMP:20261214T195500Z
+DTSTART:20270221T010000Z
+DTEND:20270221T080000Z
+SUMMARY:Kiara Vargas's Quinceañera
+DESCRIPTION:Join Hugo and Lizbeth Vargas to celebrate Kiara Vargas's Quinceañera! Celebration begins at 5:00 PM at La Sierra Community Center (5215 La Sierra Avenue, Riverside, CA 92505). A gratitude prayer will be said at 5:55 PM before Kiara's grand entrance at 6:00 PM.
+LOCATION:La Sierra Community Center, 5215 La Sierra Avenue, Riverside, CA 92505
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kiara Vargas's Quinceañera today!
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
