@@ -278,10 +278,12 @@ document.addEventListener('DOMContentLoaded', () => {
     applyLanguage('en');
   }
 
-  // Collapsible utility tab (Language bar top-left)
+  // Collapsible utility tabs (Language bar top-left, Audio bar top-right)
   function initControlToggles() {
     const langBar = document.getElementById('lang-control-bar');
     const langToggle = document.getElementById('lang-collapse-toggle');
+    const audioBar = document.getElementById('audio-control-bar');
+    const audioToggle = document.getElementById('audio-collapse-toggle');
 
     function setCollapsed(bar, btn, collapsed, hiddenLabel, shownLabel) {
       if (!bar || !btn) return;
@@ -301,9 +303,123 @@ document.addEventListener('DOMContentLoaded', () => {
         setCollapsed(langBar, langToggle, true, 'Hide language selector', 'Show language selector');
       }
     }
+
+    if (audioBar && audioToggle) {
+      audioToggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        audioBar.dataset.userToggled = 'true';
+        setCollapsed(audioBar, audioToggle, !audioBar.classList.contains('collapsed'), 'Hide music player', 'Show music player');
+      });
+
+      // Keep music selector expanded initially so client can easily preview song options
+      if (audioBar.dataset.userToggled !== 'true') {
+        setCollapsed(audioBar, audioToggle, false, 'Hide music player', 'Show music player');
+      }
+    }
   }
 
   initControlToggles();
+
+  /* ─────────────────────────────────────────────────────────────
+     1B. AUDIO CONTROLLER & SIMPLE SONG PREVIEW PICKER
+     ───────────────────────────────────────────────────────────── */
+  const bgAudio = document.getElementById('bg-audio');
+  const audioToggleBtn = document.getElementById('audio-toggle-btn');
+  const audioPlayIcon = document.getElementById('audio-play-icon');
+  const audioPauseIcon = document.getElementById('audio-pause-icon');
+  const songSelector = document.getElementById('song-selector');
+
+  let isAudioPlaying = false;
+  let wasAudioPlayingBeforeHide = false;
+
+  function updatePlayState(playing) {
+    isAudioPlaying = playing;
+    if (audioToggleBtn) {
+      if (playing) {
+        audioToggleBtn.classList.add('playing');
+        if (audioPlayIcon) audioPlayIcon.style.display = 'none';
+        if (audioPauseIcon) audioPauseIcon.style.display = 'inline';
+        audioToggleBtn.setAttribute('aria-label', 'Pause music');
+      } else {
+        audioToggleBtn.classList.remove('playing');
+        if (audioPlayIcon) audioPlayIcon.style.display = 'inline';
+        if (audioPauseIcon) audioPauseIcon.style.display = 'none';
+        audioToggleBtn.setAttribute('aria-label', 'Play music');
+      }
+    }
+  }
+
+  function playAudio() {
+    if (!bgAudio) return;
+    bgAudio.volume = 0.85;
+    const playPromise = bgAudio.play();
+    if (playPromise !== undefined) {
+      playPromise
+        .then(() => updatePlayState(true))
+        .catch(() => updatePlayState(false));
+    }
+  }
+
+  function pauseAudio() {
+    if (!bgAudio) return;
+    bgAudio.pause();
+    updatePlayState(false);
+  }
+
+  if (audioToggleBtn && bgAudio) {
+    audioToggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (bgAudio.paused) {
+        playAudio();
+      } else {
+        pauseAudio();
+      }
+    });
+  }
+
+  if (songSelector && bgAudio) {
+    songSelector.addEventListener('change', (e) => {
+      e.stopPropagation();
+      const chosenSrc = songSelector.value;
+      if (!chosenSrc) return;
+      const sourceEl = bgAudio.querySelector('source');
+      if (sourceEl) sourceEl.setAttribute('src', chosenSrc);
+      bgAudio.src = chosenSrc;
+      bgAudio.currentTime = 0;
+      bgAudio.load();
+      playAudio();
+    });
+  }
+
+  if (bgAudio) {
+    bgAudio.addEventListener('play', () => updatePlayState(true));
+    bgAudio.addEventListener('playing', () => updatePlayState(true));
+    bgAudio.addEventListener('pause', () => updatePlayState(false));
+    bgAudio.addEventListener('ended', () => {
+      try {
+        bgAudio.currentTime = 0;
+        bgAudio.play().catch(() => {});
+      } catch (err) {}
+    });
+    bgAudio.addEventListener('error', () => updatePlayState(false));
+  }
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+      if (isAudioPlaying) {
+        wasAudioPlayingBeforeHide = true;
+        pauseAudio();
+      }
+    } else if (wasAudioPlayingBeforeHide) {
+      playAudio();
+      wasAudioPlayingBeforeHide = false;
+    }
+  });
+
+  window.addEventListener('pagehide', () => {
+    wasAudioPlayingBeforeHide = false;
+    pauseAudio();
+  });
 
   /* ─────────────────────────────────────────────────────────────
      2. BESPOKE LUXURY ENVELOPE ENTRY CONTROLLER, CONFETTI & PETALS ENGINE
@@ -581,6 +697,9 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!userSelectedLang || currentLang !== 'es') {
       applyLanguage('en');
     }
+
+    // Start selected background music preview on user gesture
+    playAudio();
 
     // 1. Open envelope flap and glide up invitation card
     if (overlay) {
