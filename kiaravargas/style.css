@@ -6887,13 +6887,26 @@ body:not(.site-entered) {
   margin-top: 0.15rem;
 }
 
-/* Center Dedication Message cleanly without duplicating placeholder portrait */
+/* Center Dedication Message with Arch Window Portrait (Round Top, Square Bottom) */
 .message-stage.message-stage-centered {
   flex-direction: column !important;
   align-items: center !important;
   text-align: center !important;
-  gap: 0.8rem;
+  gap: 1.4rem;
   max-width: 440px;
+}
+
+.message-stage.message-stage-centered .message-portrait-wrap {
+  width: 165px;
+  height: 215px;
+  border-radius: 84px 84px 12px 12px;
+  overflow: hidden;
+  border: 1.5px solid #d4af37;
+  background: #ffffff;
+  box-shadow:
+    0 14px 32px rgba(15, 34, 71, 0.16),
+    0 0 0 4px #ffffff,
+    0 0 0 5.5px rgba(212, 175, 55, 0.4);
 }
 
 .message-stage.message-stage-centered .message-copy {
