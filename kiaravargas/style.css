@@ -7015,3 +7015,24 @@ body:not(.site-entered) {
     max-width: 158px;
   }
 }
+
+/* Royal Blue Floral, Gold Tiara & Silk Ribbon Editorial Flatlay Landing Backdrop */
+html:not(.site-entered),
+body:not(.site-entered) {
+  background-color: #f7f4ee !important;
+}
+
+.entry-overlay {
+  background-color: #f7f4ee !important;
+  background-image:
+    radial-gradient(ellipse 70% 60% at 50% 50%, rgba(255, 255, 255, 0.22) 0%, rgba(13, 27, 62, 0.04) 65%, rgba(10, 20, 50, 0.20) 100%),
+    url('photos/flatlay-backdrop.jpg?v=2') !important;
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+}
+
+.entry-overlay::before,
+.entry-overlay::after {
+  display: none !important;
+}
