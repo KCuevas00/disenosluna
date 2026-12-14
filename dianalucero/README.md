@@ -51,7 +51,7 @@ Yes, include live countdown
 Dedication Message
 None
 Court of Honor
-Chambelanes: Fernando Lucero, Aaron Carrasco, Emmanuel Marin, Derek Ross
+Chambelanes: Fernando Lucero, Joel Lucero, Emmanuel Marin, Derek Ross
 Dress Code
 Formal attire, please try to avoid any shades of green.
 Gift Registry
