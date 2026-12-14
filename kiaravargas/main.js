@@ -377,17 +377,36 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  const SONG_STORAGE_KEY = 'kiaravargas_preview_song';
+
+  function applySelectedSong(chosenSrc, autoPlay = false) {
+    if (!chosenSrc || !bgAudio) return;
+    const sourceEl = bgAudio.querySelector('source');
+    if (sourceEl) sourceEl.setAttribute('src', chosenSrc);
+    bgAudio.src = chosenSrc;
+    bgAudio.currentTime = 0;
+    bgAudio.load();
+    if (autoPlay) playAudio();
+  }
+
   if (songSelector && bgAudio) {
+    // Restore saved preview song across refreshes so opening the invitation plays it
+    try {
+      const savedSong = localStorage.getItem(SONG_STORAGE_KEY);
+      if (savedSong && Array.from(songSelector.options).some(opt => opt.value === savedSong)) {
+        songSelector.value = savedSong;
+        applySelectedSong(savedSong, false);
+      }
+    } catch (err) {}
+
     songSelector.addEventListener('change', (e) => {
       e.stopPropagation();
       const chosenSrc = songSelector.value;
       if (!chosenSrc) return;
-      const sourceEl = bgAudio.querySelector('source');
-      if (sourceEl) sourceEl.setAttribute('src', chosenSrc);
-      bgAudio.src = chosenSrc;
-      bgAudio.currentTime = 0;
-      bgAudio.load();
-      playAudio();
+      try {
+        localStorage.setItem(SONG_STORAGE_KEY, chosenSrc);
+      } catch (err) {}
+      applySelectedSong(chosenSrc, true);
     });
   }
 
