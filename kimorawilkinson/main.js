@@ -427,8 +427,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const shape = shapes[Math.floor(Math.random() * shapes.length)];
 
       const colors = [
-        'rgba(158, 27, 50, 0.94)',   // Deep crimson velvet rose
-        'rgba(196, 40, 71, 0.92)',   // Ruby rose petal
+        'rgba(209, 21, 36, 0.94)',   // Vivid scarlet velvet rose
+        'rgba(230, 34, 50, 0.92)',   // Radiant ruby rose petal
         'rgba(216, 154, 164, 0.95)', // Soft dusty pink bloom
         'rgba(244, 194, 207, 0.95)', // Blush petal silk
         'rgba(207, 138, 132, 0.95)', // Shimmering rose gold leaf
@@ -524,7 +524,7 @@ document.addEventListener('DOMContentLoaded', () => {
         this.ctx.fillStyle = p.color;
         this.ctx.globalAlpha = p.opacity;
         this.ctx.shadowBlur = 6;
-        this.ctx.shadowColor = 'rgba(74, 14, 26, 0.22)';
+        this.ctx.shadowColor = 'rgba(89, 11, 18, 0.22)';
 
         if (p.shape === 'petal') {
           this.ctx.scale(Math.cos(p.time * 0.8), p.bend);
@@ -594,7 +594,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // DOM Physical Confetti Burst from Wax Seal
   function triggerSealConfetti() {
     const confettiColors = [
-      '#7a1225', '#9e1b32', '#c42847', '#cf8a84', '#f4c2cf',
+      '#a60d1a', '#d11524', '#e32636', '#cf8a84', '#f4c2cf',
       '#d89aa4', '#ffffff', '#fff4f1', '#a86263', '#ebb6ae'
     ];
     let originX = window.innerWidth / 2;
@@ -622,7 +622,7 @@ document.addEventListener('DOMContentLoaded', () => {
       conf.style.height = height + 'px';
       conf.style.backgroundColor = confettiColors[Math.floor(Math.random() * confettiColors.length)];
       conf.style.borderRadius = Math.random() > 0.4 ? '2px' : '50%';
-      conf.style.boxShadow = '0 2px 6px rgba(74, 14, 26, 0.28)';
+      conf.style.boxShadow = '0 2px 6px rgba(89, 11, 18, 0.28)';
       conf.style.pointerEvents = 'none';
 
       const angle = Math.random() * Math.PI * 2;
@@ -703,7 +703,7 @@ document.addEventListener('DOMContentLoaded', () => {
       document.body.classList.add('site-entered');
       const themeMeta = document.getElementById('theme-color-meta') || document.querySelector('meta[name="theme-color"]');
       if (themeMeta) {
-        themeMeta.setAttribute('content', '#fdf7f8');
+        themeMeta.setAttribute('content', '#fff7f7');
       }
       document.documentElement.classList.add('site-entered');
       window.removeEventListener('wheel', blockScrollUntilEntered);
@@ -1109,7 +1109,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function triggerRsvpConfetti() {
     const confettiColors = [
-      '#7a1225', '#9e1b32', '#c42847', '#cf8a84', '#f4c2cf',
+      '#a60d1a', '#d11524', '#e32636', '#cf8a84', '#f4c2cf',
       '#d89aa4', '#ffffff', '#fff4f1', '#a86263', '#ebb6ae'
     ];
     const count = window.innerWidth < 600 ? 55 : 80;
@@ -1127,7 +1127,7 @@ document.addEventListener('DOMContentLoaded', () => {
       conf.style.backgroundColor = confettiColors[Math.floor(Math.random() * confettiColors.length)];
       conf.style.borderRadius = Math.random() > 0.4 ? '2px' : '50%';
       conf.style.pointerEvents = 'none';
-      conf.style.boxShadow = '0 2px 6px rgba(74, 14, 26, 0.28)';
+      conf.style.boxShadow = '0 2px 6px rgba(89, 11, 18, 0.28)';
 
       const angle = Math.random() * Math.PI * 2;
       const velocity = 8 + Math.random() * 16;

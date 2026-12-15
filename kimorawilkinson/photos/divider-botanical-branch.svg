@@ -8,7 +8,7 @@
       <stop offset="100%" stop-color="#9e595a" stop-opacity="0"/>
     </linearGradient>
     <filter id="botShadow" x="-5%" y="-20%" width="110%" height="140%">
-      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#4a0e1a" flood-opacity="0.18"/>
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#590b12" flood-opacity="0.18"/>
     </filter>
   </defs>
 
@@ -29,7 +29,7 @@
     <path d="M 265 19 C 262 13, 256 14, 255 18 C 258 19, 262 19, 265 19 Z" fill="#cf8a84" fill-opacity="0.9"/>
 
     <!-- Center Crimson Rose Bud Accent -->
-    <circle cx="250" cy="20" r="3.6" fill="#9e1b32" stroke="#cf8a84" stroke-width="1"/>
+    <circle cx="250" cy="20" r="3.6" fill="#d11524" stroke="#cf8a84" stroke-width="1"/>
     <circle cx="249" cy="19" r="0.9" fill="#fff"/>
     <circle cx="244" cy="20" r="1.5" fill="#d89aa4"/>
     <circle cx="256" cy="20" r="1.5" fill="#d89aa4"/>
