@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Disenos Luna//Kimora Wilkinson Quinceanera//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kimora-wilkinson-quinceanera-20270220@disenosluna.com
+DTSTAMP:20261214T235000Z
+DTSTART:20270220T230000Z
+DTEND:20270221T050000Z
+SUMMARY:Kimora Wilkinson's Quinceañera
+DESCRIPTION:You are cordially invited to celebrate Kimora Wilkinson's Quinceañera! Celebration begins at 6:00 PM at Portuguese American Cultural (13265 Okeechobee Blvd, Loxahatchee, FL 33470). Formal attire (please refrain from wearing red, reserved for the quinceañera).
+LOCATION:Portuguese American Cultural, 13265 Okeechobee Blvd, Loxahatchee, FL 33470
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kimora Wilkinson's Quinceañera today!
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
