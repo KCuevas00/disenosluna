@@ -63,13 +63,13 @@ La Sierra Community Center
 5215 La Sierra Avenue
 Riverside, CA 92505
 Schedule Milestones
-5:00 PM — Cocktail & Welcome
-5:55 PM- Gratitude Prayer
-6:00 PM — Kiara's Grand Entrance
-5:00- 7:00 PM — Dinner
-6:15 PM — Traditional Waltz & Toast
-6:45 PM — Dance & Open Floor
-12:00 AM- End of Celebration
+5:00 PM — Welcome
+5:25 PM — Gratitude Prayer
+5:30 - 7:00 PM — Dinner
+6:30 PM — Kiara's Grand Entrance
+7:00 PM — Traditional Waltz & Toast
+7:45 PM — Dance & Open Floor
+12:00 AM — End of Celebration
 Background Song Request
 None
 Live Countdown Enabled
