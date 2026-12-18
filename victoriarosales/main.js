@@ -862,7 +862,7 @@ document.addEventListener('DOMContentLoaded', () => {
       applyLanguage('en');
     }
 
-    // 1. Open envelope flap & render actual invitation underneath immediately for a seamless reveal
+    // 1. Begin opening flap & render actual invitation underneath immediately (it fades in slowly)
     if (overlay) {
       overlay.classList.add('is-opened');
     }
@@ -895,7 +895,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     } catch (err) {}
 
-    // 4. Seamlessly dissolve envelope overlay straight into the actual invitation (420ms: right as flap opens)
+    // 4. Immediately begin slow, elegant dissolve of the entire envelope overlay (no lingering empty envelope)
     setTimeout(() => {
       if (overlay) {
         overlay.classList.add('fade-out');
@@ -907,9 +907,9 @@ document.addEventListener('DOMContentLoaded', () => {
       window.removeEventListener('touchmove', blockScrollUntilEntered);
       window.removeEventListener('keydown', blockKeysUntilEntered);
       triggerScrollReveals();
-    }, 420);
+    }, 60);
 
-    // 5. Final cleanup of overlay (1350ms)
+    // 5. Final cleanup of overlay after the 1.35s cross-dissolve finishes (1650ms)
     setTimeout(() => {
       if (overlay) {
         overlay.style.display = 'none';
@@ -924,7 +924,7 @@ document.addEventListener('DOMContentLoaded', () => {
       setTimeout(() => {
         document.documentElement.style.scrollBehavior = '';
       }, 50);
-    }, 1350);
+    }, 1650);
 
     triggerScrollReveals();
   }
