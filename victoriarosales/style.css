@@ -3011,7 +3011,7 @@ body.site-entered .site-footer p {
   background-image:
     /* Soft luminous champagne-ivory veil so the cream envelope blends seamlessly */
     linear-gradient(180deg, rgba(247, 239, 226, 0.08) 0%, rgba(245, 236, 222, 0.14) 52%, rgba(238, 227, 209, 0.22) 100%),
-    url('photos/ballroom-backdrop.jpg?v=2') !important;
+    url('photos/ballroom-backdrop.jpg?v=3') !important;
   background-size: cover !important;
   background-position: center center !important;
   background-repeat: no-repeat !important;
