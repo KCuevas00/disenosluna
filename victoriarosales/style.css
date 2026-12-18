@@ -7296,41 +7296,42 @@ body:not(.site-entered) {
 /* RSVP Section Guest Summary Callout */
 .rsvp-pass-callout {
   width: 100%;
-  max-width: 440px;
-  margin: 0 auto 1.4rem;
+  max-width: 380px;
+  margin: 0.4rem auto 1.6rem;
   padding: 0 1rem;
 }
 .pass-callout-inner {
-  background: radial-gradient(ellipse at 50% 50%, rgba(255, 255, 255, 0.98) 0%, rgba(255, 250, 242, 0.92) 100%);
-  border: 1px solid rgba(212, 175, 55, 0.45);
-  border-radius: 8px;
-  padding: 14px 18px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0.35rem 0.5rem;
   text-align: center;
-  box-shadow: 0 4px 15px rgba(110, 80, 40, 0.06);
+  box-shadow: none;
 }
 .pass-callout-crown {
-  font-size: 0.72rem;
+  font-size: 0.68rem;
   color: #c99e32;
-  letter-spacing: 0.25em;
+  letter-spacing: 0.28em;
   display: block;
-  margin-bottom: 2px;
+  margin-bottom: 0.4rem;
 }
 .pass-callout-to {
   font-family: var(--font-script, 'Alex Brush', cursive);
-  font-size: 2.1rem;
+  font-size: 2.35rem;
   font-weight: 400;
-  color: #2e1e0d;
-  margin: 0 0 2px;
-  line-height: 1.1;
-  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.9);
+  color: #9d741a;
+  margin: 0;
+  line-height: 1.08;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
 }
 .pass-callout-seats {
-  font-family: var(--font-heading, 'Cormorant Garamond', serif);
-  font-size: 0.95rem;
+  font-family: var(--font-editorial-num, 'Cormorant Garamond', Georgia, serif);
+  font-style: italic;
+  font-size: 1.12rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: #8a650e;
+  letter-spacing: 0.06em;
+  text-transform: none;
+  color: #4a3a26;
   margin: 0;
 }
 
