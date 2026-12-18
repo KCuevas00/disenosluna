@@ -5082,6 +5082,42 @@ html.og-mode .entry-stage-mount {
     0 14px 28px rgba(7, 42, 53, 0.16);
 }
 
+/* ── MATCHING FLORAL & PEARL EDGE SWAGS (FROM HERO OVAL FRAME) ── */
+.floral-edge-swag {
+  position: absolute;
+  top: 52%;
+  transform: translateY(-50%);
+  width: clamp(56px, 16vw, 94px);
+  height: auto;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.92;
+  filter: drop-shadow(0 6px 14px rgba(74, 55, 32, 0.12));
+}
+
+.floral-edge-swag.edge-left {
+  left: -4px;
+}
+
+.floral-edge-swag.edge-right {
+  right: -4px;
+}
+
+.program-header,
+.itinerary,
+.giant-rsvp-stage,
+.rsvp-footer-block {
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 480px) {
+  .floral-edge-swag {
+    width: clamp(48px, 15vw, 68px);
+    opacity: 0.88;
+  }
+}
+
 .duo-img {
   display: block;
   width: 100%;
