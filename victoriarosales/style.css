@@ -846,7 +846,7 @@ body.site-entered .lang-control-bar {
 .baroque-frame-container {
   position: relative !important;
   width: min(95%, 470px) !important;
-  aspect-ratio: 838 / 1130 !important;
+  aspect-ratio: 864 / 1152 !important;
   margin: 0 auto !important;
   display: flex !important;
   justify-content: center !important;
@@ -856,10 +856,10 @@ body.site-entered .lang-control-bar {
 .baroque-frame-container .photo-viewport,
 .baroque-frame-container .photo-viewport.photo-placeholder {
   position: absolute !important;
-  top: 15% !important;
-  left: 16% !important;
-  width: 68% !important;
-  height: 65% !important;
+  top: 15.5% !important;
+  left: 16.5% !important;
+  width: 67.5% !important;
+  height: 59.5% !important;
   min-height: 0 !important;
   max-width: none !important;
   aspect-ratio: auto !important;
