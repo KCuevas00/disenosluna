@@ -6683,18 +6683,22 @@ body.og-preview-mode .entry-lang-picker {
 .court-char-box {
   position: relative;
   width: 78px;
-  height: 78px;
+  height: auto;
+  min-height: 78px;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 0 auto 0.65rem;
+  margin: 0 auto 0.45rem;
+  overflow: visible;
 }
 
 .court-char {
   font-family: var(--font-serif);
   font-size: 3.4rem;
   font-weight: 700;
-  line-height: 1;
+  line-height: 1.28;
+  padding: 0.08em 0.16em;
+  overflow: visible;
   color: #b8860b;
   background: linear-gradient(165deg, #f3dca0 0%, #c99b42 45%, #8a650e 100%);
   -webkit-background-clip: text;
