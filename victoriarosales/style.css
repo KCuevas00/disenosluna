@@ -5059,11 +5059,11 @@ html.og-mode .entry-stage-mount {
   aspect-ratio: 3 / 4;
   border-radius: 999px 999px 16px 16px;
   overflow: hidden;
-  background: #f8f4fc;
+  background: #fdfbf7;
   box-shadow:
     0 0 0 3px #ffffff,
-    0 0 0 4.5px rgba(176, 183, 198, 0.75),
-    0 14px 28px rgba(93, 57, 134, 0.2);
+    0 0 0 4.5px rgba(212, 175, 55, 0.55),
+    0 14px 28px rgba(7, 42, 53, 0.16);
 }
 
 .duo-img {
