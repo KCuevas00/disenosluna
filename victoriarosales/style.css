@@ -2121,16 +2121,17 @@ body.site-entered .lang-control-bar {
   filter: drop-shadow(0 1px 2px rgba(74, 55, 32, 0.25));
 }
 
-.court-member-card:hover .court-char-dual {
-  transform: translateY(-2px) scale(1.08);
-}
-
-.court-member-card:hover .court-char {
-  transform: translateY(-2px) scale(1.08);
-}
-
+.court-member-card:hover .court-char-dual,
+.court-member-card:hover .court-char,
 .court-member-card:hover .court-letter-floral {
-  transform: scale(1.08);
+  transform: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .court-member-card:hover .court-char-dual,
+  .court-member-card:hover .court-char {
+    transform: translateY(-2px) scale(1.06);
+  }
 }
 
 /* ── SECTION 4: EVENT GUIDELINES (BOTANICAL VIGNETTES) ── */
@@ -6687,7 +6688,6 @@ body.og-preview-mode .entry-lang-picker {
   align-items: center;
   justify-content: center;
   margin: 0 auto 0.65rem;
-  transition: transform 0.35s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
 .court-char {
@@ -6695,16 +6695,22 @@ body.og-preview-mode .entry-lang-picker {
   font-size: 3.4rem;
   font-weight: 700;
   line-height: 1;
-  color: var(--theme-dark);
-  background: linear-gradient(165deg, #ffffff 0%, #fef3dc 22%, #e5c378 45%, #c99b42 65%, #c99f3b 88%, #8a650e 100%);
+  color: #b8860b;
+  background: linear-gradient(165deg, #f3dca0 0%, #c99b42 45%, #8a650e 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: block;
   user-select: none;
-  filter: drop-shadow(0 2px 5px rgba(74, 55, 32, 0.22)) drop-shadow(0 1px 2px rgba(212, 175, 55, 0.2));
-  transition: transform 0.35s cubic-bezier(0.25, 1, 0.5, 1);
+  filter: none !important;
+  transition: none;
+  transform: none;
   position: relative;
   z-index: 2;
+}
+
+.court-subgroup.scroll-fade-in.is-visible {
+  transform: none !important;
+  will-change: auto !important;
 }
 
 .court-letter-floral {
@@ -6747,7 +6753,13 @@ body.og-preview-mode .entry-lang-picker {
 }
 
 .court-char-box:hover .court-char {
-  transform: translateY(-2px) scale(1.06);
+  transform: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .court-char-box:hover .court-char {
+    transform: translateY(-2px) scale(1.06);
+  }
 }
 
 .court-char-box:hover .floral-court-1 {
