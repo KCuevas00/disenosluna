@@ -2876,11 +2876,11 @@ body.site-entered .site-footer p {
   align-items: center !important;
   justify-content: center !important;
   overflow: hidden !important;
-  background-color: #fdf4de !important;
+  background-color: #dceefa !important;
   background-image:
-    /* Soft warm vanilla cream halo around envelope so patterned Christmas bears frame the center cleanly */
-    radial-gradient(ellipse 68% 58% at 50% 50%, rgba(253, 244, 222, 0.34) 0%, rgba(253, 244, 222, 0.10) 65%, rgba(84, 52, 24, 0.10) 100%),
-    url('photos/flatlay-backdrop.jpg?v=3') !important;
+    /* Soft snowy mist vignette keeping central envelope luminous over the watercolor village */
+    radial-gradient(ellipse 68% 58% at 50% 50%, rgba(255, 255, 255, 0.24) 0%, rgba(220, 238, 250, 0.08) 65%, rgba(25, 58, 102, 0.14) 100%),
+    url('photos/flatlay-backdrop.jpg?v=4') !important;
   background-size: cover !important;
   background-position: center center !important;
   background-repeat: no-repeat !important;
@@ -3139,9 +3139,9 @@ html.og-mode .entry-stage-mount {
   display: inline-block;
   padding: 0.32rem 1.7rem;
   border-radius: 999px;
-  background: radial-gradient(ellipse at center, rgba(253, 246, 228, 0.96) 55%, rgba(253, 246, 228, 0.78) 100%);
-  border: 1px solid rgba(201, 159, 87, 0.24);
-  box-shadow: 0 8px 26px rgba(84, 52, 24, 0.08), inset 0 0 0 1px rgba(255, 255, 255, 0.7);
+  background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.94) 55%, rgba(240, 247, 253, 0.78) 100%);
+  border: 1px solid rgba(91, 155, 213, 0.32);
+  box-shadow: 0 8px 26px rgba(30, 70, 112, 0.12), inset 0 0 0 1px rgba(255, 255, 255, 0.9);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
 }
@@ -5334,11 +5334,11 @@ body:not(.site-entered) {
   letter-spacing: 0.24em;
   text-transform: uppercase;
   color: #2c5f8a;
-  background: rgba(253, 247, 232, 0.90);
+  background: rgba(255, 255, 255, 0.90);
   padding: 0.24rem 0.9rem;
   border-radius: 999px;
-  border: 1px solid rgba(201, 159, 87, 0.32);
-  box-shadow: 0 3px 10px rgba(84, 52, 24, 0.08);
+  border: 1px solid rgba(91, 155, 213, 0.32);
+  box-shadow: 0 3px 10px rgba(30, 70, 112, 0.10);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
 }
@@ -6463,7 +6463,7 @@ body.og-preview-mode .entry-lang-picker {
    SAFARI BARS: one flat color at the page edges, no gradient behind them
    ══════════════════════════════════════════════════════════════ */
 html:not(.site-entered) {
-  background-color: #fdf4de !important;
+  background-color: #dceefa !important;
   background-image: none !important;
   scrollbar-gutter: auto !important;
 }
