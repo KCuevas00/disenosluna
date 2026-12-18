@@ -1526,7 +1526,7 @@ body.site-entered .lang-control-bar {
 
 .program-section {
   background: transparent;
-  padding-top: 1.4rem;
+  padding-top: 0.4rem !important;
 }
 
 .program-section>.floral-divider-container {
@@ -5176,6 +5176,10 @@ html.og-mode .entry-stage-mount {
 }
 
 /* ── MATCHING FLORAL & PEARL EDGE SWAGS (OFFSET & HALF-CLIPPED OFF EDGES) ── */
+.hero-section {
+  padding-bottom: 0.75rem !important;
+}
+
 .hero-section,
 .program-section,
 .venue-section,
@@ -7190,7 +7194,7 @@ body:not(.site-entered) {
 .page-personalized-banner {
   width: 100%;
   max-width: 520px;
-  margin: 1.4rem auto 2.2rem;
+  margin: 1.2rem auto 0.25rem;
   padding: 0 1rem;
   text-align: center;
   position: relative;
