@@ -1,6 +1,6 @@
 /**
  * ═════════════════════════════════════════════════════════════════════
- * QUINCEAÑERA INVITATION — CITLALLI COVARRUBIAS
+ * QUINCEAÑERA INVITATION — YATZIRI ZAMUDIO
  * Interactive Controller & RSVP
  * ═════════════════════════════════════════════════════════════════════
  */
@@ -11,7 +11,7 @@
  */
 const GOOGLE_SHEETS_RSVP_URL = 'https://script.google.com/macros/s/AKfycbw-sijLfCAhh7jIMivx0ru1eMGB5on5PS6N1NCoOfSbM4tnGo-ESCpsQJ4uaK8pNIPL/exec';
 const EVENT_SLUG = 'tiktok';
-const CLIENT_NAME = "Citlalli Covarrubias's Quinceañera (Mockup)";
+const CLIENT_NAME = "Yatziri Zamudio's Quinceañera (Mockup)";
 const CLIENT_EMAIL = 'mockup@disenosluna.com';
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -55,16 +55,16 @@ document.addEventListener('DOMContentLoaded', () => {
   const translations = {
     en: {
       'entry-invited': "You're Invited!",
-      'entry-subtitle': "CITLALLI COVARRUBIAS'S QUINCEAÑERA",
+      'entry-subtitle': "YATZIRI ZAMUDIO'S QUINCEAÑERA",
       'seal-hint-desktop': '✦ CLICK TO OPEN ✦',
       'seal-hint-mobile': '✦ TAP TO OPEN ✦',
       'card-quince': 'XV Años',
-      'invite-parents': 'THE COVARRUBIAS &amp; VILLASEÑOR FAMILY',
+      'invite-parents': 'THE ZAMUDIO &amp; OROZCO FAMILY',
       'invite-preamble': 'CORDIALLY INVITES YOU TO CELEBRATE THE',
       'invite-quince': 'Quinceañera',
       'invite-daughter': 'OF THEIR BELOVED DAUGHTER',
-      'invite-celebrant': 'Citlalli<br>Covarrubias',
-      'invite-date-month': 'JUL',
+      'invite-celebrant': 'Yatziri<br>Zamudio',
+      'invite-date-month': 'DEC',
       'invite-date-day': 'SATURDAY',
       'invite-date-time': 'AT 3:00 PM',
       'countdown-title': 'COUNTING DOWN TO THE QUINCEAÑERA',
@@ -85,11 +85,11 @@ document.addEventListener('DOMContentLoaded', () => {
       'itin-mass': 'Religious Mass',
       'itin-mass-desc': 'St. Michael Catholic Church • 1801 Sage Rd, Houston, TX',
       'itin-entrance': 'Grand Entrance',
-      'itin-entrance-desc': 'Welcoming the Quinceañera Citlalli',
+      'itin-entrance-desc': 'Welcoming the Quinceañera Yatziri',
       'itin-dinner': 'Dinner',
       'itin-dinner-desc': 'Delicious banquet dinner shared together',
       'itin-waltz': 'Traditional Waltzes',
-      'itin-waltz-desc': 'Citlalli’s honorary dances with father &amp; chambelanes',
+      'itin-waltz-desc': 'Yatziri’s honorary dances with father &amp; chambelanes',
       'itin-party': 'Party &amp; Open Dance Floor',
       'itin-party-desc': 'Music, celebration &amp; dancing',
       'itin-banda': 'Live Banda',
@@ -104,7 +104,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'dresscode-title': 'DRESS CODE',
       'dresscode-subtitle': 'FORMAL ATTIRE',
       'dresscode-script': 'Formal Attire',
-      'dresscode-desc': 'We invite our guests to wear formal attire for Citlalli’s special celebration.',
+      'dresscode-desc': 'We invite our guests to wear formal attire for Yatziri’s special celebration.',
       'dinner-title': 'DINNER &amp; BANQUET',
       'dinner-subtitle': 'RECEPTION BANQUET',
       'dinner-script': 'Dinner &amp; Banquet',
@@ -112,18 +112,18 @@ document.addEventListener('DOMContentLoaded', () => {
       'contact-title': 'QUESTIONS &amp; INFORMATION',
       'contact-subtitle': 'CONTACT',
       'contact-script': 'Questions &amp; Info',
-      'contact-desc': 'For any questions or more information regarding the celebration, please contact:<br /><strong style="font-family: var(--font-serif); font-size: 1.15rem; color: var(--text-dark); display: block; margin-top: 0.35rem;">Familia Covarrubias Villaseñor: (832) 492-7518</strong>',
+      'contact-desc': 'For any questions or more information regarding the celebration, please contact:<br /><strong style="font-family: var(--font-serif); font-size: 1.15rem; color: var(--text-dark); display: block; margin-top: 0.35rem;">Familia Zamudio Orozco: (832) 492-7518</strong>',
       'photos-title': 'PHOTOS &amp; MEMORIES',
       'photos-subtitle': 'CAPTURE THE NIGHT',
       'photos-script': 'Photos &amp; Memories',
-      'photos-desc': 'We invite you to take photos throughout the evening and share your favorite moments with Citlalli!',
+      'photos-desc': 'We invite you to take photos throughout the evening and share your favorite moments with Yatziri!',
       'registry-title': 'A NOTE ON GIFTS',
       'registry-subtitle': 'YOUR PRESENCE IS OUR GIFT',
       'registry-script': 'A Note on Gifts',
       'registry-desc': 'Your presence is the greatest gift I could ask for. However, if you wish to honor me with a gift, a monetary contribution would be greatly appreciated as I begin this new chapter of my life. Thank you for being part of my special day!',
       'message-quote': 'With great joy and gratitude, I invite you to celebrate one of the most special moments of my life, my Quinceañera. As I begin this new chapter, I would love to share this unforgettable day surrounded by the people who mean the most to me. Your presence would make this celebration even more meaningful. I hope to celebrate this special day with you!',
-      'message-signature': 'Citlalli Covarrubias',
-      'rsvp-deadline': 'PLEASE CONFIRM YOUR ATTENDANCE BEFORE JUNE 5, 2027',
+      'message-signature': 'Yatziri Zamudio',
+      'rsvp-deadline': 'PLEASE CONFIRM YOUR ATTENDANCE BEFORE NOVEMBER 20, 2027',
       'rsvp-btn': 'CONFIRM ATTENDANCE',
       'rsvp-instruction': 'CLICK THE BUTTON BELOW TO<br />CONFIRM YOUR ATTENDANCE',
       'rsvp-thankyou': 'Thank You!',
@@ -138,23 +138,24 @@ document.addEventListener('DOMContentLoaded', () => {
       'opt-party-4': '4 Guests',
       'opt-party-5': '5 Guests',
       'modal-title': 'RSVP',
-      'modal-subtitle': "CITLALLI COVARRUBIAS'S QUINCEAÑERA",
+      'modal-subtitle': "YATZIRI ZAMUDIO'S QUINCEAÑERA",
       'modal-success-title': 'RSVP Received!',
       'modal-success-desc': 'Thank you for confirming your attendance. We look forward to celebrating with you!',
-      'footer-date': 'Saturday, July 3, 2027 • Houston, Texas'
+      'modal-decline-desc': 'Thank you for letting us know. You will be missed on this special evening!',
+      'footer-date': 'Saturday, December 18, 2027 • Houston, Texas'
     },
     es: {
       'entry-invited': '¡Estás Invitado!',
-      'entry-subtitle': 'XV AÑOS DE CITLALLI COVARRUBIAS',
+      'entry-subtitle': 'XV AÑOS DE YATZIRI ZAMUDIO',
       'seal-hint-desktop': '✦ CLIC PARA ABRIR ✦',
       'seal-hint-mobile': '✦ TOCA PARA ABRIR ✦',
       'card-quince': 'XV Años',
-      'invite-parents': 'LA FAMILIA COVARRUBIAS Y VILLASEÑOR',
+      'invite-parents': 'LA FAMILIA ZAMUDIO Y OROZCO',
       'invite-preamble': 'TIENEN EL HONOR DE INVITARLE A LA CELEBRACIÓN DE LOS',
       'invite-quince': 'XV Años',
       'invite-daughter': 'DE SU QUERIDA HIJA',
-      'invite-celebrant': 'Citlalli<br>Covarrubias',
-      'invite-date-month': 'JUL',
+      'invite-celebrant': 'Yatziri<br>Zamudio',
+      'invite-date-month': 'DIC',
       'invite-date-day': 'SÁBADO',
       'invite-date-time': 'A LAS 3:00 PM',
       'countdown-title': 'CUENTA REGRESIVA PARA LOS XV AÑOS',
@@ -175,7 +176,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'itin-mass': 'Misa Religiosa',
       'itin-mass-desc': 'St. Michael Catholic Church • 1801 Sage Rd, Houston, TX',
       'itin-entrance': 'Entrada Triunfal',
-      'itin-entrance-desc': 'Bienvenida a Citlalli en sus XV Años',
+      'itin-entrance-desc': 'Bienvenida a Yatziri en sus XV Años',
       'itin-dinner': 'Cena de Gala',
       'itin-dinner-desc': 'Delicioso banquete para compartir juntos',
       'itin-waltz': 'Valses Tradicionales',
@@ -194,7 +195,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'dresscode-title': 'CÓDIGO DE VESTIMENTA',
       'dresscode-subtitle': 'VESTIMENTA FORMAL',
       'dresscode-script': 'Vestimenta Formal',
-      'dresscode-desc': 'Invitamos cordialmente a nuestros invitados a vestir atuendo formal para la celebración de Citlalli.',
+      'dresscode-desc': 'Invitamos cordialmente a nuestros invitados a vestir atuendo formal para la celebración de Yatziri.',
       'dinner-title': 'CENA Y BANQUETE',
       'dinner-subtitle': 'BANQUETE DE RECEPCIÓN',
       'dinner-script': 'Cena y Banquete',
@@ -202,18 +203,18 @@ document.addEventListener('DOMContentLoaded', () => {
       'contact-title': 'PREGUNTAS E INFORMACIÓN',
       'contact-subtitle': 'CONTACTO',
       'contact-script': 'Preguntas e Información',
-      'contact-desc': 'Para cualquier pregunta o mayor información sobre la celebración, por favor contacte a:<br /><strong style="font-family: var(--font-serif); font-size: 1.15rem; color: var(--text-dark); display: block; margin-top: 0.35rem;">Familia Covarrubias Villaseñor: (832) 492-7518</strong>',
+      'contact-desc': 'Para cualquier pregunta o mayor información sobre la celebración, por favor contacte a:<br /><strong style="font-family: var(--font-serif); font-size: 1.15rem; color: var(--text-dark); display: block; margin-top: 0.35rem;">Familia Zamudio Orozco: (832) 492-7518</strong>',
       'photos-title': 'FOTOS Y RECUERDOS',
       'photos-subtitle': 'CAPTURA LA NOCHE',
       'photos-script': 'Fotos y Recuerdos',
-      'photos-desc': '¡Te invitamos a tomar fotos durante toda la noche y compartir tus momentos favoritos con Citlalli!',
+      'photos-desc': '¡Te invitamos a tomar fotos durante toda la noche y compartir tus momentos favoritos con Yatziri!',
       'registry-title': 'NOTA SOBRE REGALOS',
       'registry-subtitle': 'SU PRESENCIA ES NUESTRO MEJOR REGALO',
       'registry-script': 'Nota sobre Regalos',
       'registry-desc': 'Su presencia es el mayor regalo que podría pedir. Sin embargo, si desean honrarme con un detalle, una contribución monetaria será muy apreciada al iniciar este nuevo capítulo de mi vida. ¡Gracias por ser parte de mi día especial!',
       'message-quote': 'Con gran alegría y gratitud, los invito a celebrar uno de los momentos más especiales de mi vida, mis XV Años. Al comenzar este nuevo capítulo, me encantaría compartir este día inolvidable rodeada de las personas que más significan para mí. Su presencia hará que esta celebración sea aún más significativa. ¡Espero celebrar este día tan especial con ustedes!',
-      'message-signature': 'Citlalli Covarrubias',
-      'rsvp-deadline': 'FAVOR DE CONFIRMAR SU ASISTENCIA ANTES DEL 5 DE JUNIO DE 2027',
+      'message-signature': 'Yatziri Zamudio',
+      'rsvp-deadline': 'FAVOR DE CONFIRMAR SU ASISTENCIA ANTES DEL 20 DE NOVIEMBRE DE 2027',
       'rsvp-btn': 'CONFIRMAR ASISTENCIA',
       'rsvp-instruction': 'HAGA CLIC EN EL BOTÓN PARA<br />CONFIRMAR SU ASISTENCIA',
       'rsvp-thankyou': '¡Muchas Gracias!',
@@ -228,10 +229,11 @@ document.addEventListener('DOMContentLoaded', () => {
       'opt-party-4': '4 Personas',
       'opt-party-5': '5 Personas',
       'modal-title': 'CONFIRMAR ASISTENCIA',
-      'modal-subtitle': 'XV AÑOS DE CITLALLI COVARRUBIAS',
+      'modal-subtitle': 'XV AÑOS DE YATZIRI ZAMUDIO',
       'modal-success-title': '¡Confirmación Recibida!',
       'modal-success-desc': '¡Gracias por confirmar su asistencia! Esperamos celebrar este día tan especial con usted.',
-      'footer-date': 'Sábado, 3 de Julio de 2027 • Houston, Texas'
+      'modal-decline-desc': 'Gracias por avisarnos. ¡Lo extrañaremos en esta noche tan especial!',
+      'footer-date': 'Sábado, 18 de Diciembre de 2027 • Houston, Texas'
     }
   };
 
@@ -335,7 +337,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initControlToggles();
 
   /* ─────────────────────────────────────────────────────────────
-     2. AUDIO CONTROLLER & SONG PREVIEW TICKER (Madonna - Vogue)
+     2. AUDIO CONTROLLER & SONG PREVIEW TICKER (Laufey - Winter Wonderland)
      ───────────────────────────────────────────────────────────── */
   const bgAudio = document.getElementById('bg-audio');
   const audioToggleBtn = document.getElementById('audio-toggle-btn');
@@ -452,8 +454,68 @@ document.addEventListener('DOMContentLoaded', () => {
      3. BESPOKE LUXURY ENVELOPE ENTRY CONTROLLER, CONFETTI & PETALS ENGINE
      ───────────────────────────────────────────────────────────── */
 
-  // Canvas Petal & Multi-Shape Confetti Engine (Royal Sage Theme)
-  class WesternPetalConfettiEngine {
+  // Canvas Falling Crystalline Snowflake Confetti Engine (Winter Wonderland Theme)
+  function drawCrystallineSnowflake(ctx, radius, variant = 0) {
+    ctx.beginPath();
+    if (variant === 2) {
+      // Soft delicate 6-petal rosette flake
+      for (let arm = 0; arm < 6; arm++) {
+        ctx.save();
+        ctx.rotate((arm * Math.PI) / 3);
+        ctx.moveTo(0, 0);
+        ctx.quadraticCurveTo(radius * 0.28, -radius * 0.45, 0, -radius);
+        ctx.quadraticCurveTo(-radius * 0.28, -radius * 0.45, 0, 0);
+        ctx.restore();
+      }
+      ctx.fill();
+    } else if (variant === 1) {
+      // Geometric 6-point winter crystal star
+      for (let i = 0; i < 12; i++) {
+        const angle = (i * Math.PI) / 6;
+        const r = i % 2 === 0 ? radius : radius * 0.36;
+        const x = Math.cos(angle) * r;
+        const y = Math.sin(angle) * r;
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.closePath();
+      ctx.fill();
+    } else {
+      // Classic branching 6-arm crystalline snowflake
+      ctx.lineWidth = Math.max(1.05, radius * 0.13);
+      ctx.lineCap = 'round';
+      for (let arm = 0; arm < 6; arm++) {
+        const angle = (arm * Math.PI) / 3;
+        const cos = Math.cos(angle);
+        const sin = Math.sin(angle);
+        const px = -sin;
+        const py = cos;
+        // Main stem
+        ctx.moveTo(0, 0);
+        ctx.lineTo(cos * radius, sin * radius);
+        // Outer V-branch at 65% length
+        const b1 = radius * 0.62;
+        const b1Len = radius * 0.28;
+        ctx.moveTo(cos * b1, sin * b1);
+        ctx.lineTo(cos * (b1 + b1Len * 0.72) + px * b1Len * 0.72, sin * (b1 + b1Len * 0.72) + py * b1Len * 0.72);
+        ctx.moveTo(cos * b1, sin * b1);
+        ctx.lineTo(cos * (b1 + b1Len * 0.72) - px * b1Len * 0.72, sin * (b1 + b1Len * 0.72) - py * b1Len * 0.72);
+        // Inner V-branch at 36% length
+        const b2 = radius * 0.34;
+        const b2Len = radius * 0.18;
+        ctx.moveTo(cos * b2, sin * b2);
+        ctx.lineTo(cos * (b2 + b2Len * 0.72) + px * b2Len * 0.72, sin * (b2 + b2Len * 0.72) + py * b2Len * 0.72);
+        ctx.moveTo(cos * b2, sin * b2);
+        ctx.lineTo(cos * (b2 + b2Len * 0.72) - px * b2Len * 0.72, sin * (b2 + b2Len * 0.72) - py * b2Len * 0.72);
+      }
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(0, 0, Math.max(1.2, radius * 0.14), 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  class WinterSnowflakeEngine {
     constructor(canvasId) {
       this.canvas = document.getElementById(canvasId);
       if (!this.canvas) return;
@@ -472,37 +534,34 @@ document.addEventListener('DOMContentLoaded', () => {
       this.height = (this.canvas.height = window.innerHeight);
     }
 
-    createParticle(initialY = -25) {
+    createParticle(initialY = -28) {
       const isMobile = this.width < 600;
-      const shapes = ['petal', 'ribbon', 'glitter', 'sequin', 'star'];
-      const shape = shapes[Math.floor(Math.random() * shapes.length)];
+      const variants = [0, 0, 1, 2];
+      const variant = variants[Math.floor(Math.random() * variants.length)];
 
-            const colors = [
-        'rgba(212, 175, 55, 0.95)',  // Shimmering royal gold leaf
-        'rgba(201, 159, 87, 0.95)',  // Antique rich gold
-        'rgba(226, 190, 103, 0.95)', // Radiant bright champagne gold
-        'rgba(245, 228, 189, 0.96)', // Warm champagne gold
-        'rgba(255, 255, 255, 0.98)', // Pure translucent white silk
-        'rgba(237, 216, 155, 0.95)', // Soft warm honey gold
-        'rgba(250, 243, 225, 0.95)', // Warm ivory
+      const colors = [
+        'rgba(255, 255, 255, 0.96)', // Crisp snow white
+        'rgba(224, 242, 254, 0.95)', // Ice mist white-blue
+        'rgba(173, 214, 247, 0.94)', // Frost powder blue
+        'rgba(122, 181, 232, 0.90)', // Sky winter blue
+        'rgba(219, 238, 252, 0.95)', // Pale glacier blue
+        'rgba(244, 226, 178, 0.85)', // Soft starlight champagne glint
       ];
 
       return {
         x: Math.random() * this.width,
         y: initialY,
-        shape: shape,
-        size: isMobile ? (Math.random() * 7 + 7) : (Math.random() * 10 + 8),
-        aspectRatio: Math.random() * 1.4 + 1.2,
-        speedY: Math.random() * 1.6 + 0.9,
-        speedX: Math.sin(Math.random() * Math.PI * 2) * 1.1,
+        variant: variant,
+        size: isMobile ? (Math.random() * 6 + 6) : (Math.random() * 8 + 7),
+        speedY: Math.random() * 1.4 + 0.85,
+        speedX: Math.sin(Math.random() * Math.PI * 2) * 0.85,
         rotation: Math.random() * 360,
-        rotationSpeed: (Math.random() - 0.5) * 2.2,
-        swaySpeed: Math.random() * 0.025 + 0.012,
-        swayAmplitude: Math.random() * 32 + 16,
+        rotationSpeed: (Math.random() - 0.5) * 1.6,
+        swaySpeed: Math.random() * 0.02 + 0.01,
+        swayAmplitude: Math.random() * 28 + 14,
         time: Math.random() * 100,
-        opacity: Math.random() * 0.35 + 0.65,
-        color: colors[Math.floor(Math.random() * colors.length)],
-        bend: Math.random() * 0.5 + 0.5
+        opacity: Math.random() * 0.3 + 0.7,
+        color: colors[Math.floor(Math.random() * colors.length)]
       };
     }
 
@@ -511,18 +570,18 @@ document.addEventListener('DOMContentLoaded', () => {
       this.hasTriggeredBurst = true;
       const isMobile = this.width < 600;
 
-      // 1. High-volume top shower cascading across screen
-      const topCount = isMobile ? 55 : 85;
+      // 1. Snowfall shower across viewport
+      const topCount = isMobile ? 52 : 84;
       for (let i = 0; i < topCount; i++) {
         const startY = (Math.random() * -0.65 * this.height) - 10;
         const p = this.createParticle(startY);
-        p.speedY = Math.random() * 3.2 + 1.8;
-        p.speedX = (Math.random() - 0.5) * 3.0;
-        p.rotationSpeed = (Math.random() - 0.5) * 4.5;
+        p.speedY = Math.random() * 2.4 + 1.4;
+        p.speedX = (Math.random() - 0.5) * 2.2;
+        p.rotationSpeed = (Math.random() - 0.5) * 3.2;
         this.particles.push(p);
       }
 
-      // 2. 360-degree radial blast exploding directly from envelope wax seal
+      // 2. 360-degree radial snowflake flurry bursting from the wax seal
       const seal = document.getElementById('wax-seal-btn');
       let originX = this.width / 2;
       let originY = this.height / 2;
@@ -534,16 +593,16 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       }
 
-      const ringCount = isMobile ? 32 : 50;
+      const ringCount = isMobile ? 34 : 54;
       for (let j = 0; j < ringCount; j++) {
         const p = this.createParticle(originY);
-        p.x = originX + (Math.random() - 0.5) * 70;
-        p.y = originY + (Math.random() - 0.5) * 50;
+        p.x = originX + (Math.random() - 0.5) * 60;
+        p.y = originY + (Math.random() - 0.5) * 45;
         const angle = Math.random() * Math.PI * 2;
-        const speed = Math.random() * 4.5 + 2.0;
+        const speed = Math.random() * 4.2 + 1.8;
         p.speedX = Math.cos(angle) * speed;
-        p.speedY = Math.sin(angle) * speed - 1.2;
-        p.rotationSpeed = (Math.random() - 0.5) * 5.5;
+        p.speedY = Math.sin(angle) * speed - 1.1;
+        p.rotationSpeed = (Math.random() - 0.5) * 4.5;
         this.particles.push(p);
       }
     }
@@ -563,7 +622,7 @@ document.addEventListener('DOMContentLoaded', () => {
       for (let i = 0; i < this.particles.length; i++) {
         const p = this.particles[i];
         p.time += p.swaySpeed;
-        p.x += Math.sin(p.time) * (p.swayAmplitude * 0.04) + p.speedX * 0.5;
+        p.x += Math.sin(p.time) * (p.swayAmplitude * 0.036) + p.speedX * 0.45;
         p.y += p.speedY;
         p.rotation += p.rotationSpeed;
 
@@ -572,60 +631,17 @@ document.addEventListener('DOMContentLoaded', () => {
         this.ctx.rotate((p.rotation * Math.PI) / 180);
 
         this.ctx.fillStyle = p.color;
+        this.ctx.strokeStyle = p.color;
         this.ctx.globalAlpha = p.opacity;
-        this.ctx.shadowBlur = 6;
-        this.ctx.shadowColor = 'rgba(92, 140, 111, 0.35)';
+        this.ctx.shadowBlur = 7;
+        this.ctx.shadowColor = 'rgba(72, 138, 199, 0.45)';
 
-        if (p.shape === 'petal') {
-          this.ctx.scale(Math.cos(p.time * 0.8), p.bend);
-          this.ctx.beginPath();
-          this.ctx.moveTo(0, 0);
-          this.ctx.bezierCurveTo(-p.size * 0.7, -p.size * 0.5, -p.size * 0.8, p.size * 0.8, 0, p.size);
-          this.ctx.bezierCurveTo(p.size * 0.8, p.size * 0.8, p.size * 0.7, -p.size * 0.5, 0, 0);
-          this.ctx.closePath();
-          this.ctx.fill();
-        } else if (p.shape === 'ribbon') {
-          this.ctx.scale(Math.cos(p.time * 1.5), Math.sin(p.time * 0.8));
-          this.ctx.beginPath();
-          const w = p.size;
-          const h = p.size * p.aspectRatio;
-          this.ctx.rect(-w / 2, -h / 2, w, h);
-          this.ctx.fill();
-        } else if (p.shape === 'star') {
-          this.ctx.scale(Math.cos(p.time * 1.2), Math.cos(p.time * 1.2));
-          this.ctx.beginPath();
-          const s = p.size * 0.7;
-          this.ctx.moveTo(0, -s);
-          this.ctx.quadraticCurveTo(0, 0, s, 0);
-          this.ctx.quadraticCurveTo(0, 0, 0, s);
-          this.ctx.quadraticCurveTo(0, 0, -s, 0);
-          this.ctx.quadraticCurveTo(0, 0, 0, -s);
-          this.ctx.closePath();
-          this.ctx.fill();
-        } else if (p.shape === 'sequin') {
-          this.ctx.scale(Math.cos(p.time * 1.6), 1);
-          this.ctx.beginPath();
-          this.ctx.arc(0, 0, p.size * 0.45, 0, Math.PI * 2);
-          this.ctx.closePath();
-          this.ctx.fill();
-        } else {
-          // 'glitter' diamond
-          this.ctx.scale(Math.cos(p.time * 1.4), Math.sin(p.time * 1.4));
-          this.ctx.beginPath();
-          const d = p.size * 0.6;
-          this.ctx.moveTo(0, -d);
-          this.ctx.lineTo(d, 0);
-          this.ctx.lineTo(0, d);
-          this.ctx.lineTo(-d, 0);
-          this.ctx.closePath();
-          this.ctx.fill();
-        }
+        drawCrystallineSnowflake(this.ctx, p.size, p.variant);
 
         this.ctx.restore();
 
-        // Check if fallen below viewport
         if (p.y > this.height + 30 || p.x < -40 || p.x > this.width + 40) {
-          const targetContinuousCount = isMobile ? 32 : 54;
+          const targetContinuousCount = isMobile ? 34 : 56;
           if (this.particles.length > targetContinuousCount) {
             this.particles.splice(i, 1);
             i--;
@@ -639,13 +655,33 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  const confettiPetalEngine = new WesternPetalConfettiEngine('entry-canvas');
+  const confettiPetalEngine = new WinterSnowflakeEngine('entry-canvas');
 
-  // DOM Physical Confetti Burst from Wax Seal
+  // Helper to build a crisp inline SVG snowflake DOM element for bursts
+  function createDomSnowflake(size, color) {
+    const svgNS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('width', String(size));
+    svg.setAttribute('height', String(size));
+    svg.style.display = 'block';
+    svg.style.filter = 'drop-shadow(0 2px 5px rgba(59, 119, 171, 0.42))';
+
+    const path = document.createElementNS(svgNS, 'path');
+    path.setAttribute('d', 'M12 1v22M4.2 5.5l15.6 13M19.8 5.5L4.2 18.5M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5M3.8 8.8l3.3-.6-.9-3.3M20.2 15.2l-3.3.6.9 3.3M20.2 8.8l-3.3-.6.9-3.3M3.8 15.2l3.3.6-.9 3.3');
+    path.setAttribute('stroke', color);
+    path.setAttribute('stroke-width', '1.85');
+    path.setAttribute('stroke-linecap', 'round');
+    path.setAttribute('stroke-linejoin', 'round');
+    path.setAttribute('fill', 'none');
+    svg.appendChild(path);
+    return svg;
+  }
+
+  // DOM Snowflake Burst from Wax Seal
   function triggerSealConfetti() {
-    const confettiColors = [
-      '#5c8c6f', '#7eaf92', '#3a634a', '#d4af37', '#f5e4bd',
-      '#e8b6bb', '#ffffff', '#fff8ea', '#c99f57', '#f7d6d9', '#ffd700'
+    const snowflakeColors = [
+      '#ffffff', '#e3f1fc', '#9cc9ee', '#67a6db', '#dceefa', '#f5e4bd'
     ];
     let originX = window.innerWidth / 2;
     let originY = window.innerHeight / 2;
@@ -658,29 +694,24 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
 
-    const count = window.innerWidth < 600 ? 55 : 80;
+    const count = window.innerWidth < 600 ? 46 : 70;
     for (let i = 0; i < count; i++) {
-      const conf = document.createElement('div');
-      conf.className = 'luxury-confetti-particle';
+      const size = Math.round(14 + Math.random() * 14);
+      const color = snowflakeColors[Math.floor(Math.random() * snowflakeColors.length)];
+      const conf = createDomSnowflake(size, color);
+      conf.setAttribute('class', 'luxury-confetti-particle snowflake-confetti');
       conf.style.position = 'fixed';
       conf.style.zIndex = '99999';
-      conf.style.left = originX + 'px';
-      conf.style.top = originY + 'px';
-      const width = (5 + Math.random() * 8);
-      const height = (7 + Math.random() * 12);
-      conf.style.width = width + 'px';
-      conf.style.height = height + 'px';
-      conf.style.backgroundColor = confettiColors[Math.floor(Math.random() * confettiColors.length)];
-      conf.style.borderRadius = Math.random() > 0.4 ? '2px' : '50%';
-      conf.style.boxShadow = '0 2px 6px rgba(45, 79, 59, 0.3)';
+      conf.style.left = (originX - size / 2) + 'px';
+      conf.style.top = (originY - size / 2) + 'px';
       conf.style.pointerEvents = 'none';
 
       const angle = Math.random() * Math.PI * 2;
-      const velocity = 8 + Math.random() * 18;
+      const velocity = 6 + Math.random() * 15;
       let vx = Math.cos(angle) * velocity;
-      let vy = Math.sin(angle) * velocity - 2.8;
+      let vy = Math.sin(angle) * velocity - 2.4;
       let rotation = Math.random() * 360;
-      let rotSpeed = (Math.random() - 0.5) * 16;
+      let rotSpeed = (Math.random() - 0.5) * 10;
 
       document.body.appendChild(conf);
 
@@ -691,13 +722,13 @@ document.addEventListener('DOMContentLoaded', () => {
       const startTime = performance.now();
       function stepAnim(now) {
         const elapsed = (now - startTime) / 1000;
-        posX += vx * 0.98;
+        posX += vx * 0.985 + Math.sin(elapsed * 4 + i) * 0.35;
         posY += vy;
-        vy += 0.4; // gravity
+        vy += 0.24; // gentle winter snow float
         rotation += rotSpeed;
-        opacity -= 0.015;
+        opacity -= 0.011;
 
-        conf.style.transform = `translate(${posX}px, ${posY}px) rotate(${rotation}deg) scale(${Math.max(0, 1 - elapsed * 0.22)})`;
+        conf.style.transform = `translate(${posX}px, ${posY}px) rotate(${rotation}deg) scale(${Math.max(0.2, 1 - elapsed * 0.16)})`;
         conf.style.opacity = Math.max(0, opacity);
 
         if (opacity > 0 && posY < window.innerHeight + 100) {
@@ -758,7 +789,7 @@ document.addEventListener('DOMContentLoaded', () => {
       document.body.classList.add('site-entered');
       const themeMeta = document.getElementById('theme-color-meta') || document.querySelector('meta[name="theme-color"]');
       if (themeMeta) {
-        themeMeta.setAttribute('content', '#ffffff');
+        themeMeta.setAttribute('content', '#edf5fc');
       }
       document.documentElement.classList.add('site-entered');
       if (expandAudioBarFn) {
@@ -818,10 +849,10 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* ─────────────────────────────────────────────────────────────
-     4. COUNTDOWN TIMER ENGINE (SATURDAY, JAN 30, 2027 AT 11:30 AM)
+     4. COUNTDOWN TIMER ENGINE (SATURDAY, DECEMBER 18, 2027 AT 3:00 PM)
      ───────────────────────────────────────────────────────────── */
   // JavaScript Date: Month is 0-indexed (0 = January)
-  const TARGET_DATE = new Date(2027, 6, 3, 15, 0, 0).getTime();
+  const TARGET_DATE = new Date(2027, 11, 18, 15, 0, 0).getTime();
   const AFTER_EVENT_MS = 10 * 60 * 60 * 1000;
 
   const elDays = document.getElementById('cd-days');
@@ -915,80 +946,60 @@ document.addEventListener('DOMContentLoaded', () => {
       ambHeight = ambCanvas.height = window.innerHeight;
     });
 
-    const bokehs = [];
-    const count = window.innerWidth < 600 ? 24 : 40;
+    const snowflakes = [];
+    const count = window.innerWidth < 600 ? 22 : 38;
 
     for (let i = 0; i < count; i++) {
-      const isStarSparkle = Math.random() > 0.60;
-      let particleColor;
-      if (isStarSparkle) {
-        // Celestial stars: warm champagne gold or brilliant diamond white
-        particleColor = Math.random() > 0.35 ? '224, 186, 102' : '255, 255, 255';
-      } else {
-        // Soft cloudy bokeh orbs: luminous pearl white, warm champagne, or liquid gold (ZERO BLUE)
-        const r = Math.random();
-        particleColor = r > 0.55 ? '255, 255, 255' : (r > 0.28 ? '245, 230, 190' : '224, 186, 102');
-      }
-
-      bokehs.push({
+      const r = Math.random();
+      const particleColor = r > 0.4 ? '255, 255, 255' : (r > 0.15 ? '173, 214, 247' : '116, 174, 224');
+      snowflakes.push({
         x: Math.random() * ambWidth,
         y: Math.random() * ambHeight,
-        radius: isStarSparkle ? (Math.random() * 8 + 4) : (Math.random() * 16 + 5),
-        speedY: (Math.random() * 0.20 + 0.05),
-        speedX: (Math.random() - 0.5) * 0.08,
-        baseAlpha: isStarSparkle ? (Math.random() * 0.35 + 0.25) : (Math.random() * 0.22 + 0.08),
-        twinklePhase: Math.random() * Math.PI * 2,
-        twinkleSpeed: Math.random() * 0.02 + 0.008,
-        isStar: isStarSparkle,
+        radius: Math.random() * 6 + 4.5,
+        speedY: Math.random() * 0.42 + 0.22,
+        speedX: (Math.random() - 0.5) * 0.22,
+        rotation: Math.random() * 360,
+        rotSpeed: (Math.random() - 0.5) * 0.8,
+        swayPhase: Math.random() * Math.PI * 2,
+        swaySpeed: Math.random() * 0.018 + 0.008,
+        variant: Math.floor(Math.random() * 3),
+        baseAlpha: Math.random() * 0.35 + 0.45,
         color: particleColor
       });
     }
 
-    function renderBokeh() {
+    function renderAmbientSnow() {
       if (!ambCanvas.isConnected) return;
       ambCtx.clearRect(0, 0, ambWidth, ambHeight);
 
-      for (let i = 0; i < bokehs.length; i++) {
-        const b = bokehs[i];
-        b.y += b.speedY;
-        b.x += b.speedX;
-        b.twinklePhase += b.twinkleSpeed;
+      for (let i = 0; i < snowflakes.length; i++) {
+        const s = snowflakes[i];
+        s.swayPhase += s.swaySpeed;
+        s.y += s.speedY;
+        s.x += s.speedX + Math.sin(s.swayPhase) * 0.35;
+        s.rotation += s.rotSpeed;
 
-        if (b.y > ambHeight + 30) b.y = -30;
-        if (b.x > ambWidth + 30) b.x = -30;
-        if (b.x < -30) b.x = ambWidth + 30;
+        if (s.y > ambHeight + 25) s.y = -25;
+        if (s.x > ambWidth + 25) s.x = -25;
+        if (s.x < -25) s.x = ambWidth + 25;
 
-        const dynamicAlpha = Math.max(0.08, Math.min(0.75, b.baseAlpha + Math.sin(b.twinklePhase) * 0.18));
+        const alpha = Math.max(0.25, Math.min(0.88, s.baseAlpha + Math.sin(s.swayPhase) * 0.12));
 
         ambCtx.save();
-        ambCtx.fillStyle = `rgba(${b.color}, ${dynamicAlpha})`;
-        ambCtx.shadowBlur = b.isStar ? 14 : 8;
-        ambCtx.shadowColor = `rgba(${b.color}, 0.7)`;
-
-        if (b.isStar) {
-          // Render delicate 4-point star sparkle
-          const size = Math.max(5.5, b.radius * 1.25);
-          ambCtx.translate(b.x, b.y);
-          ambCtx.beginPath();
-          ambCtx.moveTo(0, -size);
-          ambCtx.quadraticCurveTo(0, 0, size, 0);
-          ambCtx.quadraticCurveTo(0, 0, 0, size);
-          ambCtx.quadraticCurveTo(0, 0, -size, 0);
-          ambCtx.quadraticCurveTo(0, 0, 0, -size);
-          ambCtx.fill();
-        } else {
-          // Render soft bokeh sphere
-          ambCtx.beginPath();
-          ambCtx.arc(b.x, b.y, b.radius, 0, Math.PI * 2);
-          ambCtx.fill();
-        }
+        ambCtx.translate(s.x, s.y);
+        ambCtx.rotate((s.rotation * Math.PI) / 180);
+        ambCtx.fillStyle = `rgba(${s.color}, ${alpha})`;
+        ambCtx.strokeStyle = `rgba(${s.color}, ${alpha})`;
+        ambCtx.shadowBlur = 6;
+        ambCtx.shadowColor = 'rgba(72, 138, 199, 0.38)';
+        drawCrystallineSnowflake(ambCtx, s.radius, s.variant);
         ambCtx.restore();
       }
 
-      requestAnimationFrame(renderBokeh);
+      requestAnimationFrame(renderAmbientSnow);
     }
 
-    renderBokeh();
+    renderAmbientSnow();
   }
 
   /* ─────────────────────────────────────────────────────────────
@@ -1149,31 +1160,27 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function triggerRsvpConfetti() {
-    const confettiColors = [
-      '#5c8c6f', '#7eaf92', '#3a634a', '#d4af37', '#f5e4bd',
-      '#e8b6bb', '#ffffff', '#fff8ea', '#c99f57', '#f7d6d9', '#ffd700'
+    const snowflakeColors = [
+      '#ffffff', '#e3f1fc', '#9cc9ee', '#5b9bd5', '#dceefa', '#f5e4bd'
     ];
-    const count = window.innerWidth < 600 ? 55 : 80;
+    const count = window.innerWidth < 600 ? 48 : 72;
     for (let i = 0; i < count; i++) {
-      const conf = document.createElement('div');
-      conf.className = 'luxury-confetti-particle';
+      const size = Math.round(14 + Math.random() * 14);
+      const color = snowflakeColors[Math.floor(Math.random() * snowflakeColors.length)];
+      const conf = createDomSnowflake(size, color);
+      conf.setAttribute('class', 'luxury-confetti-particle snowflake-confetti');
       conf.style.position = 'fixed';
-      conf.style.zIndex = '9999';
+      conf.style.zIndex = '99999';
       conf.style.left = '50%';
       conf.style.top = '50%';
-      const width = 6 + Math.random() * 8;
-      const height = 8 + Math.random() * 12;
-      conf.style.width = width + 'px';
-      conf.style.height = height + 'px';
-      conf.style.backgroundColor = confettiColors[Math.floor(Math.random() * confettiColors.length)];
-      conf.style.borderRadius = Math.random() > 0.4 ? '2px' : '50%';
       conf.style.pointerEvents = 'none';
-      conf.style.boxShadow = '0 2px 6px rgba(45, 79, 59, 0.3)';
 
       const angle = Math.random() * Math.PI * 2;
-      const velocity = 8 + Math.random() * 16;
+      const velocity = 7 + Math.random() * 15;
       let vx = Math.cos(angle) * velocity;
-      let vy = Math.sin(angle) * velocity - 2.5;
+      let vy = Math.sin(angle) * velocity - 2.2;
+      let rotation = Math.random() * 360;
+      const rotSpeed = (Math.random() - 0.5) * 9;
 
       document.body.appendChild(conf);
 
@@ -1184,13 +1191,14 @@ document.addEventListener('DOMContentLoaded', () => {
       const anim = setInterval(() => {
         posX += vx * 0.98;
         posY += vy;
-        vy += 0.4; // gravity
-        opacity -= 0.016;
+        vy += 0.28; // gentle snow gravity
+        rotation += rotSpeed;
+        opacity -= 0.012;
 
-        conf.style.transform = `translate(${posX}px, ${posY}px) rotate(${posX * 5}deg)`;
-        conf.style.opacity = opacity;
+        conf.style.transform = `translate(${posX}px, ${posY}px) rotate(${rotation}deg)`;
+        conf.style.opacity = Math.max(0, opacity);
 
-        if (opacity <= 0) {
+        if (opacity <= 0 || posY > window.innerHeight + 100) {
           clearInterval(anim);
           conf.remove();
         }
