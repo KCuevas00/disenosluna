@@ -832,9 +832,9 @@ body.site-entered .lang-control-bar {
 /* ── BAROQUE OVAL FRAME & ROSES CELEBRANT CENTERPIECE ── */
 .baroque-frame-stage {
   position: relative !important;
-  width: 100% !important;
+  width: calc(100% + 4.4rem) !important;
   max-width: none !important;
-  margin: 0.5rem 0 1.2rem !important;
+  margin: 0.4rem -2.2rem 1rem !important;
   display: flex !important;
   justify-content: center !important;
   align-items: center !important;
@@ -845,7 +845,8 @@ body.site-entered .lang-control-bar {
 
 .baroque-frame-container {
   position: relative !important;
-  width: min(88%, 370px) !important;
+  width: 98% !important;
+  max-width: 520px !important;
   aspect-ratio: 864 / 1152 !important;
   margin: 0 auto !important;
   display: flex !important;
@@ -3157,17 +3158,17 @@ body.site-entered .site-footer p {
   }
 }
 
-/* When site is entered, allow fading overlay to complete its transition, but hide if not fading */
-body.site-entered .entry-overlay:not(.fade-out),
-body.site-entered #entry-popup-overlay:not(.fade-out) {
+/* When site is entered, allow opening/fading overlay to complete its transition, but hide if not opening or fading */
+body.site-entered .entry-overlay:not(.is-opened):not(.fade-out),
+body.site-entered #entry-popup-overlay:not(.is-opened):not(.fade-out) {
   display: none !important;
   pointer-events: none !important;
   visibility: hidden !important;
   opacity: 0 !important;
 }
 
-body.site-entered .entry-overlay:not(.fade-out) *,
-body.site-entered #entry-popup-overlay:not(.fade-out) * {
+body.site-entered .entry-overlay:not(.is-opened):not(.fade-out) *,
+body.site-entered #entry-popup-overlay:not(.is-opened):not(.fade-out) * {
   pointer-events: none !important;
   visibility: hidden !important;
 }
@@ -3363,13 +3364,12 @@ html.og-mode .entry-stage-mount {
   -webkit-backface-visibility: hidden;
 }
 
+/* Seamless transition: skip mini letter pop-up and open straight into the actual invitation */
 .luxury-envelope-container.is-opened .env-invitation-card {
-  opacity: 1;
-  visibility: visible;
-  transform: translate(-50%, -50%) scale(1.02);
-  -webkit-transform: translate(-50%, -50%) scale(1.02);
-  z-index: 35;
-  pointer-events: auto;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  display: none !important;
+  pointer-events: none !important;
 }
 
 .card-gold-frame::before {
@@ -4432,9 +4432,9 @@ html.og-mode .entry-stage-mount {
   }
 
   .baroque-frame-stage {
-    width: 100% !important;
+    width: calc(100% + 2.4rem) !important;
     max-width: none !important;
-    margin: 0.8rem 0 1.1rem !important;
+    margin: -0.4rem -1.2rem 0.6rem !important;
     display: flex !important;
     justify-content: center !important;
     align-items: center !important;
@@ -4444,7 +4444,8 @@ html.og-mode .entry-stage-mount {
   }
 
   .baroque-frame-container {
-    width: min(90%, 310px) !important;
+    width: 100% !important;
+    max-width: none !important;
     aspect-ratio: 864 / 1152 !important;
     margin: 0 auto !important;
   }
@@ -6091,10 +6092,10 @@ body.og-preview-mode .entry-lang-picker {
 }
 
 .luxury-envelope-container.is-opened .env-invitation-card {
-  visibility: visible;
-  opacity: 1;
-  transform: translate(-50%, -50%) scale(1.02);
-  -webkit-transform: translate(-50%, -50%) scale(1.02);
+  visibility: hidden !important;
+  opacity: 0 !important;
+  display: none !important;
+  pointer-events: none !important;
 }
 
 /* ── ENRICHMENT MODULES STYLES ── */

@@ -862,13 +862,20 @@ document.addEventListener('DOMContentLoaded', () => {
       applyLanguage('en');
     }
 
-    // 1. Open envelope flap and glide up invitation card
+    // 1. Open envelope flap & render actual invitation underneath immediately for a seamless reveal
     if (overlay) {
       overlay.classList.add('is-opened');
     }
     if (envelope) {
       envelope.classList.add('is-opened');
     }
+    document.body.classList.add('site-entered');
+    document.documentElement.classList.add('site-entered');
+    const themeMeta = document.getElementById('theme-color-meta') || document.querySelector('meta[name="theme-color"]');
+    if (themeMeta) {
+      themeMeta.setAttribute('content', '#ffffff');
+    }
+    triggerScrollReveals();
 
     // 2. Trigger rich celebratory confetti & petals explosion
     try {
@@ -888,17 +895,11 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     } catch (err) {}
 
-    // 4. Smoothly fade out envelope overlay and unveil main site (1600ms: allows card glide presentation)
+    // 4. Seamlessly dissolve envelope overlay straight into the actual invitation (420ms: right as flap opens)
     setTimeout(() => {
       if (overlay) {
         overlay.classList.add('fade-out');
       }
-      document.body.classList.add('site-entered');
-      const themeMeta = document.getElementById('theme-color-meta') || document.querySelector('meta[name="theme-color"]');
-      if (themeMeta) {
-        themeMeta.setAttribute('content', '#ffffff');
-      }
-      document.documentElement.classList.add('site-entered');
       if (expandAudioBarFn) {
         expandAudioBarFn();
       }
@@ -906,9 +907,9 @@ document.addEventListener('DOMContentLoaded', () => {
       window.removeEventListener('touchmove', blockScrollUntilEntered);
       window.removeEventListener('keydown', blockKeysUntilEntered);
       triggerScrollReveals();
-    }, 1600);
+    }, 420);
 
-    // 5. Final cleanup of overlay (2450ms)
+    // 5. Final cleanup of overlay (1350ms)
     setTimeout(() => {
       if (overlay) {
         overlay.style.display = 'none';
@@ -923,7 +924,7 @@ document.addEventListener('DOMContentLoaded', () => {
       setTimeout(() => {
         document.documentElement.style.scrollBehavior = '';
       }, 50);
-    }, 2450);
+    }, 1350);
 
     triggerScrollReveals();
   }
