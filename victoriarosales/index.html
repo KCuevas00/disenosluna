@@ -18,8 +18,8 @@
   <meta property="og:title" content="Victoria Rosales — Quinceañera" />
   <meta property="og:description"
     content="Join us to celebrate Victoria Rosales's Quinceañera! Saturday, July 3, 2027 at Jardín Alma in Jiutepec, Morelos, Mexico." />
-  <meta property="og:image" content="https://disenosluna.com/victoriarosales/photos/og-preview.jpg?v=5" />
-  <meta property="og:image:secure_url" content="https://disenosluna.com/victoriarosales/photos/og-preview.jpg?v=5" />
+  <meta property="og:image" content="https://disenosluna.com/victoriarosales/photos/og-preview.jpg?v=6" />
+  <meta property="og:image:secure_url" content="https://disenosluna.com/victoriarosales/photos/og-preview.jpg?v=6" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -31,7 +31,7 @@
   <meta name="twitter:title" content="Victoria Rosales — Quinceañera" />
   <meta name="twitter:description"
     content="Join us to celebrate Victoria Rosales's Quinceañera! Saturday, July 3, 2027 at Jardín Alma in Jiutepec, Morelos, Mexico." />
-  <meta name="twitter:image" content="https://disenosluna.com/victoriarosales/photos/og-preview.jpg?v=5" />
+  <meta name="twitter:image" content="https://disenosluna.com/victoriarosales/photos/og-preview.jpg?v=6" />
 
   <!-- Favicon / Apple Touch Icon -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3" />
@@ -45,162 +45,78 @@
     href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
     rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=1.1.25" />
+  <link rel="stylesheet" href="style.css?v=1.1.26" />
 </head>
 
 <body>
 
   <!-- ══════════════════════════════════════════════════════════════
-       BESPOKE ENVELOPE ENTRY POPUP
+       ROYAL CREST + FULL-WIDTH ENVELOPE LANDING SCREEN
   ══════════════════════════════════════════════════════════════ -->
-  <div id="entry-popup-overlay" class="entry-overlay" role="dialog" aria-modal="true"
+  <div id="entry-popup-overlay" class="entry-overlay ref-entry-overlay" role="dialog" aria-modal="true"
     aria-label="Invitation for Victoria Rosales's Quinceañera">
 
-    <!-- Subtle ambient background sparkle & bokeh canvas -->
-    <canvas id="ambient-canvas" aria-hidden="true"></canvas>
-
-    <!-- Celestial Parisian Twilight & Golden Star Stardust Backdrop -->
-    <div class="entry-twilight-elements" aria-hidden="true">
-      <!-- Golden Twinkle Stars & Celestial Starbursts -->
-      <div class="twilight-star star-1">✦</div>
-      <div class="twilight-star star-2">★</div>
-      <div class="twilight-star star-3">✧</div>
-      <div class="twilight-star star-4">✦</div>
-      <div class="twilight-star star-5">★</div>
-      <div class="twilight-star star-6">✧</div>
-      <div class="twilight-star star-7">✦</div>
-      <div class="twilight-star star-8">★</div>
-      <div class="twilight-star star-9">✧</div>
-      <div class="twilight-star star-10">✦</div>
-      <div class="twilight-star star-11">⋆</div>
-      <div class="twilight-star star-12">⋆</div>
-
-
+    <!-- Upper half: Ballroom, pearl curtains, champagne satin, ornate XV crest & script name -->
+    <div class="ref-landing-top">
+      <div class="ref-crest-wrap">
+        <img src="photos/xv-baroque-crest.png?v=1" alt="XV Royal Baroque Crest" class="ref-xv-crest" />
+      </div>
+      <div class="ref-name-band">
+        <span class="ref-celebrant-script">Victoria Rosales</span>
+      </div>
     </div>
 
-    <div class="entry-stage-mount">
-      <!-- Subtle Royal Tiara above Envelope -->
-      <div class="envelope-entry-header" id="envelope-header">
-        <div class="header-royal-crown" aria-hidden="true">
-          <img src="photos/crown-flourish.svg" width="60" height="40" alt="" style="filter: drop-shadow(0 4px 10px rgba(184, 134, 11, 0.45));" />
-        </div>
+    <!-- Lower half: Full-width horizontal cream linen envelope with curved V-flap, XV wax seal & bilingual buttons -->
+    <div class="ref-bottom-envelope" id="luxury-envelope" role="button"
+      aria-label="Open invitation for Victoria Rosales's Quinceañera" tabindex="0">
+
+      <!-- Left & right envelope folds with realistic embossed crease shadows -->
+      <svg class="ref-env-folds" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <!-- Left & right bottom triangular shadow seams -->
+        <line x1="0" y1="100" x2="50" y2="44" stroke="rgba(90, 65, 36, 0.24)" stroke-width="4" vector-effect="non-scaling-stroke" />
+        <line x1="100" y1="100" x2="50" y2="44" stroke="rgba(90, 65, 36, 0.24)" stroke-width="4" vector-effect="non-scaling-stroke" />
+        <line x1="0" y1="100" x2="50" y2="44" stroke="rgba(120, 88, 48, 0.5)" stroke-width="1.2" vector-effect="non-scaling-stroke" />
+        <line x1="100" y1="100" x2="50" y2="44" stroke="rgba(120, 88, 48, 0.5)" stroke-width="1.2" vector-effect="non-scaling-stroke" />
+        <line x1="0" y1="99.2" x2="50" y2="43.2" stroke="rgba(255, 252, 245, 0.9)" stroke-width="0.9" vector-effect="non-scaling-stroke" />
+        <line x1="100" y1="99.2" x2="50" y2="43.2" stroke="rgba(255, 252, 245, 0.9)" stroke-width="0.9" vector-effect="non-scaling-stroke" />
+      </svg>
+
+      <!-- Curved V-shaped top flap (gently opens on dissolve) -->
+      <div class="ref-env-flap" id="env-flap">
+        <svg class="ref-flap-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="refFlapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#f7f1e6" />
+              <stop offset="55%" stop-color="#efe5d3" />
+              <stop offset="100%" stop-color="#e5d7bf" />
+            </linearGradient>
+            <filter id="refFlapShadow" x="-10%" y="-10%" width="120%" height="140%">
+              <feDropShadow dx="0" dy="3" stdDeviation="2.6" flood-color="rgba(75, 52, 24, 0.28)" />
+            </filter>
+          </defs>
+          <!-- Soft curved triangular flap matching the reference video -->
+          <path d="M 0,0 L 100,0 L 58,86 Q 50,99 42,86 Z" fill="url(#refFlapGrad)" filter="url(#refFlapShadow)" />
+          <path d="M 0,0.4 L 42,86 Q 50,99 58,86 L 100,0.4" fill="none" stroke="rgba(255, 252, 245, 0.92)" stroke-width="1" vector-effect="non-scaling-stroke" />
+          <path d="M 0,0 L 42,86 Q 50,99 58,86 L 100,0" fill="none" stroke="rgba(130, 96, 52, 0.35)" stroke-width="1.2" vector-effect="non-scaling-stroke" />
+        </svg>
+
+        <!-- Upper flap button: OPEN IN ENGLISH -->
+        <button type="button" class="ref-open-btn ref-btn-en" id="entry-lang-en" data-lang="en">
+          OPEN IN ENGLISH
+        </button>
       </div>
 
-      <div class="luxury-envelope-container" id="luxury-envelope" role="button"
-        aria-label="Click on the wax seal to open the invitation" tabindex="0">
-
-
-
-        <!-- Envelope Back Interior with Diamond Lattice Liner -->
-        <div class="env-back">
-          <div class="env-interior-pattern"></div>
-        </div>
-
-        <!-- Inside Invitation Card (glides up when seal is broken) -->
-        <div class="env-invitation-card" id="env-card">
-
-          <div class="card-gold-frame">
-            <!-- Top Gold Princess Tiara Flourish -->
-            <div class="card-crown-flourish">
-              <svg viewBox="0 0 48 24" width="46" height="23" fill="none" stroke="#d4af37" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="filter: drop-shadow(0 2px 5px rgba(140, 103, 33, 0.3));">
-                <path d="M6 20h36M10 20l-4-12 10 5 8-9 8 9 10-5-4 12H10z" fill="rgba(212,175,55,0.18)" />
-                <circle cx="6" cy="7" r="1.5" fill="#fdf0cd" stroke="#d4af37" stroke-width="0.8" />
-                <circle cx="16" cy="12" r="1.5" fill="#fdf0cd" stroke="#d4af37" stroke-width="0.8" />
-                <circle cx="24" cy="4" r="2.0" fill="#fdf0cd" stroke="#d4af37" stroke-width="0.8" />
-                <circle cx="32" cy="12" r="1.5" fill="#fdf0cd" stroke="#d4af37" stroke-width="0.8" />
-                <circle cx="42" cy="7" r="1.5" fill="#fdf0cd" stroke="#d4af37" stroke-width="0.8" />
-              </svg>
-            </div>
-
-            <!-- Single celebrant portrait in soft arch -->
-            <div class="card-portrait-ring">
-              <span class="card-portrait-arch"><img src="photos/celebrant-cityhall.jpg?v=2" alt="Victoria Rosales" class="card-portrait-img" style="object-position: center 40%;" /></span>
-            </div>
-
-            <!-- Title & Celebrant Name in Fancy Script -->
-            <div class="card-quince-script" data-i18n="card-quince">XV Años</div>
-
-            <h2 class="card-celebrant-name" aria-label="Victoria Rosales">
-              <span class="cn-line">Victoria</span>
-              <span class="cn-line">Rosales</span>
-            </h2>
-
-            <div class="card-flourish-accent" aria-hidden="true">✦ &nbsp; ❦ &nbsp; ✦</div>
-          </div>
-        </div>
-
-        <!-- Envelope Front Pocket (V-cut front facing) -->
-        <div class="env-pocket">
-          <!-- Visible Crease Folds (Embossed Paper Crease & Depth Shadows) -->
-          <svg class="env-folds-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-            <!-- Top diagonal fold creases (visible under flap and when opened) -->
-            <line x1="0" y1="0" x2="50" y2="57.5" stroke="rgba(65, 42, 20, 0.22)" stroke-width="3" vector-effect="non-scaling-stroke" />
-            <line x1="100" y1="0" x2="50" y2="57.5" stroke="rgba(65, 42, 20, 0.22)" stroke-width="3" vector-effect="non-scaling-stroke" />
-            <line x1="0" y1="0" x2="50" y2="57.5" stroke="rgba(95, 65, 36, 0.68)" stroke-width="1.5" vector-effect="non-scaling-stroke" />
-            <line x1="100" y1="0" x2="50" y2="57.5" stroke="rgba(95, 65, 36, 0.68)" stroke-width="1.5" vector-effect="non-scaling-stroke" />
-            <line x1="0" y1="-0.4" x2="50" y2="57.1" stroke="rgba(255, 252, 245, 0.9)" stroke-width="0.8" vector-effect="non-scaling-stroke" />
-            <line x1="100" y1="-0.4" x2="50" y2="57.1" stroke="rgba(255, 252, 245, 0.9)" stroke-width="0.8" vector-effect="non-scaling-stroke" />
-
-            <!-- Bottom diagonal fold creases meeting at center -->
-            <line x1="0" y1="100" x2="50" y2="57.5" stroke="rgba(65, 42, 20, 0.24)" stroke-width="3.5" vector-effect="non-scaling-stroke" />
-            <line x1="100" y1="100" x2="50" y2="57.5" stroke="rgba(65, 42, 20, 0.24)" stroke-width="3.5" vector-effect="non-scaling-stroke" />
-            <line x1="0" y1="100" x2="50" y2="57.5" stroke="rgba(95, 65, 36, 0.72)" stroke-width="1.6" vector-effect="non-scaling-stroke" />
-            <line x1="100" y1="100" x2="50" y2="57.5" stroke="rgba(95, 65, 36, 0.72)" stroke-width="1.6" vector-effect="non-scaling-stroke" />
-            <line x1="0" y1="99.2" x2="50" y2="56.7" stroke="rgba(255, 252, 245, 0.92)" stroke-width="0.8" vector-effect="non-scaling-stroke" />
-            <line x1="100" y1="99.2" x2="50" y2="56.7" stroke="rgba(255, 252, 245, 0.92)" stroke-width="0.8" vector-effect="non-scaling-stroke" />
-          </svg>
-
-          <!-- High-Contrast Tap/Click to Open Hint Badge on Envelope Pocket -->
-          <div class="env-open-badge" aria-hidden="true">
-            <span class="env-open-text open-hint-desktop" data-i18n="seal-hint-desktop">✦ CLICK TO OPEN ✦</span>
-            <span class="env-open-text open-hint-mobile" data-i18n="seal-hint-mobile">✦ TAP TO OPEN ✦</span>
-          </div>
-        </div>
-
-        <!-- Envelope Triangular Top Flap -->
-        <div class="env-flap" id="env-flap">
-          <div class="env-flap-inner"></div>
-
-          <!-- Elegant "You're Invited!" Calligraphy Written Directly on Flap -->
-          <div class="env-flap-headline" aria-hidden="true">
-            <span class="flap-invited-script" data-i18n="entry-invited">You're Invited!</span>
-          </div>
-
-          <!-- Flap edge fold trim (Tactile Embossed Paper Edge & Crease Shadow) -->
-          <svg class="env-flap-edge-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-            <polyline points="0,0 50,100 100,0" fill="none" stroke="rgba(65, 42, 20, 0.3)" stroke-width="3.5"
-              vector-effect="non-scaling-stroke" stroke-linejoin="round" />
-            <polyline points="0,0 50,100 100,0" fill="none" stroke="rgba(95, 65, 36, 0.78)" stroke-width="1.6"
-              vector-effect="non-scaling-stroke" stroke-linejoin="round" />
-            <polyline points="0,-0.5 50,98.8 100,-0.5" fill="none" stroke="rgba(255, 252, 245, 0.95)" stroke-width="0.9"
-              vector-effect="non-scaling-stroke" stroke-linejoin="round" />
-          </svg>
-        </div>
-
-        <!-- Bespoke Luxury Crimson Wax Seal Stamp -->
-        <div class="env-wax-seal-wrapper" id="wax-seal-btn" role="button"
-          aria-label="Break wax seal to open the invitation" tabindex="0">
-          <button type="button" class="wax-seal-btn has-img" aria-label="Open Invitation">
-            <img class="wax-seal-img" src="photos/wax-seal-xv.png?v=1" alt="Molten Gold XV Wax Seal" aria-hidden="true" />
-          </button>
-        </div>
-
-      </div><!-- /.luxury-envelope-container -->
-
-      <!-- Language picker under the envelope: choose the version before opening -->
-      <div class="entry-lang-picker" id="entry-lang-picker" role="group" aria-label="Choose language / Elige idioma">
-        <span class="entry-lang-caption">Language / Idioma</span>
-        <div class="entry-lang-pills">
-          <button type="button" class="entry-lang-btn active" id="entry-lang-en" data-lang="en" aria-pressed="true">
-            <span class="lang-flag" aria-hidden="true">🇺🇸</span> English
-          </button>
-          <button type="button" class="entry-lang-btn" id="entry-lang-es" data-lang="es" aria-pressed="false">
-            <span class="lang-flag" aria-hidden="true">🇲🇽</span> Español
-          </button>
-        </div>
+      <!-- Center Antique Gold XV Wax Seal -->
+      <div class="ref-wax-seal-wrap" id="wax-seal-btn" role="button" aria-label="Break wax seal to open the invitation" tabindex="0">
+        <img class="ref-wax-seal-img" src="photos/wax-seal-xv.png?v=1" alt="Gold XV Wax Seal" aria-hidden="true" />
       </div>
 
-    </div><!-- /.entry-stage-mount -->
+      <!-- Bottom pocket button: ABRIR EN ESPAÑOL -->
+      <button type="button" class="ref-open-btn ref-btn-es" id="entry-lang-es" data-lang="es">
+        ABRIR EN ESPAÑOL
+      </button>
+
+    </div><!-- /.ref-bottom-envelope -->
   </div>
 
   <!-- Falling petals & luxury gold confetti canvas -->
@@ -832,7 +748,7 @@
     <p class="footer-date" data-i18n="footer-date">Saturday, July 3, 2027 • Jiutepec, Morelos, Mexico</p>
   </footer>
 
-  <script src="main.js?v=1.1.9"></script>
+  <script src="main.js?v=1.1.10"></script>
 </body>
 
 </html>

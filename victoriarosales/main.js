@@ -394,7 +394,20 @@ document.addEventListener('DOMContentLoaded', () => {
   if (btnEs) btnEs.addEventListener('click', () => { userSelectedLang = true; applyLanguage('es'); });
   if (btnEn) btnEn.addEventListener('click', () => { userSelectedLang = true; applyLanguage('en'); });
 
-  // Language picker under the envelope (before the invitation is opened)
+  // Reference-style bilingual open buttons on the full-width envelope flap/pocket
+  document.querySelectorAll('.ref-open-btn').forEach(b => {
+    const handleOpenLang = (e) => {
+      e.stopPropagation();
+      e.preventDefault();
+      userSelectedLang = true;
+      applyLanguage(b.dataset.lang === 'es' ? 'es' : 'en');
+      openEnvelope();
+    };
+    b.addEventListener('click', handleOpenLang);
+    b.addEventListener('touchend', handleOpenLang, { passive: false });
+  });
+
+  // Language picker under the envelope (legacy fallback)
   document.querySelectorAll('.entry-lang-btn').forEach(b => {
     b.addEventListener('click', (e) => {
       e.stopPropagation();
