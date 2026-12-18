@@ -5125,11 +5125,13 @@ html.og-mode .entry-stage-mount {
 }
 
 /* ── MATCHING FLORAL & PEARL EDGE SWAGS (OFFSET & HALF-CLIPPED OFF EDGES) ── */
+.hero-section,
 .program-section,
 .venue-section,
 .court-section,
 .guidelines-section,
-.message-section {
+.message-section,
+.rsvp-section {
   overflow-x: clip !important;
 }
 
@@ -5154,6 +5156,21 @@ html.og-mode .entry-stage-mount {
   top: 28%;
 }
 
+/* Offset edge swags inside hero text/countdown area (below baroque oval frame) */
+.floral-edge-swag.hero-edge-right {
+  position: absolute !important;
+  right: calc(-2.2rem - 42px);
+  top: 28%;
+  z-index: 1 !important;
+}
+
+.floral-edge-swag.hero-edge-left {
+  position: absolute !important;
+  left: calc(-2.2rem - 42px);
+  top: 76%;
+  z-index: 1 !important;
+}
+
 .program-header,
 .itinerary,
 .venue-section > *:not(.floral-edge-swag),
@@ -5162,9 +5179,20 @@ html.og-mode .entry-stage-mount {
 .message-stage,
 .duo-grid,
 .giant-rsvp-stage,
+.rsvp-callout-block,
 .rsvp-footer-block {
   position: relative;
   z-index: 2;
+}
+
+@media (max-width: 640px) {
+  .floral-edge-swag.hero-edge-right {
+    right: calc(-1.2rem - 38px);
+  }
+
+  .floral-edge-swag.hero-edge-left {
+    left: calc(-1.2rem - 38px);
+  }
 }
 
 @media (max-width: 480px) {
@@ -5718,7 +5746,7 @@ body.og-preview-mode .entry-lang-picker {
   position: relative;
 }
 
-.invitation-body-content > *:not(.card-bg-watermark-wrap):not(.text-bg-watermark-wrap) {
+.invitation-body-content > *:not(.card-bg-watermark-wrap):not(.text-bg-watermark-wrap):not(.floral-edge-swag) {
   position: relative;
   z-index: 2;
 }
