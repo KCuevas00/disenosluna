@@ -849,7 +849,7 @@ body.site-entered .lang-control-bar {
   position: relative !important;
   width: calc(100% + 4.4rem) !important;
   max-width: none !important;
-  margin: 0.4rem -2.2rem 1rem !important;
+  margin: 0.4rem -2.2rem -2rem !important;
   display: flex !important;
   justify-content: center !important;
   align-items: center !important;
@@ -4449,7 +4449,7 @@ html.og-mode .entry-stage-mount {
   .baroque-frame-stage {
     width: calc(100% + 2.4rem) !important;
     max-width: none !important;
-    margin: -0.4rem -1.2rem 0.6rem !important;
+    margin: -0.4rem -1.2rem -1.6rem !important;
     display: flex !important;
     justify-content: center !important;
     align-items: center !important;
