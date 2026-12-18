@@ -5118,25 +5118,30 @@ html.og-mode .entry-stage-mount {
   box-sizing: border-box;
 }
 
-/* ── MATCHING FLORAL & PEARL EDGE SWAGS (FROM HERO OVAL FRAME) ── */
+/* ── MATCHING FLORAL & PEARL EDGE SWAGS (OFFSET & HALF-CLIPPED OFF EDGES) ── */
+.program-section {
+  overflow-x: clip;
+}
+
 .floral-edge-swag {
   position: absolute;
-  top: 52%;
   transform: translateY(-50%);
-  width: clamp(56px, 16vw, 94px);
+  width: clamp(78px, 22vw, 118px);
   height: auto;
   pointer-events: none;
   z-index: 1;
-  opacity: 0.92;
+  opacity: 0.94;
   filter: drop-shadow(0 6px 14px rgba(74, 55, 32, 0.12));
 }
 
 .floral-edge-swag.edge-left {
-  left: -4px;
+  left: -42px;
+  top: 68%;
 }
 
 .floral-edge-swag.edge-right {
-  right: -4px;
+  right: -42px;
+  top: 28%;
 }
 
 .program-header,
@@ -5149,8 +5154,18 @@ html.og-mode .entry-stage-mount {
 
 @media (max-width: 480px) {
   .floral-edge-swag {
-    width: clamp(48px, 15vw, 68px);
-    opacity: 0.88;
+    width: clamp(72px, 21vw, 96px);
+    opacity: 0.9;
+  }
+
+  .floral-edge-swag.edge-left {
+    left: -38px;
+    top: 68%;
+  }
+
+  .floral-edge-swag.edge-right {
+    right: -38px;
+    top: 28%;
   }
 }
 
