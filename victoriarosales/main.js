@@ -13,7 +13,6 @@ const GOOGLE_SHEETS_RSVP_URL = 'https://script.google.com/macros/s/AKfycbw-sijLf
 const EVENT_SLUG = 'victoriarosales';
 const CLIENT_NAME = "Victoria Rosales's Quinceañera (Maria Contreras)";
 const CLIENT_EMAIL = 'pochitoca@msn.com';
-const GOOGLE_PHOTOS_ALBUM_URL = 'https://photos.app.goo.gl/tAyw2eSEctST7EH1A';
 
 document.addEventListener('DOMContentLoaded', () => {
   // Prevent browser from restoring a previous scroll position
@@ -142,8 +141,6 @@ document.addEventListener('DOMContentLoaded', () => {
       'footer-date': 'Saturday, July 3, 2027 • Jiutepec, Morelos, Mexico',
       'card-pass-for': 'Special Invitation For',
       'pass-banner-tag': 'Special Guest Invitation',
-      'photos-btn': 'SHARE YOUR PHOTOS',
-      'photos-note': 'Google Photos Album • No app needed',
       'label-party-limit': 'Number of Attending Guests *'
     },
     es: {
@@ -234,8 +231,6 @@ document.addEventListener('DOMContentLoaded', () => {
       'footer-date': 'Sábado, 3 de Julio de 2027 • Jiutepec, Morelos, México',
       'card-pass-for': 'Invitación Especial Para',
       'pass-banner-tag': 'Invitación de Honor',
-      'photos-btn': 'SUBIR FOTOS AL ÁLBUM',
-      'photos-note': 'Álbum de Google Fotos • No requiere app',
       'label-party-limit': 'Número de Personas que Asistirán *'
     }
   };
@@ -281,13 +276,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const guestLimit = (parsedLimit && !isNaN(parsedLimit) && parsedLimit > 0) ? parsedLimit : null;
 
   function initPersonalizedFeatures(lang = 'en') {
-    // 1. Google Photos Album Link
-    const photoAlbumBtn = document.getElementById('photo-album-link');
-    if (photoAlbumBtn && GOOGLE_PHOTOS_ALBUM_URL) {
-      photoAlbumBtn.href = GOOGLE_PHOTOS_ALBUM_URL;
-    }
-
-    // 2. Personalized Guest Pass Display
+    // 1. Personalized Guest Pass Display
     const cardPass = document.getElementById('card-personalized-pass');
     const cardPassName = document.getElementById('card-pass-name');
     const cardPassLimit = document.getElementById('card-pass-limit');
