@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Victoria Rosales — Guest Links &amp; Tracker</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3" />
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png?v=3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f7f3ea;
+      --card: #ffffff;
+      --gold: #b8860b;
+      --gold-light: #d4af37;
+      --gold-soft: rgba(212, 175, 55, 0.14);
+      --gold-border: rgba(212, 175, 55, 0.42);
+      --ink: #2b2116;
+      --muted: #766653;
+      --pending-bg: #fff6e0;
+      --pending-ink: #9c6600;
+      --pending-bd: #f0cf7d;
+      --accepted-bg: #e7f6ef;
+      --accepted-ink: #0f6b47;
+      --accepted-bd: #9bd6ba;
+      --declined-bg: #fdecec;
+      --declined-ink: #a62639;
+      --declined-bd: #f2b3bc;
+      --notsent-bg: #f4f1eb;
+      --notsent-ink: #6e6254;
+      --notsent-bd: #ded6c8;
+      --radius: 16px;
+      --shadow: 0 12px 32px rgba(74, 55, 32, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 90% 60% at 50% 0%, rgba(255, 255, 255, 0.85) 0%, rgba(247, 243, 234, 0.4) 60%, rgba(215, 202, 178, 0.3) 100%),
+        url('photos/page-damask-bg.jpg');
+      background-size: 100% auto, cover;
+      background-repeat: no-repeat, repeat-y;
+      background-attachment: scroll;
+      min-height: 100vh;
+      padding: 1.5rem 1rem 3.5rem;
+      line-height: 1.45;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      margin-bottom: 1.4rem;
+    }
+
+    .crown-svg {
+      width: 44px;
+      height: 22px;
+      margin-bottom: 0.35rem;
+      filter: drop-shadow(0 2px 6px rgba(184, 134, 11, 0.3));
+    }
+
+    .header-script {
+      font-family: 'Alex Brush', cursive;
+      font-size: clamp(2.1rem, 7vw, 2.75rem);
+      color: var(--gold);
+      line-height: 1.05;
+      font-weight: 400;
+    }
+
+    .header-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-top: 0.2rem;
+    }
+
+    .header-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 0.3rem;
+    }
+
+    /* Cards */
+    .card {
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1.15rem 1.2rem;
+      margin-bottom: 1rem;
+    }
+
+    /* Stats bar */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0.5rem;
+      text-align: center;
+      padding: 0.85rem 0.6rem;
+    }
+
+    .stat-num {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .stat-num.is-pending { color: var(--pending-ink); }
+    .stat-num.is-accepted { color: var(--accepted-ink); }
+    .stat-num.is-declined { color: var(--declined-ink); }
+
+    .stat-lbl {
+      font-size: 0.62rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-top: 0.25rem;
+    }
+
+    /* Form */
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 92px 86px;
+      gap: 0.6rem;
+      align-items: end;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.3rem;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="search"],
+    select,
+    textarea {
+      width: 100%;
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: var(--ink);
+      background: #fdfbf7;
+      border: 1px solid rgba(184, 134, 11, 0.35);
+      border-radius: 10px;
+      padding: 0.62rem 0.72rem;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.18);
+      background: #fff;
+    }
+
+    .btn-primary {
+      width: 100%;
+      margin-top: 0.75rem;
+      padding: 0.72rem 1rem;
+      border: none;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #8e6712 0%, #b8860b 48%, #d4af37 100%);
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(157, 116, 26, 0.28);
+      transition: transform 0.15s, filter 0.15s;
+    }
+
+    .btn-primary:hover { filter: brightness(1.06); }
+    .btn-primary:active { transform: scale(0.985); }
+
+    /* Bulk toggle */
+    .bulk-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: none;
+      border: none;
+      color: var(--gold);
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 0.75rem;
+      padding: 0.2rem 0;
+    }
+
+    .bulk-toggle:hover { text-decoration: underline; }
+
+    .bulk-box {
+      margin-top: 0.65rem;
+      padding-top: 0.75rem;
+      border-top: 1px dashed var(--gold-border);
+    }
+
+    .bulk-hint {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-bottom: 0.45rem;
+    }
+
+    .btn-secondary {
+      margin-top: 0.5rem;
+      padding: 0.55rem 0.95rem;
+      background: #fdfbf7;
+      border: 1px solid var(--gold-border);
+      border-radius: 9px;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+
+    .btn-secondary:hover { background: var(--gold-soft); }
+
+    /* Toolbar: Search & Filter */
+    .toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .pill {
+      padding: 0.35rem 0.72rem;
+      border-radius: 999px;
+      border: 1px solid var(--notsent-bd);
+      background: #fff;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 0.72rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .pill.active {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #fff;
+    }
+
+    /* Guest list items */
+    .guest-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .guest-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      background: #fff;
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      border-radius: 13px;
+      padding: 0.85rem 0.95rem;
+      box-shadow: 0 4px 14px rgba(74, 55, 32, 0.04);
+    }
+
+    .guest-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+
+    .guest-info { min-width: 0; }
+
+    .guest-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.15;
+      word-break: break-word;
+    }
+
+    .guest-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      margin-top: 0.25rem;
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .tag {
+      background: var(--gold-soft);
+      color: #7c580d;
+      padding: 0.12rem 0.48rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.68rem;
+    }
+
+    /* Status select styled as pill */
+    .status-select {
+      width: auto;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 0.34rem 0.62rem;
+      border-radius: 999px;
+      cursor: pointer;
+      flex-shrink: 0;
+      border-width: 1px;
+      border-style: solid;
+    }
+
+    .status-select.st-not_sent {
+      background: var(--notsent-bg);
+      color: var(--notsent-ink);
+      border-color: var(--notsent-bd);
+    }
+    .status-select.st-pending {
+      background: var(--pending-bg);
+      color: var(--pending-ink);
+      border-color: var(--pending-bd);
+    }
+    .status-select.st-accepted {
+      background: var(--accepted-bg);
+      color: var(--accepted-ink);
+      border-color: var(--accepted-bd);
+    }
+    .status-select.st-declined {
+      background: var(--declined-bg);
+      color: var(--declined-ink);
+      border-color: var(--declined-bd);
+    }
+
+    /* Link bar + actions */
+    .guest-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      padding-top: 0.5rem;
+      border-top: 1px solid rgba(212, 175, 55, 0.16);
+    }
+
+    .link-preview {
+      flex: 1 1 100%;
+      min-width: 0;
+      font-size: 0.7rem;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      background: #faf7f0;
+      padding: 0.36rem 0.55rem;
+      border-radius: 8px;
+      border: 1px solid rgba(212, 175, 55, 0.18);
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.25rem;
+      height: 34px;
+      min-width: 34px;
+      padding: 0 0.5rem;
+      border-radius: 8px;
+      border: 1px solid rgba(212, 175, 55, 0.32);
+      background: #fdfbf7;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.7rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .icon-btn:hover { background: var(--gold-soft); border-color: var(--gold); }
+    .icon-btn.is-wa { color: #128c7e; border-color: rgba(18, 140, 126, 0.32); }
+    .icon-btn.is-wa:hover { background: rgba(37, 211, 102, 0.12); border-color: #128c7e; }
+    .icon-btn.is-del { color: #a62639; border-color: rgba(166, 38, 57, 0.22); }
+    .icon-btn.is-del:hover { background: var(--declined-bg); border-color: #a62639; }
+    .icon-btn.copied {
+      background: var(--accepted-bg);
+      color: var(--accepted-ink);
+      border-color: var(--accepted-bd);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    /* Footer utilities */
+    .utility-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 1.2rem;
+    }
+
+    .foot-note {
+      text-align: center;
+      font-size: 0.7rem;
+      color: var(--muted);
+      margin-top: 0.85rem;
+      line-height: 1.5;
+      padding: 0 0.5rem;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 1.4rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: #2b2116;
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.6rem 1.15rem;
+      border-radius: 999px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s, transform 0.22s;
+      z-index: 99;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 520px) {
+      .form-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .form-grid .field-name {
+        grid-column: 1 / -1;
+      }
+      .stats {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 0.25rem;
+      }
+      .stat-num { font-size: 1.32rem; }
+      .stat-lbl { font-size: 0.55rem; letter-spacing: 0.04em; }
+      .guest-bottom .icon-btn { flex: 1; }
+      .btn-label { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header class="header">
+      <svg class="crown-svg" viewBox="0 0 48 24" fill="none" stroke="#c99f57" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M6 20h36M10 20l-4-12 10 5 8-9 8 9 10-5-4 12H10z" fill="rgba(212,175,55,0.18)" />
+        <circle cx="6" cy="7" r="1.4" fill="#fdf0cd" stroke="#c99f57" stroke-width="0.8" />
+        <circle cx="24" cy="4" r="1.8" fill="#fdf0cd" stroke="#c99f57" stroke-width="0.8" />
+        <circle cx="42" cy="7" r="1.4" fill="#fdf0cd" stroke="#c99f57" stroke-width="0.8" />
+      </svg>
+      <h1 class="header-script">Victoria Rosales</h1>
+      <div class="header-title">Guest Links &amp; Tracker</div>
+      <p class="header-sub">Create personalized invites with reserved seats and track every family</p>
+    </header>
+
+    <!-- Live Summary Stats -->
+    <section class="card stats" aria-label="Guest Summary">
+      <div>
+        <div class="stat-num" id="stat-families">0</div>
+        <div class="stat-lbl">Families</div>
+      </div>
+      <div>
+        <div class="stat-num" id="stat-seats">0</div>
+        <div class="stat-lbl">Seats</div>
+      </div>
+      <div>
+        <div class="stat-num is-pending" id="stat-pending">0</div>
+        <div class="stat-lbl">Pending</div>
+      </div>
+      <div>
+        <div class="stat-num is-accepted" id="stat-accepted">0</div>
+        <div class="stat-lbl">Accepted</div>
+      </div>
+      <div>
+        <div class="stat-num is-declined" id="stat-declined">0</div>
+        <div class="stat-lbl">Declined</div>
+      </div>
+    </section>
+
+    <!-- Add Guest Form -->
+    <section class="card" aria-label="Add Guest">
+      <form id="add-form">
+        <div class="form-grid">
+          <div class="field field-name">
+            <label for="guest-name">Guest / Family Name</label>
+            <input type="text" id="guest-name" placeholder="e.g. Familia Martinez" required />
+          </div>
+          <div class="field">
+            <label for="guest-seats">Seats</label>
+            <input type="number" id="guest-seats" min="1" max="30" value="2" required />
+          </div>
+          <div class="field">
+            <label for="guest-lang">Language</label>
+            <select id="guest-lang">
+              <option value="en">English</option>
+              <option value="es">Español</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn-primary">✦ Generate &amp; Save Link ✦</button>
+      </form>
+
+      <button type="button" class="bulk-toggle" id="bulk-toggle">
+        <span>+ Bulk add multiple families</span>
+      </button>
+
+      <div class="bulk-box" id="bulk-box" hidden>
+        <p class="bulk-hint">One family per line: <strong>Name, Seats</strong> (optional <strong>, es</strong> or <strong>, en</strong>). Example: <code>Familia Lopez, 4, es</code></p>
+        <textarea id="bulk-input" rows="4" placeholder="Familia Martinez, 4&#10;Tía Rosa, 2, es&#10;John &amp; Sarah, 2, en"></textarea>
+        <button type="button" class="btn-secondary" id="bulk-add-btn">Add All to List</button>
+      </div>
+    </section>
+
+    <!-- Search, Filter & List -->
+    <section class="card" aria-label="Saved Guest List">
+      <div class="toolbar">
+        <input type="search" id="search-input" placeholder="Search family name..." />
+        <div class="filter-pills" id="filter-pills">
+          <button type="button" class="pill active" data-filter="all">All</button>
+          <button type="button" class="pill" data-filter="not_sent">Not Sent</button>
+          <button type="button" class="pill" data-filter="pending">Pending</button>
+          <button type="button" class="pill" data-filter="accepted">Accepted</button>
+          <button type="button" class="pill" data-filter="declined">Declined</button>
+        </div>
+      </div>
+
+      <div class="guest-list" id="guest-list"></div>
+    </section>
+
+    <!-- Utilities -->
+    <div class="utility-bar">
+      <button type="button" class="btn-secondary" id="export-csv-btn">Export CSV</button>
+      <button type="button" class="btn-secondary" id="export-json-btn">Save Backup</button>
+      <button type="button" class="btn-secondary" id="import-json-btn">Restore Backup</button>
+      <input type="file" id="import-file" accept=".json" hidden />
+    </div>
+
+    <p class="foot-note">
+      Your list saves automatically on this device. Tapping <strong>Copy</strong> or <strong>WhatsApp</strong> switches a family from <em>Not Sent</em> to <em>Pending</em>. Tap any status badge to mark <strong>Accepted</strong> or <strong>Declined</strong> when they RSVP. Use <strong>Save Backup</strong> to move your list to another device.
+    </p>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const BASE_URL = 'https://disenosluna.com/victoriarosales/';
+    const STORAGE_KEY = 'victoriarosales_guest_links_v1';
+
+    let guests = loadGuests();
+    let activeFilter = 'all';
+    let searchQuery = '';
+
+    const $ = (id) => document.getElementById(id);
+
+    function loadGuests() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? JSON.parse(raw) : [];
+      } catch {
+        return [];
+      }
+    }
+
+    function saveGuests() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(guests));
+    }
+
+    function buildLink(g) {
+      const params = new URLSearchParams();
+      params.set('to', g.name);
+      params.set('limit', String(g.seats));
+      if (g.lang === 'es') params.set('lang', 'es');
+      return `${BASE_URL}?${params.toString()}`;
+    }
+
+    function buildMessage(g) {
+      const url = buildLink(g);
+      if (g.lang === 'es') {
+        const seatTxt = g.seats === 1 ? '1 pase reservado' : `${g.seats} pases reservados`;
+        return `¡Hola ${g.name}! 💕 Con mucho cariño los invitamos a los XV Años de Victoria Rosales (sábado 3 de julio de 2027). Les reservamos ${seatTxt}. Pueden abrir su invitación y confirmar aquí: ${url}`;
+      }
+      const seatTxt = g.seats === 1 ? '1 reserved seat' : `${g.seats} reserved seats`;
+      return `Hi ${g.name}! 💕 We warmly invite you to Victoria Rosales's Quinceañera on Saturday, July 3, 2027. We have ${seatTxt} for you. Open your invitation and RSVP here: ${url}`;
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const t = $('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+    }
+
+    function copyText(text, okMsg, btn) {
+      const done = () => {
+        showToast(okMsg);
+        if (btn) {
+          btn.classList.add('copied');
+          setTimeout(() => btn.classList.remove('copied'), 1200);
+        }
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+      } else {
+        fallbackCopy(text, done);
+      }
+    }
+
+    function fallbackCopy(text, cb) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch {}
+      document.body.removeChild(ta);
+      cb();
+    }
+
+    function updateStats() {
+      const totalFamilies = guests.length;
+      const totalSeats = guests.reduce((s, g) => s + (Number(g.seats) || 0), 0);
+      const pending = guests.filter((g) => g.status === 'pending').reduce((s, g) => s + (Number(g.seats) || 0), 0);
+      const accepted = guests.filter((g) => g.status === 'accepted').reduce((s, g) => s + (Number(g.seats) || 0), 0);
+      const declined = guests.filter((g) => g.status === 'declined').reduce((s, g) => s + (Number(g.seats) || 0), 0);
+      $('stat-families').textContent = totalFamilies;
+      $('stat-seats').textContent = totalSeats;
+      $('stat-pending').textContent = pending;
+      $('stat-accepted').textContent = accepted;
+      $('stat-declined').textContent = declined;
+    }
+
+    function markSentIfUnsent(g) {
+      if (g.status === 'not_sent') {
+        g.status = 'pending';
+        saveGuests();
+        render();
+      }
+    }
+
+    function render() {
+      updateStats();
+      const list = $('guest-list');
+      const filtered = guests.filter((g) => {
+        if (activeFilter !== 'all' && g.status !== activeFilter) return false;
+        if (searchQuery && !g.name.toLowerCase().includes(searchQuery)) return false;
+        return true;
+      });
+
+      if (!filtered.length) {
+        list.innerHTML = `<div class="empty-state">${
+          guests.length
+            ? 'No families match that filter.'
+            : 'No guest links yet — add a family above to generate your first personalized invite!'
+        }</div>`;
+        return;
+      }
+
+      list.innerHTML = '';
+      filtered.forEach((g) => {
+        const url = buildLink(g);
+        const waUrl = `https://wa.me/?text=${encodeURIComponent(buildMessage(g))}`;
+
+        const row = document.createElement('div');
+        row.className = 'guest-row';
+
+        const top = document.createElement('div');
+        top.className = 'guest-top';
+
+        const info = document.createElement('div');
+        info.className = 'guest-info';
+        const seatLabel = g.seats === 1 ? '1 seat' : `${g.seats} seats`;
+        info.innerHTML = `
+          <div class="guest-name"></div>
+          <div class="guest-meta">
+            <span class="tag">${seatLabel}</span>
+            <span class="tag">${g.lang.toUpperCase()}</span>
+          </div>
+        `;
+        info.querySelector('.guest-name').textContent = g.name;
+
+        const statusSel = document.createElement('select');
+        statusSel.className = `status-select st-${g.status}`;
+        statusSel.setAttribute('aria-label', `Status for ${g.name}`);
+        [
+          ['not_sent', 'Not Sent'],
+          ['pending', 'Pending'],
+          ['accepted', 'Accepted'],
+          ['declined', 'Declined']
+        ].forEach(([val, label]) => {
+          const opt = document.createElement('option');
+          opt.value = val;
+          opt.textContent = label;
+          if (g.status === val) opt.selected = true;
+          statusSel.appendChild(opt);
+        });
+        statusSel.addEventListener('change', () => {
+          g.status = statusSel.value;
+          saveGuests();
+          render();
+          showToast(`${g.name}: ${statusSel.options[statusSel.selectedIndex].text}`);
+        });
+
+        top.appendChild(info);
+        top.appendChild(statusSel);
+
+        const bottom = document.createElement('div');
+        bottom.className = 'guest-bottom';
+
+        const linkBox = document.createElement('div');
+        linkBox.className = 'link-preview';
+        linkBox.title = url;
+        linkBox.textContent = url.replace('https://', '');
+
+        const copyBtn = document.createElement('button');
+        copyBtn.type = 'button';
+        copyBtn.className = 'icon-btn';
+        copyBtn.title = 'Copy personalized link';
+        copyBtn.innerHTML = `
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span class="btn-label">Copy</span>
+        `;
+        copyBtn.addEventListener('click', () => {
+          copyText(url, `Copied link for ${g.name}`, copyBtn);
+          markSentIfUnsent(g);
+        });
+
+        const msgBtn = document.createElement('button');
+        msgBtn.type = 'button';
+        msgBtn.className = 'icon-btn';
+        msgBtn.title = 'Copy full invite message';
+        msgBtn.innerHTML = `
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        `;
+        msgBtn.addEventListener('click', () => {
+          copyText(buildMessage(g), `Copied message for ${g.name}`, msgBtn);
+          markSentIfUnsent(g);
+        });
+
+        const waBtn = document.createElement('a');
+        waBtn.href = waUrl;
+        waBtn.target = '_blank';
+        waBtn.rel = 'noopener noreferrer';
+        waBtn.className = 'icon-btn is-wa';
+        waBtn.title = 'Share on WhatsApp';
+        waBtn.innerHTML = `
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        `;
+        waBtn.addEventListener('click', () => markSentIfUnsent(g));
+
+        const prevBtn = document.createElement('a');
+        prevBtn.href = url;
+        prevBtn.target = '_blank';
+        prevBtn.rel = 'noopener noreferrer';
+        prevBtn.className = 'icon-btn';
+        prevBtn.title = 'Preview invitation';
+        prevBtn.innerHTML = `
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        `;
+
+        const delBtn = document.createElement('button');
+        delBtn.type = 'button';
+        delBtn.className = 'icon-btn is-del';
+        delBtn.title = 'Delete family';
+        delBtn.innerHTML = `
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg>
+        `;
+        delBtn.addEventListener('click', () => {
+          if (confirm(`Remove "${g.name}" from the list?`)) {
+            guests = guests.filter((x) => x.id !== g.id);
+            saveGuests();
+            render();
+            showToast(`Removed ${g.name}`);
+          }
+        });
+
+        bottom.appendChild(linkBox);
+        bottom.appendChild(copyBtn);
+        bottom.appendChild(msgBtn);
+        bottom.appendChild(waBtn);
+        bottom.appendChild(prevBtn);
+        bottom.appendChild(delBtn);
+
+        row.appendChild(top);
+        row.appendChild(bottom);
+        list.appendChild(row);
+      });
+    }
+
+    // Add single guest
+    $('add-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = $('guest-name').value.trim();
+      const seats = Math.max(1, parseInt($('guest-seats').value, 10) || 1);
+      const lang = $('guest-lang').value === 'es' ? 'es' : 'en';
+      if (!name) return;
+
+      const entry = {
+        id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+        name,
+        seats,
+        lang,
+        status: 'not_sent'
+      };
+      guests.unshift(entry);
+      saveGuests();
+      render();
+      $('guest-name').value = '';
+      $('guest-name').focus();
+      copyText(buildLink(entry), `Saved & copied link for ${name}`);
+    });
+
+    // Bulk toggle & add
+    $('bulk-toggle').addEventListener('click', () => {
+      const box = $('bulk-box');
+      box.hidden = !box.hidden;
+    });
+
+    $('bulk-add-btn').addEventListener('click', () => {
+      const lines = $('bulk-input').value.split('\n').map((l) => l.trim()).filter(Boolean);
+      const defaultLang = $('guest-lang').value === 'es' ? 'es' : 'en';
+      let added = 0;
+      lines.reverse().forEach((line) => {
+        const parts = line.split(/,|\s+-\s+/).map((p) => p.trim()).filter(Boolean);
+        const name = parts[0];
+        if (!name) return;
+        const seats = Math.max(1, parseInt(parts[1], 10) || 2);
+        const rawLang = (parts[2] || defaultLang).toLowerCase();
+        const lang = rawLang.startsWith('es') ? 'es' : 'en';
+        guests.unshift({
+          id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6) + added,
+          name,
+          seats,
+          lang,
+          status: 'not_sent'
+        });
+        added++;
+      });
+      if (added) {
+        saveGuests();
+        render();
+        $('bulk-input').value = '';
+        $('bulk-box').hidden = true;
+        showToast(`Added ${added} ${added === 1 ? 'family' : 'families'}`);
+      }
+    });
+
+    // Search & filter
+    $('search-input').addEventListener('input', (e) => {
+      searchQuery = e.target.value.trim().toLowerCase();
+      render();
+    });
+
+    $('filter-pills').addEventListener('click', (e) => {
+      const btn = e.target.closest('.pill');
+      if (!btn) return;
+      document.querySelectorAll('.pill').forEach((p) => p.classList.remove('active'));
+      btn.classList.add('active');
+      activeFilter = btn.dataset.filter;
+      render();
+    });
+
+    // Export CSV
+    $('export-csv-btn').addEventListener('click', () => {
+      if (!guests.length) return showToast('No guests to export');
+      const statusMap = { not_sent: 'Not Sent', pending: 'Pending', accepted: 'Accepted', declined: 'Declined' };
+      const rows = [['Family', 'Seats', 'Language', 'Status', 'Link']];
+      guests.forEach((g) => {
+        rows.push([g.name, g.seats, g.lang.toUpperCase(), statusMap[g.status] || g.status, buildLink(g)]);
+      });
+      const csv = rows.map((r) => r.map((v) => `"${String(v).replace(/"/g, '""')}"`).join(',')).join('\n');
+      downloadFile('victoria-rosales-guest-links.csv', csv, 'text/csv;charset=utf-8;');
+      showToast('Exported CSV');
+    });
+
+    // Export JSON backup
+    $('export-json-btn').addEventListener('click', () => {
+      if (!guests.length) return showToast('No guests to back up');
+      downloadFile('victoria-rosales-backup.json', JSON.stringify(guests, null, 2), 'application/json');
+      showToast('Saved backup file');
+    });
+
+    // Import JSON backup
+    $('import-json-btn').addEventListener('click', () => $('import-file').click());
+    $('import-file').addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          if (!Array.isArray(parsed)) throw new Error('Invalid');
+          guests = parsed.filter((g) => g && g.name);
+          saveGuests();
+          render();
+          showToast(`Restored ${guests.length} families`);
+        } catch {
+          showToast('Could not read backup file');
+        }
+      };
+      reader.readAsText(file);
+      e.target.value = '';
+    });
+
+    function downloadFile(name, content, type) {
+      const blob = new Blob([content], { type });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = name;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    }
+
+    render();
+  </script>
+</body>
+</html>
