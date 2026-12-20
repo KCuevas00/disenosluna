@@ -141,6 +141,8 @@ document.addEventListener('DOMContentLoaded', () => {
       'footer-date': 'Saturday, July 3, 2027 • Jiutepec, Morelos, Mexico',
       'card-pass-for': 'Special Invitation For',
       'pass-banner-tag': 'Special Guest Invitation',
+      'photos-btn': 'SHARE YOUR PHOTOS',
+      'photos-note': 'Shared Photo Album • No app needed',
       'label-party-limit': 'Number of Attending Guests *'
     },
     es: {
@@ -231,6 +233,8 @@ document.addEventListener('DOMContentLoaded', () => {
       'footer-date': 'Sábado, 3 de Julio de 2027 • Jiutepec, Morelos, México',
       'card-pass-for': 'Invitación Especial Para',
       'pass-banner-tag': 'Invitación de Honor',
+      'photos-btn': 'SUBIR FOTOS AL ÁLBUM',
+      'photos-note': 'Álbum Compartido • No requiere app',
       'label-party-limit': 'Número de Personas que Asistirán *'
     }
   };

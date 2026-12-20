@@ -36,7 +36,7 @@ Dedication Message: >
   Your presence would make this celebration even more meaningful.
   I hope to celebrate this special day with you!
 Court of Honor:
-  Chambelánes: Ian Madrigal, Joshua Temores, Diego Lopez , Tomas Bernardino
+  Chambelánes: Ian Madrigal, Joshua Temores, Diego Lopez , Tomas Romero
 Dress Code: Formal
 Gift Registry: >
   Your presence is the greatest gift I could ask for. However, if you wish to honor me with a gift, a monetary contribution would be greatly appreciated as I begin this new chapter of my life. Thank you for being part of my special day!
@@ -100,7 +100,7 @@ As I begin this new chapter, I would love to share this unforgettable day surrou
 Your presence would make this celebration even more meaningful.
 I hope to celebrate this special day with you!
 Court of Honor
-Chambelánes: Ian Madrigal, Joshua Temores, Diego Lopez , Tomas Bernardino
+Chambelánes: Ian Madrigal, Joshua Temores, Diego Lopez , Tomas Romero
 Dress Code
 Formal
 Gift Registry
