@@ -1224,3 +1224,53 @@ body.modal-open {
   background: #166534;
   transform: translateY(-1px);
 }
+
+/* ═════════════════════════════════════════════════════════════════════
+   OPEN INVITATION NOTE (NO RSVP REQUIRED)
+   ═════════════════════════════════════════════════════════════════════ */
+.open-invite-wrapper {
+  margin-top: clamp(0.25rem, 0.8vh, 0.55rem);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.28rem;
+  z-index: 10;
+  text-align: center;
+}
+
+.open-invite-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.32rem 0.9rem;
+  border-top: 1px solid rgba(201, 159, 87, 0.5);
+  border-bottom: 1px solid rgba(201, 159, 87, 0.5);
+}
+
+.open-invite-sparkle {
+  color: var(--gold-primary);
+  font-size: 0.68rem;
+  line-height: 1;
+  opacity: 0.9;
+}
+
+.open-invite-label {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--text-dark);
+}
+
+.open-invite-subtext {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.98rem;
+  color: var(--text-muted);
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+}

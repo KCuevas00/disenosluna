@@ -115,8 +115,8 @@ document.addEventListener('DOMContentLoaded', () => {
       'message-quote': 'With love and gratitude, we invite you to celebrate Alexa’s 15th birthday! Your presence will make this special milestone even more meaningful. Join us for an unforgettable evening filled with love, joy, and beautiful memories.',
       'message-signature': 'Alexa S. Laco Deharo',
       'rsvp-deadline': 'PLEASE CONFIRM YOUR ATTENDANCE BEFORE JANUARY 5, 2027',
-      'rsvp-btn': 'CONFIRM ATTENDANCE',
-      'rsvp-instruction': 'CLICK THE BUTTON BELOW TO<br />CONFIRM YOUR ATTENDANCE',
+      'rsvp-btn': 'RSVP CLOSED',
+      'rsvp-instruction': 'RSVP IS NOW CLOSED.<br />THANK YOU FOR RESPONDING!',
       'rsvp-thankyou': 'Thank You!',
       'modal-title': "Confirm Attendance for Alexa S. Laco Deharo's Quinceañera",
       'modal-subtitle': 'Saturday, January 30, 2027 • Lancaster &amp; Palmdale, CA',
@@ -214,8 +214,8 @@ document.addEventListener('DOMContentLoaded', () => {
       'message-quote': 'Con amor y gratitud, ¡te invitamos a celebrar los 15 años de Alexa! Tu presencia hará que este momento tan especial sea aún más significativo. Acompáñanos a una velada inolvidable llena de amor, alegría y hermosos recuerdos.',
       'message-signature': 'Alexa S. Laco Deharo',
       'rsvp-deadline': 'POR FAVOR CONFIRMAR ASISTENCIA ANTES DEL 5 DE ENERO, 2027',
-      'rsvp-btn': 'CONFIRMAR ASISTENCIA',
-      'rsvp-instruction': 'HAZ CLIC EN EL BOTÓN PARA<br />CONFIRMAR TU ASISTENCIA',
+      'rsvp-btn': 'RSVP CERRADO',
+      'rsvp-instruction': 'EL RSVP ESTÁ CERRADO.<br />¡GRACIAS POR RESPONDER!',
       'rsvp-thankyou': '¡Gracias!',
       'modal-title': 'Confirmar Asistencia - XV Años de Alexa S. Laco Deharo',
       'modal-subtitle': 'Sábado, 30 de Enero de 2027 • Lancaster y Palmdale, CA',
@@ -1013,6 +1013,7 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ─────────────────────────────────────────────────────────────
      7. RSVP MODAL & SUBMISSION SYSTEM
      ───────────────────────────────────────────────────────────── */
+  const RSVP_CLOSED = true;
   const rsvpModal = document.getElementById('rsvp-modal');
   const openModalBtn = document.getElementById('open-rsvp-modal-btn');
   const closeModalBtn = document.getElementById('close-modal-btn');
@@ -1022,7 +1023,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const successAlert = document.getElementById('modal-success-alert');
 
   function openRsvpModal() {
-    if (!rsvpModal) return;
+    if (RSVP_CLOSED || !rsvpModal) return;
     rsvpModal.classList.add('is-active');
     rsvpModal.setAttribute('aria-hidden', 'false');
     document.body.classList.add('modal-open');
@@ -1038,7 +1039,9 @@ document.addEventListener('DOMContentLoaded', () => {
     document.body.classList.remove('modal-open');
   }
 
-  if (openModalBtn) openModalBtn.addEventListener('click', openRsvpModal);
+  if (openModalBtn && !RSVP_CLOSED) {
+    openModalBtn.addEventListener('click', openRsvpModal);
+  }
   if (closeModalBtn) closeModalBtn.addEventListener('click', closeRsvpModal);
 
   if (rsvpModal) {
@@ -1048,6 +1051,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   async function processRsvp(isAttending) {
+    if (RSVP_CLOSED) return;
     const nameInput = document.getElementById('guest-fullname');
     const phoneInput = document.getElementById('guest-phone');
     const partySelect = document.getElementById('guest-party-size');

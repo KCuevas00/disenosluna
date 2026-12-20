@@ -45,7 +45,7 @@
     href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
     rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=9.35.0" />
+  <link rel="stylesheet" href="style.css?v=9.36.0" />
 </head>
 
 <body>
@@ -674,15 +674,15 @@
 
         <!-- Ribbon Banner Button -->
         <div class="ribbon-btn-wrapper scroll-fade-in delay-1">
-          <button id="open-rsvp-modal-btn" class="blush-ribbon-btn" type="button">
+          <button id="open-rsvp-modal-btn" class="blush-ribbon-btn is-closed" type="button" disabled aria-disabled="true">
             <span class="ribbon-tail left"></span>
-            <span class="ribbon-center" data-i18n="rsvp-btn">CONFIRM ATTENDANCE</span>
+            <span class="ribbon-center" data-i18n="rsvp-btn">RSVP CLOSED</span>
             <span class="ribbon-tail right"></span>
           </button>
         </div>
 
         <p class="rsvp-instruction-text scroll-fade-in delay-2" data-i18n="rsvp-instruction">
-          CLICK THE BUTTON BELOW TO<br />CONFIRM YOUR ATTENDANCE
+          RSVP IS NOW CLOSED.<br />THANK YOU FOR RESPONDING!
         </p>
 
         <div class="rsvp-thank-you scroll-fade-in delay-3" data-i18n="rsvp-thankyou">
@@ -776,7 +776,7 @@
     <p class="footer-date" data-i18n="footer-date">Saturday, January 30, 2027</p>
   </footer>
 
-  <script src="main.js?v=9.35.0"></script>
+  <script src="main.js?v=9.36.0"></script>
 </body>
 
 </html>
