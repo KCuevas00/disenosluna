@@ -122,6 +122,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'message-signature': 'Victoria Rosales',
       'rsvp-deadline': 'PLEASE CONFIRM YOUR ATTENDANCE BEFORE JUNE 5, 2027',
       'rsvp-btn': 'CONFIRM ATTENDANCE',
+      'floating-rsvp-btn': 'RSVP NOW',
       'rsvp-instruction': 'CLICK THE BUTTON BELOW TO<br />CONFIRM YOUR ATTENDANCE',
       'rsvp-thankyou': 'Thank You!',
       'btn-accept': 'Joyfully Accept',
@@ -214,6 +215,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'message-signature': 'Victoria Rosales',
       'rsvp-deadline': 'FAVOR DE CONFIRMAR SU ASISTENCIA ANTES DEL 5 DE JUNIO DE 2027',
       'rsvp-btn': 'CONFIRMAR ASISTENCIA',
+      'floating-rsvp-btn': 'CONFIRMAR',
       'rsvp-instruction': 'HAGA CLIC EN EL BOTÓN PARA<br />CONFIRMAR SU ASISTENCIA',
       'rsvp-thankyou': '¡Muchas Gracias!',
       'btn-accept': 'Acepto con gusto',
@@ -353,6 +355,22 @@ document.addEventListener('DOMContentLoaded', () => {
       if (nameInput && (!nameInput.value || nameInput.dataset.prefilled === 'true')) {
         nameInput.value = guestParam;
         nameInput.dataset.prefilled = 'true';
+      }
+    }
+
+    // Floating Bottom RSVP Pill Seat Badge
+    const floatingSep = document.getElementById('floating-rsvp-sep');
+    const floatingSeats = document.getElementById('floating-rsvp-seats');
+    if (floatingSeats && floatingSep) {
+      if (guestLimit) {
+        floatingSeats.textContent = lang === 'es'
+          ? (guestLimit === 1 ? '1 Lugar' : `${guestLimit} Lugares`)
+          : (guestLimit === 1 ? '1 Seat' : `${guestLimit} Seats`);
+        floatingSep.hidden = false;
+        floatingSeats.hidden = false;
+      } else {
+        floatingSep.hidden = true;
+        floatingSeats.hidden = true;
       }
     }
 
@@ -1164,8 +1182,24 @@ document.addEventListener('DOMContentLoaded', () => {
     document.body.classList.remove('modal-open');
   }
 
+  const floatingRsvpBar = document.getElementById('floating-rsvp-bar');
+  const floatingRsvpBtn = document.getElementById('floating-rsvp-btn');
+  const rsvpSection = document.getElementById('rsvp');
+
   if (openModalBtn) openModalBtn.addEventListener('click', openRsvpModal);
+  if (floatingRsvpBtn) floatingRsvpBtn.addEventListener('click', openRsvpModal);
   if (closeModalBtn) closeModalBtn.addEventListener('click', closeRsvpModal);
+
+  if (floatingRsvpBar && rsvpSection && 'IntersectionObserver' in window) {
+    const rsvpObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        floatingRsvpBar.classList.toggle('is-hidden', entry.isIntersecting);
+      });
+    }, {
+      threshold: 0.12
+    });
+    rsvpObserver.observe(rsvpSection);
+  }
 
   if (rsvpModal) {
     rsvpModal.addEventListener('click', (e) => {
@@ -1266,6 +1300,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (targetBtn) {
         targetBtn.innerHTML = currentLang === 'en' ? '<span>✓ Saved!</span>' : '<span>✓ ¡Guardado!</span>';
       }
+      document.body.classList.add('rsvp-submitted');
     } catch (err) {
       console.error('[RSVP Error]:', err);
       alert(currentLang === 'en'
