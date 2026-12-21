@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'card-quince': 'XV Años',
       'invite-parents': 'THE ROSALES FAMILY',
       'invite-preamble': 'CORDIALLY INVITES YOU TO CELEBRATE THE',
-      'invite-quince': 'Quinceañera',
+      'invite-quince': 'XV Años',
       'invite-daughter': 'OF THEIR BELOVED DAUGHTER',
       'invite-celebrant': 'Victoria<br>Rosales',
       'invite-date-month': 'JUL',
