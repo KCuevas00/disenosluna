@@ -45,7 +45,7 @@
     href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
     rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=1.1.27" />
+  <link rel="stylesheet" href="style.css?v=1.1.28" />
 </head>
 
 <body>
@@ -639,44 +639,42 @@
         </div>
       </div><!-- /.giant-rsvp-stage -->
 
-      <!-- Deadline Phrasing & Framed RSVP Action Card -->
+      <!-- Deadline Phrasing -->
       <div class="rsvp-callout-block">
 
-        <!-- Subtle Botanical Watermark behind RSVP card -->
+        <!-- Subtle Botanical Watermark behind RSVP deadline -->
         <div class="text-bg-watermark-wrap" aria-hidden="true">
           <img src="photos/floral-divider.png?v=11" alt=""
             class="text-bg-flower-watermark watermark-rsvp" style="opacity: 0.22;" />
         </div>
 
-        <div class="rsvp-action-card scroll-fade-in">
-          <p class="rsvp-deadline-text" data-i18n="rsvp-deadline">PLEASE CONFIRM YOUR ATTENDANCE BEFORE JUNE 5, 2027</p>
+        <p class="rsvp-deadline-text scroll-fade-in" data-i18n="rsvp-deadline">PLEASE CONFIRM YOUR ATTENDANCE BEFORE JUNE 5, 2027</p>
 
-          <!-- Personalized Guest Pass Callout -->
-          <div id="rsvp-pass-callout" class="rsvp-pass-callout" hidden>
-            <div class="pass-callout-inner">
-              <span class="pass-callout-crown" aria-hidden="true">✦ &nbsp; ❦ &nbsp; ✦</span>
-              <p class="pass-callout-to" id="rsvp-pass-to"></p>
-              <span class="detail-rule" aria-hidden="true"></span>
-              <p class="pass-callout-seats" id="rsvp-pass-seats"></p>
-            </div>
+        <!-- Personalized Guest Pass Callout (borderless editorial, matches Dress Code) -->
+        <div id="rsvp-pass-callout" class="rsvp-pass-callout scroll-fade-in" hidden>
+          <div class="pass-callout-inner">
+            <span class="pass-callout-crown" aria-hidden="true">✦ &nbsp; ❦ &nbsp; ✦</span>
+            <p class="pass-callout-to" id="rsvp-pass-to"></p>
+            <span class="detail-rule" aria-hidden="true"></span>
+            <p class="pass-callout-seats" id="rsvp-pass-seats"></p>
           </div>
+        </div>
 
-          <p class="rsvp-instruction-text" data-i18n="rsvp-instruction">
-            CLICK THE BUTTON BELOW TO<br />CONFIRM YOUR ATTENDANCE
-          </p>
+        <p class="rsvp-instruction-text scroll-fade-in delay-1" data-i18n="rsvp-instruction">
+          CLICK THE BUTTON BELOW TO<br />CONFIRM YOUR ATTENDANCE
+        </p>
 
-          <!-- Ribbon Banner Button -->
-          <div class="ribbon-btn-wrapper">
-            <button id="open-rsvp-modal-btn" class="blush-ribbon-btn" type="button">
-              <span class="ribbon-tail left" aria-hidden="true"></span>
-              <span class="ribbon-center" data-i18n="rsvp-btn">CONFIRM ATTENDANCE</span>
-              <span class="ribbon-tail right" aria-hidden="true"></span>
-            </button>
-          </div>
+        <!-- Ribbon Banner Button -->
+        <div class="ribbon-btn-wrapper scroll-fade-in delay-2">
+          <button id="open-rsvp-modal-btn" class="blush-ribbon-btn" type="button">
+            <span class="ribbon-tail left"></span>
+            <span class="ribbon-center" data-i18n="rsvp-btn">CONFIRM ATTENDANCE</span>
+            <span class="ribbon-tail right"></span>
+          </button>
+        </div>
 
-          <div class="rsvp-thank-you" data-i18n="rsvp-thankyou">
-            Thank You!
-          </div>
+        <div class="rsvp-thank-you scroll-fade-in delay-3" data-i18n="rsvp-thankyou">
+          Thank You!
         </div>
       </div>
 
@@ -688,10 +686,7 @@
   <!-- Floating Bottom Quick-RSVP Pill (auto-hides inside #rsvp & after submit) -->
   <div id="floating-rsvp-bar" class="floating-rsvp-bar" role="region" aria-label="Quick RSVP">
     <button type="button" id="floating-rsvp-btn" class="floating-rsvp-btn" aria-label="Confirm attendance">
-      <svg class="floating-rsvp-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M9 11l3 3L22 4"></path>
-        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
-      </svg>
+      <span class="floating-rsvp-ornament" aria-hidden="true">✦</span>
       <span class="floating-rsvp-label" data-i18n="floating-rsvp-btn">RSVP NOW</span>
       <span class="floating-rsvp-sep" id="floating-rsvp-sep" aria-hidden="true" hidden></span>
       <span class="floating-rsvp-seats" id="floating-rsvp-seats" hidden></span>
