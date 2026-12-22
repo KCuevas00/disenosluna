@@ -8196,3 +8196,39 @@ body:not(.site-entered) {
   margin: -0.06em -0.16em !important;
   line-height: 1.08 !important;
 }
+
+/* ═════════════════════════════════════════════════════════════════════
+   ROSARY SILK BACKDROP, BREAD/GRAPES ACCENT & GOLD CURSIVE ITINERARIO
+   ═════════════════════════════════════════════════════════════════════ */
+
+.entry-overlay.ref-entry-overlay {
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(250, 248, 244, 0.16) 100%),
+    url('photos/landing-crest-bg.jpg?v=2') !important;
+  background-size: cover !important;
+  background-position: center center !important;
+}
+
+.aj-itin-time {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.aj-itin-icon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  display: block;
+}
+
+.aj-itinerary .itin-row {
+  align-items: center;
+}
+
+.aj-bread-grapes-img {
+  width: min(88%, 350px) !important;
+  height: auto !important;
+  opacity: 0.96;
+}
