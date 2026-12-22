@@ -185,7 +185,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'tl-btn-copy': 'COPIAR DIRECCIÓN',
       'message-quote': 'Yo soy el pan de vida; el que a mí viene, nunca tendrá hambre, y el que en mí cree, no tendrá sed jamás.',
       'message-signature': 'Juan 6:35',
-      'rsvp-deadline': 'ALEX Y JESSICA RIVERA • 9 DE ENERO DE 2027',
+      'rsvp-deadline': 'ALEX Y JESSICA RIVERA<br /><span class="aj-closing-date">9 DE ENERO DE 2027</span>',
       'rsvp-instruction': 'SU PRESENCIA Y SUS ORACIONES SON EL MAYOR REGALO<br />EN ESTE DÍA SAGRADO',
       'rsvp-thankyou': '¡Los esperamos con mucho cariño!',
       'footer-date': 'Sábado, 9 de enero de 2027 • Mendota, Illinois'

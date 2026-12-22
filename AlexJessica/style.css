@@ -8385,3 +8385,50 @@ body:not(.site-entered) {
     height: clamp(56px, 14.5vw, 68px) !important;
   }
 }
+
+/* ═════════════════════════════════════════════════════════════════════
+   PADRINOS FIRST, SINGLE-LINE A & J MONOGRAM & SEPARATE DATE LINE
+   ═════════════════════════════════════════════════════════════════════ */
+
+.aj-padrinos-first {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+.aj-single-monogram-stage {
+  max-width: 100% !important;
+  margin: 0.6rem auto 0.6rem !important;
+}
+
+.aj-aj-row {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: clamp(0.15rem, 2vw, 0.7rem) !important;
+  padding: 0 0.5rem !important;
+}
+
+.aj-char-box {
+  width: auto !important;
+  height: auto !important;
+}
+
+.aj-amp-box {
+  padding: 0 0.1rem;
+}
+
+.aj-single-char {
+  font-size: clamp(4.2rem, 17vw, 6.4rem) !important;
+}
+
+.aj-single-char.aj-amp-char {
+  font-size: clamp(3.6rem, 14vw, 5.2rem) !important;
+}
+
+.aj-closing-date {
+  display: inline-block;
+  margin-top: 0.35rem;
+  font-size: 0.9em;
+  letter-spacing: 0.22em;
+  color: var(--theme-primary, #6d8471);
+}

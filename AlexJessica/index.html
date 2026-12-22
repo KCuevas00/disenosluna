@@ -46,7 +46,7 @@
     href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
     rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=1.1.33" />
+  <link rel="stylesheet" href="style.css?v=1.1.34" />
 </head>
 
 <body>
@@ -294,10 +294,24 @@
       <img src="photos/floral-edge-right.png?v=3" alt="" class="floral-edge-swag edge-right" style="top: 76%;" aria-hidden="true" />
 
       <div class="floral-divider-container scroll-fade-in" aria-hidden="true">
-        <img src="photos/bread-grapes-accent.png?v=1" alt="Pan de comunión, uvas y espigas de trigo" class="floral-divider-img aj-bread-grapes-img" />
+        <img src="photos/divider-gold-filigree.svg?v=2" alt="" class="floral-divider-img svg-divider" />
       </div>
 
       <div class="message-stage scroll-fade-scale">
+        <!-- Padrinos FIRST -->
+        <div class="aj-padrinos-block aj-padrinos-first scroll-fade-in">
+          <div class="program-header" style="margin-bottom: 0.4rem;">
+            <h2 class="program-title venue-script-header" style="margin-bottom: 0.2rem;">Nuestros Padrinos</h2>
+            <div class="title-accent-line"></div>
+          </div>
+          <p class="aj-padrinos-names">Hinoel Rivera<br /><span class="aj-padrinos-amp">&amp;</span><br />Maribel Flores</p>
+        </div>
+
+        <!-- Bread & Grapes Accent + Bible Verse SECOND -->
+        <div class="floral-divider-container scroll-fade-in" aria-hidden="true" style="margin: 2.2rem auto 1.2rem;">
+          <img src="photos/bread-grapes-accent.png?v=1" alt="Pan de comunión, uvas y espigas de trigo" class="floral-divider-img aj-bread-grapes-img" />
+        </div>
+
         <div class="message-copy" style="position: relative;">
           <div class="card-bg-watermark-wrap wm-wrap-quote" aria-hidden="true" style="position: absolute; inset: -15px -10px; pointer-events: none; z-index: 1; overflow: visible; display: flex; justify-content: center; align-items: center;">
             <img src="photos/divider-gold-filigree.svg?v=2" alt="" class="card-inline-watermark" style="width: 100%; max-width: 320px; height: auto; opacity: 0.16; pointer-events: none;" />
@@ -309,14 +323,6 @@
           </p>
           <div class="title-accent-line" style="margin: 0.4rem auto 0.8rem;"></div>
           <span class="message-signature" data-i18n="message-signature">Juan 6:35</span>
-        </div>
-
-        <div class="aj-padrinos-block scroll-fade-in">
-          <div class="program-header" style="margin-bottom: 0.4rem;">
-            <h2 class="program-title venue-script-header" style="margin-bottom: 0.2rem;">Nuestros Padrinos</h2>
-            <div class="title-accent-line"></div>
-          </div>
-          <p class="aj-padrinos-names">Hinoel Rivera<br /><span class="aj-padrinos-amp">&amp;</span><br />Maribel Flores</p>
         </div>
       </div>
     </section>
@@ -333,30 +339,20 @@
         <img src="photos/floral-divider.png?v=11" alt="" class="floral-divider-img" />
       </div>
 
-      <!-- Giant Gold, Sage & Silver Letters: A & / J R -->
-      <div class="giant-rsvp-stage scroll-fade-scale">
-        <div class="rsvp-letters-grid aj-monogram-grid">
-
-          <!-- Top Row: A and & -->
-          <div class="rsvp-row top-row">
-            <div class="rsvp-char-box">
-              <span class="rsvp-char">A</span>
+      <!-- Giant Gold, Sage & Silver Letters: A & J on one line -->
+      <div class="giant-rsvp-stage scroll-fade-scale aj-single-monogram-stage">
+        <div class="rsvp-letters-grid aj-monogram-grid aj-single-line-monogram">
+          <div class="rsvp-row aj-aj-row">
+            <div class="rsvp-char-box aj-char-box">
+              <span class="rsvp-char aj-single-char">A</span>
             </div>
-            <div class="rsvp-char-box">
-              <span class="rsvp-char aj-amp-char">&amp;</span>
+            <div class="rsvp-char-box aj-char-box aj-amp-box">
+              <span class="rsvp-char aj-single-char aj-amp-char">&amp;</span>
             </div>
-          </div>
-
-          <!-- Bottom Row: J and R -->
-          <div class="rsvp-row bottom-row">
-            <div class="rsvp-char-box">
-              <span class="rsvp-char">J</span>
-            </div>
-            <div class="rsvp-char-box">
-              <span class="rsvp-char">R</span>
+            <div class="rsvp-char-box aj-char-box">
+              <span class="rsvp-char aj-single-char">J</span>
             </div>
           </div>
-
         </div>
       </div><!-- /.giant-rsvp-stage -->
 
@@ -367,7 +363,7 @@
             class="text-bg-flower-watermark watermark-rsvp" style="opacity: 0.22;" />
         </div>
 
-        <p class="rsvp-deadline-text scroll-fade-in" data-i18n="rsvp-deadline">ALEX Y JESSICA RIVERA • 9 DE ENERO DE 2027</p>
+        <p class="rsvp-deadline-text scroll-fade-in" data-i18n="rsvp-deadline">ALEX Y JESSICA RIVERA<br /><span class="aj-closing-date">9 DE ENERO DE 2027</span></p>
 
         <p class="rsvp-instruction-text scroll-fade-in delay-2" data-i18n="rsvp-instruction">
           SU PRESENCIA Y SUS ORACIONES SON EL MAYOR REGALO<br />EN ESTE DÍA SAGRADO
@@ -385,7 +381,7 @@
 
 
 
-  <script src="main.js?v=1.1.14"></script>
+  <script src="main.js?v=1.1.15"></script>
 </body>
 
 </html>
