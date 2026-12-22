@@ -8404,8 +8404,8 @@ body:not(.site-entered) {
   display: flex !important;
   justify-content: center !important;
   align-items: center !important;
-  gap: clamp(0.15rem, 2vw, 0.7rem) !important;
-  padding: 0 0.5rem !important;
+  gap: clamp(1.1rem, 5vw, 2.1rem) !important;
+  padding: 0 0.75rem !important;
 }
 
 .aj-char-box {
@@ -8414,15 +8414,20 @@ body:not(.site-entered) {
 }
 
 .aj-amp-box {
-  padding: 0 0.1rem;
+  padding: 0 0.15rem;
 }
 
 .aj-single-char {
-  font-size: clamp(4.2rem, 17vw, 6.4rem) !important;
+  font-size: clamp(4.2rem, 16.5vw, 6.2rem) !important;
 }
 
 .aj-single-char.aj-amp-char {
-  font-size: clamp(3.6rem, 14vw, 5.2rem) !important;
+  font-family: var(--font-script, 'Alex Brush', cursive) !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  font-size: clamp(3.8rem, 14.5vw, 5.4rem) !important;
+  padding: 0.08em 0.18em !important;
+  margin: -0.08em -0.18em !important;
 }
 
 .aj-closing-date {
