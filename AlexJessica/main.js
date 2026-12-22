@@ -475,9 +475,16 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  const SONG_START_OFFSET = 1.0;
+
   function playAudio() {
     if (!bgAudio) return;
     bgAudio.volume = 0.85;
+    if (bgAudio.currentTime < SONG_START_OFFSET) {
+      try {
+        bgAudio.currentTime = SONG_START_OFFSET;
+      } catch (e) {}
+    }
     const playPromise = bgAudio.play();
     if (playPromise !== undefined) {
       playPromise
@@ -503,7 +510,7 @@ document.addEventListener('DOMContentLoaded', () => {
     bgAudio.addEventListener('pause', () => updatePlayState(false));
     bgAudio.addEventListener('ended', () => {
       try {
-        bgAudio.currentTime = 0;
+        bgAudio.currentTime = SONG_START_OFFSET;
         bgAudio.play().catch(() => {});
       } catch (e) {}
       updatePlayState(false);
