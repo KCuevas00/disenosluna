@@ -87,10 +87,18 @@ flowchart TD
 1. **Target Directory Naming Convention**:
    - Create a folder in disenosluna/quincelandingpage/<firstnamelastname> (e.g., ictoriarosales/, lexadeharo/, dianalucero/).
    - The target folder must strictly follow the celebrant's **first and last name** in all lowercase alphanumeric characters with no spaces, accents, or special characters.
-2. **Copy Base Template**:
-   - Copy template files from the chosen base template folder (e.g. lexadeharo/ or dianalucero/) into <target>/.
-   - Exclude any .bak, .tmp, or .DS_Store files.
-   - Do NOT modify any files in the source template directory.
+2. **Copy Base Template (STRICT VERBATIM COPY — NEVER REWRITE FROM SCRATCH)**:
+   - Copy the ENTIRE chosen base template folder verbatim (e.g. ictoriarosales/, lexadeharo/, or dianalucero/) into <target>/.
+   - Exclude only .bak, .tmp, or .DS_Store files.
+   - **Do NOT modify any files in the source template directory.**
+   - **Do NOT rewrite index.html, style.css, or main.js from scratch.** Always preserve the source template's exact DOM structure, CSS rules, margins, padding, typography, card stage, scroll fixes, envelope opening mechanics, floating audio player, countdown styling, animations, and confetti/petal engines (WesternPetalConfettiEngine, 	riggerSealConfetti(), etc.).
+   - Only perform **in-place swaps** (plus explicitly requested section removals):
+     1. **Text** (names, dates, venues, copy, metadata, OpenGraph tags)
+     2. **Images** (celebrant photos/placeholders, venue photos, OG preview, wax seal, crest/motif)
+     3. **Flower decorations** (corner sprays, dividers, edge swags)
+     4. **Song** (music/song.m4a or music/song.mp3)
+     5. **Confetti & petals** (recolor existing particle engine palettes in place)
+     6. **Color scheme** (update :root CSS variables and metallic gradients in place)
 3. **Full Form Retention in README & Guarantee**:
    - Save the full raw client order form verbatim into <target>/README.md.
    - Must explicitly include Selected Package: Basic () or Selected Package: Premium ().

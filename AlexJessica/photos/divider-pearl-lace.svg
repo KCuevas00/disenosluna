@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 44" fill="none">
+  <defs>
+    <linearGradient id="divGold" gradientUnits="userSpaceOnUse" x1="18" y1="22" x2="342" y2="22">
+      <stop offset="0%" stop-color="#c9a557" stop-opacity="0" />
+      <stop offset="28%" stop-color="#c9a557" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#e5cb89" stop-opacity="1" />
+      <stop offset="72%" stop-color="#b49248" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#c9a557" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="divSilver" gradientUnits="userSpaceOnUse" x1="56" y1="26" x2="304" y2="26">
+      <stop offset="0%" stop-color="#aeb9c1" stop-opacity="0" />
+      <stop offset="50%" stop-color="#aeb9c1" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#aeb9c1" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <line x1="18" y1="22" x2="152" y2="22" stroke="url(#divGold)" stroke-width="1" />
+  <line x1="208" y1="22" x2="342" y2="22" stroke="url(#divGold)" stroke-width="1" />
+  <line x1="56" y1="26" x2="148" y2="26" stroke="url(#divSilver)" stroke-width="0.6" />
+  <line x1="212" y1="26" x2="304" y2="26" stroke="url(#divSilver)" stroke-width="0.6" />
+
+  <!-- Small sage leaves flanking center -->
+  <path d="M164 22 C156 15, 148 15, 143 20 C149 24, 158 25, 164 22 Z" fill="#8ea391" opacity="0.75" />
+  <path d="M196 22 C204 15, 212 15, 217 20 C211 24, 202 25, 196 22 Z" fill="#8ea391" opacity="0.75" />
+  <circle cx="136" cy="22" r="1.4" fill="#c9a557" opacity="0.7" />
+  <circle cx="224" cy="22" r="1.4" fill="#c9a557" opacity="0.7" />
+
+  <!-- Center tiny cross -->
+  <line x1="180" y1="8" x2="180" y2="36" stroke="#b9964b" stroke-width="1.6" stroke-linecap="round" />
+  <line x1="170" y1="18" x2="190" y2="18" stroke="#b9964b" stroke-width="1.6" stroke-linecap="round" />
+  <circle cx="180" cy="18" r="1.4" fill="#fffaf0" />
+</svg>
