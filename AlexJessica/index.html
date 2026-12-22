@@ -46,7 +46,7 @@
     href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
     rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=1.1.28" />
+  <link rel="stylesheet" href="style.css?v=1.1.29" />
 </head>
 
 <body>
@@ -60,62 +60,71 @@
     <img src="photos/envelope-flowers-top.png?v=1" alt="" class="aj-landing-floral-tr" aria-hidden="true" />
     <img src="photos/envelope-flowers-bottom.png?v=1" alt="" class="aj-landing-floral-bl" aria-hidden="true" />
 
-    <!-- Top stack: cross flourish & script names -->
+    <!-- Top stack: cross flourish only -->
     <div class="ref-landing-top">
       <div class="ref-crest-wrap">
         <img src="photos/crown-flourish.svg?v=2" alt="Cruz de Primera Comunión" class="ref-xv-crest" />
       </div>
-      <div class="ref-name-band">
-        <p class="aj-landing-eyebrow">PRIMERA COMUNIÓN</p>
-        <span class="ref-celebrant-script">Alex y Jessica Rivera</span>
-      </div>
     </div>
 
-    <!-- Centered Ivory Linen Envelope Card -->
-    <div class="ref-bottom-envelope" id="luxury-envelope" role="button"
-      aria-label="Abrir invitación de la Primera Comunión de Alex y Jessica Rivera" tabindex="0">
+    <!-- Radiant halo + animated holy sparkles around the centered envelope -->
+    <div class="aj-envelope-aura-wrap">
+      <div class="aj-holy-glow" aria-hidden="true"></div>
+      <div class="aj-holy-sparkles" aria-hidden="true">
+        <span class="aj-sparkle s1"></span>
+        <span class="aj-sparkle s2"></span>
+        <span class="aj-sparkle s3"></span>
+        <span class="aj-sparkle s4"></span>
+        <span class="aj-sparkle s5"></span>
+        <span class="aj-sparkle s6"></span>
+        <span class="aj-sparkle s7"></span>
+        <span class="aj-sparkle s8"></span>
+        <span class="aj-sparkle s9"></span>
+        <span class="aj-sparkle s10"></span>
+        <span class="aj-sparkle s11"></span>
+        <span class="aj-sparkle s12"></span>
+      </div>
 
-      <!-- Left & right envelope folds with realistic embossed crease shadows -->
-      <svg class="ref-env-folds" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-        <line x1="0" y1="100" x2="50" y2="48" stroke="rgba(85, 102, 90, 0.16)" stroke-width="4" vector-effect="non-scaling-stroke" />
-        <line x1="100" y1="100" x2="50" y2="48" stroke="rgba(85, 102, 90, 0.16)" stroke-width="4" vector-effect="non-scaling-stroke" />
-        <line x1="0" y1="100" x2="50" y2="48" stroke="rgba(166, 178, 186, 0.62)" stroke-width="1.2" vector-effect="non-scaling-stroke" />
-        <line x1="100" y1="100" x2="50" y2="48" stroke="rgba(166, 178, 186, 0.62)" stroke-width="1.2" vector-effect="non-scaling-stroke" />
-        <line x1="0" y1="99.2" x2="50" y2="47.2" stroke="rgba(255, 255, 255, 0.92)" stroke-width="0.9" vector-effect="non-scaling-stroke" />
-        <line x1="100" y1="99.2" x2="50" y2="47.2" stroke="rgba(255, 255, 255, 0.92)" stroke-width="0.9" vector-effect="non-scaling-stroke" />
-      </svg>
+      <!-- Centered Ivory Linen Envelope Card -->
+      <div class="ref-bottom-envelope" id="luxury-envelope" role="button"
+        aria-label="Abrir invitación de la Primera Comunión de Alex y Jessica Rivera" tabindex="0">
 
-      <!-- Curved V-shaped top flap (gently opens on dissolve) -->
-      <div class="ref-env-flap" id="env-flap">
-        <svg class="ref-flap-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          <defs>
-            <linearGradient id="refFlapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stop-color="#fcfcfa" />
-              <stop offset="55%" stop-color="#f2f4ef" />
-              <stop offset="100%" stop-color="#e5e9e1" />
-            </linearGradient>
-            <filter id="refFlapShadow" x="-10%" y="-10%" width="120%" height="140%">
-              <feDropShadow dx="0" dy="3" stdDeviation="2.6" flood-color="rgba(52, 68, 56, 0.18)" />
-            </filter>
-          </defs>
-          <path d="M 0,0 L 100,0 L 58,86 Q 50,99 42,86 Z" fill="url(#refFlapGrad)" filter="url(#refFlapShadow)" />
-          <path d="M 0,0.4 L 42,86 Q 50,99 58,86 L 100,0.4" fill="none" stroke="rgba(255, 255, 255, 0.95)" stroke-width="1" vector-effect="non-scaling-stroke" />
-          <path d="M 0,0 L 42,86 Q 50,99 58,86 L 100,0" fill="none" stroke="rgba(184, 149, 78, 0.45)" stroke-width="1.2" vector-effect="non-scaling-stroke" />
+        <!-- Left & right envelope folds with realistic embossed crease shadows -->
+        <svg class="ref-env-folds" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <line x1="0" y1="100" x2="50" y2="48" stroke="rgba(85, 102, 90, 0.16)" stroke-width="4" vector-effect="non-scaling-stroke" />
+          <line x1="100" y1="100" x2="50" y2="48" stroke="rgba(85, 102, 90, 0.16)" stroke-width="4" vector-effect="non-scaling-stroke" />
+          <line x1="0" y1="100" x2="50" y2="48" stroke="rgba(166, 178, 186, 0.62)" stroke-width="1.2" vector-effect="non-scaling-stroke" />
+          <line x1="100" y1="100" x2="50" y2="48" stroke="rgba(166, 178, 186, 0.62)" stroke-width="1.2" vector-effect="non-scaling-stroke" />
+          <line x1="0" y1="99.2" x2="50" y2="47.2" stroke="rgba(255, 255, 255, 0.92)" stroke-width="0.9" vector-effect="non-scaling-stroke" />
+          <line x1="100" y1="99.2" x2="50" y2="47.2" stroke="rgba(255, 255, 255, 0.92)" stroke-width="0.9" vector-effect="non-scaling-stroke" />
         </svg>
-        <span class="aj-env-date-hint" aria-hidden="true">9 · ENE · 2027</span>
-      </div>
 
-      <!-- Center Antique Gold A&J Wax Seal -->
-      <div class="ref-wax-seal-wrap" id="wax-seal-btn" role="button" aria-label="Toca el sello de cera para abrir la invitación" tabindex="0">
-        <img class="ref-wax-seal-img" src="photos/wax-seal-xv.png?v=1" alt="Sello de cera dorado A y J" aria-hidden="true" />
-      </div>
+        <!-- Curved V-shaped top flap (gently opens on dissolve) -->
+        <div class="ref-env-flap" id="env-flap">
+          <svg class="ref-flap-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="refFlapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#fcfcfa" />
+                <stop offset="55%" stop-color="#f2f4ef" />
+                <stop offset="100%" stop-color="#e5e9e1" />
+              </linearGradient>
+              <filter id="refFlapShadow" x="-10%" y="-10%" width="120%" height="140%">
+                <feDropShadow dx="0" dy="3" stdDeviation="2.6" flood-color="rgba(52, 68, 56, 0.18)" />
+              </filter>
+            </defs>
+            <path d="M 0,0 L 100,0 L 58,86 Q 50,99 42,86 Z" fill="url(#refFlapGrad)" filter="url(#refFlapShadow)" />
+            <path d="M 0,0.4 L 42,86 Q 50,99 58,86 L 100,0.4" fill="none" stroke="rgba(255, 255, 255, 0.95)" stroke-width="1" vector-effect="non-scaling-stroke" />
+            <path d="M 0,0 L 42,86 Q 50,99 58,86 L 100,0" fill="none" stroke="rgba(184, 149, 78, 0.45)" stroke-width="1.2" vector-effect="non-scaling-stroke" />
+          </svg>
+        </div>
 
-    </div><!-- /.ref-bottom-envelope -->
+        <!-- Center Antique Gold A&J Wax Seal -->
+        <div class="ref-wax-seal-wrap" id="wax-seal-btn" role="button" aria-label="Toca el sello de cera para abrir la invitación" tabindex="0">
+          <img class="ref-wax-seal-img" src="photos/wax-seal-xv.png?v=1" alt="Sello de cera dorado A y J" aria-hidden="true" />
+        </div>
 
-    <!-- Single Spanish open button centered below the envelope -->
-    <button type="button" class="ref-open-btn aj-single-open-btn" id="entry-lang-es" data-lang="es">
-      ABRIR INVITACIÓN
-    </button>
+      </div><!-- /.ref-bottom-envelope -->
+    </div><!-- /.aj-envelope-aura-wrap -->
   </div>
 
   <!-- Falling petals, sage leaves & luxury gold/silver confetti canvas -->
