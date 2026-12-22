@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="iconGold" gradientUnits="userSpaceOnUse" x1="20" y1="6" x2="44" y2="56">
+      <stop offset="0%" stop-color="#dec37e" />
+      <stop offset="50%" stop-color="#b48f42" />
+      <stop offset="100%" stop-color="#d2b267" />
+    </linearGradient>
+  </defs>
+  <!-- Cross atop steeple -->
+  <line x1="32" y1="6" x2="32" y2="16" stroke="url(#iconGold)" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="28" y1="10" x2="36" y2="10" stroke="url(#iconGold)" stroke-width="1.8" stroke-linecap="round" />
+  <!-- Steeple roof -->
+  <path d="M18 30 L32 16 L46 30" stroke="#6d8372" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Main church body -->
+  <path d="M14 56 V34 L22 30 M50 56 V34 L42 30" stroke="#6d8372" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M22 56 V30 H42 V56" stroke="#6d8372" stroke-width="1.6" stroke-linejoin="round" />
+  <!-- Arched doorway -->
+  <path d="M27 56 V46 C27 42.5 29.2 40.5 32 40.5 C34.8 40.5 37 42.5 37 46 V56" stroke="url(#iconGold)" stroke-width="1.6" stroke-linecap="round" />
+  <!-- Rose window -->
+  <circle cx="32" cy="34" r="3" stroke="url(#iconGold)" stroke-width="1.4" />
+  <!-- Base line -->
+  <line x1="8" y1="56" x2="56" y2="56" stroke="#b48f42" stroke-width="1.5" stroke-linecap="round" />
+</svg>
