@@ -7898,47 +7898,72 @@ body:not(.site-entered) {
   border-color: rgba(184, 149, 78, 0.26) !important;
 }
 
-/* Clean frameless centerpiece placeholder */
-.aj-placeholder-stage {
+/* Watercolor First Holy Communion centerpiece (no frame, floats directly on card) */
+.aj-centerpiece-stage {
   position: relative;
   z-index: 3;
   display: flex;
   justify-content: center;
-  margin: 0.65rem auto 1.35rem;
+  margin: 0.4rem auto 1rem;
+  padding: 0 0.75rem;
 }
 
-.aj-placeholder-inner {
-  width: min(76%, 260px);
-  padding: 1.5rem 1.2rem;
-  border: 1px dashed rgba(109, 132, 113, 0.38);
-  border-radius: 10px;
-  background: rgba(255, 255, 255, 0.72);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.3rem;
-  text-align: center;
+.aj-centerpiece-img {
+  width: min(88%, 350px);
+  height: auto;
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 18px rgba(72, 88, 76, 0.1));
 }
 
-.aj-placeholder-cross {
-  font-size: 2rem;
-  color: #b8954e;
-  line-height: 1;
+/* Straight vertical botanical edge sprays gently tucked along outer borders (zero text overlap) */
+.floral-edge-swag {
+  position: absolute !important;
+  width: 42px !important;
+  max-width: 10vw !important;
+  height: auto !important;
+  max-height: 360px !important;
+  object-fit: contain !important;
+  opacity: 0.56 !important;
+  pointer-events: none !important;
+  z-index: 1 !important;
+  transform: none !important;
 }
 
-.aj-placeholder-title {
-  font-family: var(--font-sans);
-  font-size: 0.64rem;
-  font-weight: 600;
-  letter-spacing: 0.22em;
-  color: #455c4a;
+.floral-edge-swag.hero-edge-right,
+.floral-edge-swag.edge-right {
+  right: -10px !important;
+  left: auto !important;
 }
 
-.aj-placeholder-sub {
-  font-family: var(--font-editorial);
-  font-style: italic;
-  font-size: 0.92rem;
-  color: #6b7d6f;
+.floral-edge-swag.hero-edge-left,
+.floral-edge-swag.edge-left {
+  left: -10px !important;
+  right: auto !important;
+}
+
+.floral-edge-swag.hero-edge-right {
+  top: 22% !important;
+}
+
+.floral-edge-swag.hero-edge-left {
+  top: 50% !important;
+}
+
+@media (max-width: 480px) {
+  .floral-edge-swag {
+    width: 34px !important;
+    right: -10px;
+    opacity: 0.48 !important;
+  }
+  .floral-edge-swag.hero-edge-right,
+  .floral-edge-swag.edge-right {
+    right: -10px !important;
+  }
+  .floral-edge-swag.hero-edge-left,
+  .floral-edge-swag.edge-left {
+    left: -10px !important;
+  }
 }
 
 /* Venue icons */
@@ -7953,31 +7978,32 @@ body:not(.site-entered) {
   align-items: center;
 }
 
-/* Padrinos block inside verse section */
+/* Padrinos block matching victoriarosales editorial script & serif fonts */
 .aj-padrinos-block {
-  margin-top: 2rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid rgba(184, 149, 78, 0.28);
+  margin-top: 2.1rem;
+  padding-top: 0.4rem;
   text-align: center;
-  max-width: 340px;
+  max-width: 360px;
   margin-left: auto;
   margin-right: auto;
 }
 
-.aj-padrinos-label {
-  font-family: var(--font-sans);
-  font-size: 0.64rem;
-  font-weight: 600;
-  letter-spacing: 0.24em;
-  color: #6d8471;
-  margin-bottom: 0.4rem;
+.aj-padrinos-names {
+  font-family: var(--font-script, 'Alex Brush', cursive);
+  font-size: clamp(2rem, 7.6vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.18;
+  color: var(--text-dark, #223026);
+  margin-top: 0.3rem;
 }
 
-.aj-padrinos-names {
-  font-family: var(--font-editorial);
-  font-size: 1.4rem;
-  font-weight: 600;
-  color: #223026;
+.aj-padrinos-amp {
+  font-family: var(--font-editorial, 'Cormorant Garamond', Georgia, serif);
+  font-style: italic;
+  font-size: 1.55rem;
+  color: var(--metal-accent, #c4a052);
+  display: inline-block;
+  margin: 0.08rem 0;
 }
 
 /* Monogram A & / J R spacing */
