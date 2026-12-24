@@ -175,17 +175,38 @@
       font-size: 15.5px;
       font-style: italic;
       color: #d11524;
-      margin-bottom: 16px;
+      margin-bottom: 22px;
     }
 
     /* QR Code Container with Rose-Gold Trim */
     .qr-container {
+      position: relative;
       background: #ffffff;
-      padding: 10px;
+      padding: 14px 10px 10px 10px;
       border: 1.5px solid #c7827b;
       border-radius: 6px;
       box-shadow: 0 4px 14px rgba(89, 11, 18, 0.14);
       margin-bottom: 16px;
+    }
+
+    /* Optional Google Photos label badge sitting on top QR border */
+    .qr-badge {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: #ffffff;
+      border: 1px solid #c7827b;
+      border-radius: 999px;
+      padding: 3px 11px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 8px;
+      font-weight: 600;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: #4a080e;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(89, 11, 18, 0.08);
     }
 
     .qr-container img {
@@ -271,10 +292,11 @@
 
       <img src="photos/divider-gold-filigree.svg" alt="" class="divider-filigree">
 
-      <div class="headline-en">Capture The Moments</div>
-      <div class="headline-es">Captura los Momentos</div>
+      <div class="headline-en">Shared Photo Album</div>
+      <div class="headline-es">Álbum de Fotos Compartido</div>
 
       <div class="qr-container">
+        <span class="qr-badge">Google Photos Album</span>
         <!-- Live QR Code linking directly to Kimora's Google Photos Album -->
         <img src="https://api.qrserver.com/v1/create-qr-code/?size=350x350&data=https%3A%2F%2Fphotos.app.goo.gl%2F9SUKRAkw3mzsH1Ud6&margin=4" alt="QR Code Album">
       </div>
