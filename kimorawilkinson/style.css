@@ -6957,10 +6957,29 @@ body:not(.site-entered) {
   object-position: center 50%;
 }
 
-/* Keep 2-card Event Guidelines grid symmetrically aligned on desktop */
+/* Keep Event Guidelines grid symmetrically aligned on desktop (2-card or 3-card) */
 @media (min-width: 520px) {
   .details-grid .detail-item:nth-child(even) {
     margin-top: 0;
+  }
+
+  .details-grid:has(.detail-item:nth-child(3):last-child) {
+    max-width: 580px;
+    column-gap: 2.6rem;
+  }
+
+  .details-grid:has(.detail-item:nth-child(3):last-child)::before {
+    display: none;
+  }
+
+  .details-grid:has(.detail-item:nth-child(3):last-child) .detail-item:nth-child(3) {
+    grid-column: 1 / -1;
+    max-width: 390px;
+    margin: 0 auto;
+  }
+
+  .details-grid:has(.detail-item:nth-child(3):last-child) .detail-script {
+    white-space: nowrap;
   }
 }
 
