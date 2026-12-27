@@ -12,7 +12,7 @@ Theme and Colors: Gold & Royal Ivory (metallic gold-foil countdown, frameless ha
 Language Preference: Bilingual (English & Spanish)
 Ceremony Venue: St. Margaret Mary Catholic Church, 1314 Fair Ave, San Antonio, TX 78223 - 3:00 PM
 Reception Venue: The Veranda, 1746 Lockhill Selma Rd, San Antonio, TX 78213 - 5:00 PM – 1:00 AM
-Background Song: La Nena · Eden Muñoz
+Background Song: Amor · Emmanuel Cortés
 Live Countdown Enabled: Yes (metallic gold foil, line-height 1.24)
 Court of Honor:
   Chambelanes: Braulio Escobedo, Dante Villalobos, Nicolás Rentería, Esteban Galván
