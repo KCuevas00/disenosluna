@@ -493,7 +493,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  const SONG_START_OFFSET = 11.4; // Drum & bass drop measured on Amor — Emmanuel Cortés
+  const SONG_START_OFFSET = 12.0; // Start at 12s on Amor — Emmanuel Cortés
 
   function seekToSongStart() {
     if (!bgAudio) return;
