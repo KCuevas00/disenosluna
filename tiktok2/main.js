@@ -493,7 +493,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  const SONG_START_OFFSET = 12.0; // Start at 12s on Amor — Emmanuel Cortés
+  const SONG_START_OFFSET = 0.0; // First 12s trimmed directly out of music/song.m4a
 
   function seekToSongStart() {
     if (!bgAudio) return;
