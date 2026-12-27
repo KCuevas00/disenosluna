@@ -1,37 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" id="theme-color-meta" content="#dceefa" />
+  <meta name="theme-color" id="theme-color-meta" content="#f6f7f3" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <title>Yatziri Zamudio — Quinceañera</title>
-  <meta name="title" content="Yatziri Zamudio — Quinceañera" />
+  <title>Emilio y Paloma Castañeda — Primera Comunión</title>
+  <meta name="title" content="Emilio y Paloma Castañeda — Primera Comunión" />
   <meta name="description"
-    content="Join us to celebrate Yatziri Zamudio's Quinceañera! Saturday, December 18, 2027 at Cypress Venue in Houston, Texas." />
+    content="Con la bendición de Dios, Claudia Salgado y Arturo Castañeda los invitan a celebrar la Primera Comunión de Emilio y Paloma Castañeda. Sábado, 15 de mayo de 2027 en Chicago, Illinois." />
 
   <!-- Open Graph / iMessage / WhatsApp / Facebook Link Previews -->
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
   <meta property="og:url" content="https://disenosluna.com/tiktok/" />
-  <meta property="og:site_name" content="Yatziri Zamudio — Quinceañera" />
-  <meta property="og:title" content="Yatziri Zamudio — Quinceañera" />
+  <meta property="og:site_name" content="Emilio y Paloma Castañeda — Primera Comunión" />
+  <meta property="og:title" content="Emilio y Paloma Castañeda — Primera Comunión" />
   <meta property="og:description"
-    content="Join us to celebrate Yatziri Zamudio's Quinceañera! Saturday, December 18, 2027 at Cypress Venue in Houston, Texas." />
-  <meta property="og:image" content="https://disenosluna.com/tiktok/photos/og-preview.jpg?v=4" />
-  <meta property="og:image:secure_url" content="https://disenosluna.com/tiktok/photos/og-preview.jpg?v=4" />
+    content="Toca aquí para abrir tu sobre virtual. Sábado, 15 de mayo de 2027 · St. Pius V Parish, Chicago, IL." />
+  <meta property="og:image" content="https://disenosluna.com/tiktok/photos/og-preview.jpg?v=5" />
+  <meta property="og:image:secure_url" content="https://disenosluna.com/tiktok/photos/og-preview.jpg?v=5" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Enclosed royal invitation envelope for Yatziri Zamudio's Quinceañera" />
+  <meta property="og:image:alt" content="Sobre cerrado con sello de cera E&amp;P para la Primera Comunión de Emilio y Paloma Castañeda" />
 
   <!-- Twitter / X Card Link Previews -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://disenosluna.com/tiktok/" />
-  <meta name="twitter:title" content="Yatziri Zamudio — Quinceañera" />
+  <meta name="twitter:title" content="Emilio y Paloma Castañeda — Primera Comunión" />
   <meta name="twitter:description"
-    content="Join us to celebrate Yatziri Zamudio's Quinceañera! Saturday, December 18, 2027 at Cypress Venue in Houston, Texas." />
-  <meta name="twitter:image" content="https://disenosluna.com/tiktok/photos/og-preview.jpg?v=4" />
+    content="Toca aquí para abrir tu sobre virtual. Sábado, 15 de mayo de 2027 · St. Pius V Parish, Chicago, IL." />
+  <meta name="twitter:image" content="https://disenosluna.com/tiktok/photos/og-preview.jpg?v=5" />
 
   <!-- Favicon / Apple Touch Icon -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=4" />
@@ -45,201 +46,115 @@
     href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
     rel="stylesheet">
 
-    <!-- Preload Critical Above-The-Fold Entry Backdrop & Assets for Instant Display -->
-  <link rel="preload" as="image" href="photos/flatlay-backdrop.jpg?v=4" fetchpriority="high" />
-  <link rel="preload" as="image" href="photos/wax-seal.png?v=5" />
-
-  <link rel="stylesheet" href="style.css?v=2.0.0" />
+  <link rel="stylesheet" href="style.css?v=1.1.35" />
 </head>
 
 <body>
 
   <!-- ══════════════════════════════════════════════════════════════
-       BESPOKE ENVELOPE ENTRY POPUP
+       LANDING SCREEN: FULL-BLEED BACKDROP + CENTERED ENVELOPE CARD
   ══════════════════════════════════════════════════════════════ -->
-  <div id="entry-popup-overlay" class="entry-overlay" role="dialog" aria-modal="true"
-    aria-label="Invitation for Yatziri Zamudio's Quinceañera">
-
-    <!-- Subtle ambient background sparkle & bokeh canvas -->
-    <canvas id="ambient-canvas" aria-hidden="true"></canvas>
-
-    <!-- Celestial Parisian Twilight & Golden Star Stardust Backdrop -->
-    <div class="entry-twilight-elements" aria-hidden="true">
-      <!-- Golden Twinkle Stars & Celestial Starbursts -->
-      <div class="twilight-star star-1">✦</div>
-      <div class="twilight-star star-2">★</div>
-      <div class="twilight-star star-3">✧</div>
-      <div class="twilight-star star-4">✦</div>
-      <div class="twilight-star star-5">★</div>
-      <div class="twilight-star star-6">✧</div>
-      <div class="twilight-star star-7">✦</div>
-      <div class="twilight-star star-8">★</div>
-      <div class="twilight-star star-9">✧</div>
-      <div class="twilight-star star-10">✦</div>
-      <div class="twilight-star star-11">⋆</div>
-      <div class="twilight-star star-12">⋆</div>
+  <div id="entry-popup-overlay" class="entry-overlay ref-entry-overlay" role="dialog" aria-modal="true"
+    aria-label="Invitación a la Primera Comunión de Emilio y Paloma Castañeda">
 
 
+    <!-- Top stack: ¡Estás Invitado! script greeting -->
+    <div class="ref-landing-top">
+      <p class="aj-invited-script">¡Estás Invitado!</p>
     </div>
 
-    <div class="entry-stage-mount">
-      <!-- Elegant "You're Invited!" Headline Above Envelope -->
-      <div class="envelope-entry-header" id="envelope-header">
-        <h1 class="entry-invited-script" data-i18n="entry-invited">You're Invited!</h1>
+    <!-- Radiant halo + animated holy sparkles around the centered envelope -->
+    <div class="aj-envelope-aura-wrap">
+      <div class="aj-holy-glow" aria-hidden="true"></div>
+      <div class="aj-holy-sparkles" aria-hidden="true">
+        <span class="aj-sparkle s1"></span>
+        <span class="aj-sparkle s2"></span>
+        <span class="aj-sparkle s3"></span>
+        <span class="aj-sparkle s4"></span>
+        <span class="aj-sparkle s5"></span>
+        <span class="aj-sparkle s6"></span>
+        <span class="aj-sparkle s7"></span>
+        <span class="aj-sparkle s8"></span>
+        <span class="aj-sparkle s9"></span>
+        <span class="aj-sparkle s10"></span>
+        <span class="aj-sparkle s11"></span>
+        <span class="aj-sparkle s12"></span>
+        <span class="aj-sparkle s13"></span>
+        <span class="aj-sparkle s14"></span>
+        <span class="aj-sparkle s15"></span>
+        <span class="aj-sparkle s16"></span>
+        <span class="aj-sparkle s17"></span>
+        <span class="aj-sparkle s18"></span>
+        <span class="aj-sparkle s19"></span>
+        <span class="aj-sparkle s20"></span>
+        <span class="aj-sparkle s21"></span>
+        <span class="aj-sparkle s22"></span>
       </div>
 
-      <div class="luxury-envelope-container" id="luxury-envelope" role="button"
-        aria-label="Click on the wax seal to open the invitation" tabindex="0">
+      <!-- Centered Ivory Linen Envelope Card -->
+      <div class="ref-bottom-envelope" id="luxury-envelope" role="button"
+        aria-label="Abrir invitación de la Primera Comunión de Emilio y Paloma Castañeda" tabindex="0">
 
+        <!-- Left & right envelope folds with realistic embossed crease shadows -->
+        <svg class="ref-env-folds" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <line x1="0" y1="100" x2="50" y2="48" stroke="rgba(85, 102, 90, 0.16)" stroke-width="4" vector-effect="non-scaling-stroke" />
+          <line x1="100" y1="100" x2="50" y2="48" stroke="rgba(85, 102, 90, 0.16)" stroke-width="4" vector-effect="non-scaling-stroke" />
+          <line x1="0" y1="100" x2="50" y2="48" stroke="rgba(166, 178, 186, 0.62)" stroke-width="1.2" vector-effect="non-scaling-stroke" />
+          <line x1="100" y1="100" x2="50" y2="48" stroke="rgba(166, 178, 186, 0.62)" stroke-width="1.2" vector-effect="non-scaling-stroke" />
+          <line x1="0" y1="99.2" x2="50" y2="47.2" stroke="rgba(255, 255, 255, 0.92)" stroke-width="0.9" vector-effect="non-scaling-stroke" />
+          <line x1="100" y1="99.2" x2="50" y2="47.2" stroke="rgba(255, 255, 255, 0.92)" stroke-width="0.9" vector-effect="non-scaling-stroke" />
+        </svg>
 
-
-        <!-- Envelope Back Interior with Diamond Lattice Liner -->
-        <div class="env-back">
-          <div class="env-interior-pattern"></div>
-        </div>
-
-        <!-- Inside Invitation Card (glides up when seal is broken) -->
-        <div class="env-invitation-card" id="env-card">
-
-          <div class="card-gold-frame">
-            <!-- Top Gold Princess Tiara Flourish -->
-            <div class="card-crown-flourish">
-              <svg viewBox="0 0 48 24" width="46" height="23" fill="none" stroke="#5b9bd5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="filter: drop-shadow(0 2px 5px rgba(140, 103, 33, 0.3));">
-                <path d="M6 20h36M10 20l-4-12 10 5 8-9 8 9 10-5-4 12H10z" fill="rgba(91,155,213,0.16)" />
-                <circle cx="6" cy="7" r="1.5" fill="#dceefa" stroke="#5b9bd5" stroke-width="0.8" />
-                <circle cx="16" cy="12" r="1.5" fill="#dceefa" stroke="#5b9bd5" stroke-width="0.8" />
-                <circle cx="24" cy="4" r="2.0" fill="#dceefa" stroke="#5b9bd5" stroke-width="0.8" />
-                <circle cx="32" cy="12" r="1.5" fill="#dceefa" stroke="#5b9bd5" stroke-width="0.8" />
-                <circle cx="42" cy="7" r="1.5" fill="#dceefa" stroke="#5b9bd5" stroke-width="0.8" />
-              </svg>
-            </div>
-
-            <!-- Single celebrant portrait in soft arch -->
-            <div class="card-portrait-ring">
-              <span class="card-portrait-arch"><img src="photos/celebrant.jpg?v=12" alt="Yatziri Zamudio"
-                  class="card-portrait-img" style="object-position: center 30%;" /></span>
-            </div>
-
-            <!-- Title & Celebrant Name -->
-            <div class="card-quince-script" data-i18n="card-quince">Quinceañera</div>
-
-            <h2 class="card-celebrant-name" aria-label="Yatziri Zamudio">
-              <span class="cn-line">Yatziri</span>
-              <span class="cn-line">Zamudio</span>
-            </h2>
-
-            <div class="card-flourish-accent" aria-hidden="true">✦ &nbsp; ❦ &nbsp; ✦</div>
-          </div>
-        </div>
-
-        <!-- Envelope Front Pocket (V-cut front facing) -->
-        <div class="env-pocket">
-          <!-- Visible Crease Folds (Gold & Ivory Trim) -->
-          <svg class="env-folds-svg" viewBox="0 0 370 250" preserveAspectRatio="none" aria-hidden="true">
-            <line x1="0" y1="0" x2="185" y2="125" stroke="#d4af37" stroke-width="2.2" stroke-opacity="0.9" />
-            <line x1="370" y1="0" x2="185" y2="125" stroke="#d4af37" stroke-width="2.2" stroke-opacity="0.9" />
-            <line x1="0" y1="1" x2="185" y2="126" stroke="#fff1ba" stroke-width="1.2" stroke-opacity="0.95" />
-            <line x1="370" y1="1" x2="185" y2="126" stroke="#fff1ba" stroke-width="1.2" stroke-opacity="0.95" />
-          </svg>
-        </div>
-
-        <!-- Envelope Triangular Top Flap -->
-        <div class="env-flap" id="env-flap">
-          <div class="env-flap-inner"></div>
-          <!-- Flap edge fold trim (Gold & Crisp Ivory Accent) -->
-          <svg class="env-flap-edge-svg" viewBox="0 0 370 155" preserveAspectRatio="none" aria-hidden="true">
-            <polyline points="0,0 185,155 370,0" fill="none" stroke="#d4af37" stroke-width="4.5" stroke-opacity="0.88"
-              stroke-linejoin="round" />
-            <polyline points="0,-3 185,151 370,-3" fill="none" stroke="#fff1ba" stroke-width="1.4" stroke-opacity="0.95"
-              stroke-linejoin="round" />
-          </svg>
-        </div>
-
-        <!-- Bespoke Luxury Crimson Wax Seal Stamp with Circular Open Hint -->
-        <div class="env-wax-seal-wrapper" id="wax-seal-btn" role="button"
-          aria-label="Break wax seal to open the invitation" tabindex="0">
-          
-          <!-- Tiny Circular Embossed Letters around the Stamp -->
-          <svg class="seal-hint-ring" viewBox="0 0 160 160" aria-hidden="true">
+        <!-- Curved V-shaped top flap (gently opens on dissolve) -->
+        <div class="ref-env-flap" id="env-flap">
+          <svg class="ref-flap-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
             <defs>
-              <path id="sealArcTop" d="M 24,80 A 56,56 0 0,1 136,80" fill="none" />
-              <path id="sealArcBottom" d="M 136,80 A 56,56 0 0,1 24,80" fill="none" />
+              <linearGradient id="refFlapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#fcfcfa" />
+                <stop offset="55%" stop-color="#f2f4ef" />
+                <stop offset="100%" stop-color="#e5e9e1" />
+              </linearGradient>
+              <filter id="refFlapShadow" x="-10%" y="-10%" width="120%" height="140%">
+                <feDropShadow dx="0" dy="3" stdDeviation="2.6" flood-color="rgba(52, 68, 56, 0.18)" />
+              </filter>
             </defs>
-            <text class="seal-hint-text seal-hint-desktop">
-              <textPath href="#sealArcTop" startOffset="50%" text-anchor="middle" data-i18n="seal-hint-desktop">✦ CLICK TO OPEN ✦</textPath>
-            </text>
-            <text class="seal-hint-text seal-hint-desktop">
-              <textPath href="#sealArcBottom" startOffset="50%" text-anchor="middle" data-i18n="seal-hint-desktop">✦ CLICK TO OPEN ✦</textPath>
-            </text>
-            <text class="seal-hint-text seal-hint-mobile">
-              <textPath href="#sealArcTop" startOffset="50%" text-anchor="middle" data-i18n="seal-hint-mobile">✦ TAP TO OPEN ✦</textPath>
-            </text>
-            <text class="seal-hint-text seal-hint-mobile">
-              <textPath href="#sealArcBottom" startOffset="50%" text-anchor="middle" data-i18n="seal-hint-mobile">✦ TAP TO OPEN ✦</textPath>
-            </text>
+            <path d="M 0,0 L 100,0 L 58,86 Q 50,99 42,86 Z" fill="url(#refFlapGrad)" filter="url(#refFlapShadow)" />
+            <path d="M 0,0.4 L 42,86 Q 50,99 58,86 L 100,0.4" fill="none" stroke="rgba(255, 255, 255, 0.95)" stroke-width="1" vector-effect="non-scaling-stroke" />
+            <path d="M 0,0 L 42,86 Q 50,99 58,86 L 100,0" fill="none" stroke="rgba(184, 149, 78, 0.45)" stroke-width="1.2" vector-effect="non-scaling-stroke" />
           </svg>
-
-          <button type="button" class="wax-seal-btn has-img" aria-label="Open Invitation">
-            <img class="wax-seal-img" src="photos/wax-seal.png?v=5" alt="Royal Wax Seal" aria-hidden="true" />
-          </button>
         </div>
 
-      </div><!-- /.luxury-envelope-container -->
-
-      <!-- Language picker under the envelope: choose the version before opening -->
-      <div class="entry-lang-picker" id="entry-lang-picker" role="group" aria-label="Choose language / Elige idioma">
-        <span class="entry-lang-caption">Language / Idioma</span>
-        <div class="entry-lang-pills">
-          <button type="button" class="entry-lang-btn active" id="entry-lang-en" data-lang="en" aria-pressed="true">
-            <span class="lang-flag" aria-hidden="true">🇺🇸</span> English
-          </button>
-          <button type="button" class="entry-lang-btn" id="entry-lang-es" data-lang="es" aria-pressed="false">
-            <span class="lang-flag" aria-hidden="true">🇲🇽</span> Español
-          </button>
+        <!-- Center Antique Gold E&P Wax Seal -->
+        <div class="ref-wax-seal-wrap" id="wax-seal-btn" role="button" aria-label="Toca el sello de cera para abrir la invitación" tabindex="0">
+          <img class="ref-wax-seal-img" src="photos/wax-seal-xv.png?v=2" alt="Sello de cera dorado E y P" aria-hidden="true" />
         </div>
-      </div>
 
-    </div><!-- /.entry-stage-mount -->
+      </div><!-- /.ref-bottom-envelope -->
+    </div><!-- /.aj-envelope-aura-wrap -->
   </div>
 
-  <!-- Falling petals & luxury gold confetti canvas -->
+  <!-- Falling petals, sage leaves & luxury gold/silver confetti canvas -->
   <canvas id="entry-canvas" class="entry-canvas" aria-hidden="true"></canvas>
 
-  <!-- Floating Utility Bar: Language Switcher (Top-Left) & Music Player (Top-Right) -->
-  <div class="lang-control-bar collapsed" id="lang-control-bar" role="region" aria-label="Language Selector">
-    <button type="button" class="control-arrow-btn" id="lang-collapse-toggle" aria-label="Show language selector"
-      aria-expanded="false">
-      <span class="arrow-icon">‹</span>
-    </button>
-    <div class="lang-btn-group" id="lang-btn-group">
-      <button type="button" class="lang-pill-btn active" id="btn-lang-en" data-lang="en" aria-label="Switch to English">
-        <span class="lang-flag">🇺🇸</span> EN
-      </button>
-      <button type="button" class="lang-pill-btn" id="btn-lang-es" data-lang="es" aria-label="Cambiar a Español">
-        <span class="lang-flag">🇲🇽</span> ES
-      </button>
-    </div>
-  </div>
-
   <!-- Floating Audio Controls (Play/Pause & Song Preview Ticker) -->
-  <div class="audio-control-bar collapsed" id="audio-control-bar" role="region" aria-label="Music Player">
+  <div class="audio-control-bar collapsed" id="audio-control-bar" role="region" aria-label="Reproductor de música">
     <div class="audio-collapsible-content" id="audio-collapsible-content">
-      <button id="audio-toggle-btn" class="audio-btn" type="button" aria-label="Play or pause music"
-        title="Play / Pause">
+      <button id="audio-toggle-btn" class="audio-btn" type="button" aria-label="Reproducir o pausar música"
+        title="Reproducir / Pausar">
         <span class="audio-play-icon" id="audio-play-icon">▶</span>
         <span class="audio-pause-icon" id="audio-pause-icon" style="display: none;">❚❚</span>
         <span class="audio-wave">
           <i></i><i></i><i></i><i></i>
         </span>
       </button>
-      <div class="song-preview-badge" title="Winter Wonderland · Laufey">
+      <div class="song-preview-badge" title="Clair de Lune · Claude Debussy">
         <span class="song-note-icon" aria-hidden="true">♫</span>
         <div class="song-marquee-viewport">
-          <span class="song-title-ticker">Winter Wonderland · Laufey</span>
+          <span class="song-title-ticker">Clair de Lune · Claude Debussy</span>
         </div>
       </div>
     </div>
-    <button type="button" class="control-arrow-btn" id="audio-collapse-toggle" aria-label="Show music player"
+    <button type="button" class="control-arrow-btn" id="audio-collapse-toggle" aria-label="Mostrar reproductor de música"
       aria-expanded="false">
       <span class="arrow-icon">›</span>
     </button>
@@ -247,20 +162,14 @@
 
   <!-- Background Audio Soundtrack -->
   <audio id="bg-audio" preload="auto" playsinline webkit-playsinline loop>
-    <source src="music/song.m4a?v=16" type="audio/mp4">
-    <source src="music/song.mp3?v=16" type="audio/mpeg">
+    <source src="music/song.m4a?v=2" type="audio/mp4">
+    <source src="music/song.mp3?v=2" type="audio/mpeg">
   </audio>
 
   <!-- Main Website Content Container with Multi-Stage Glow Backdrop -->
   <div class="invitation-card-stage">
     <div class="invitation-gradient-glow" aria-hidden="true"></div>
     <main class="invitation-wrapper">
-
-      <!-- Luxury Corner Floral Arrangement in Top Right -->
-      <div class="invitation-floral-frame" aria-hidden="true">
-        <img src="photos/rose-corner-tr.png?v=3" alt=""
-          class="invitation-flower-spray flower-card-top-right" />
-      </div>
 
       <!-- Ornate Gold Filigree Corner Accents on Card Frame -->
       <div class="corner-filigree corner-top-left" aria-hidden="true"></div>
@@ -275,81 +184,74 @@
         ══════════════════════════════════════════════════════════════ -->
     <section id="hero" class="invite-section hero-section cover-section" aria-label="Main Invitation">
 
-      <!-- Top Flourish Crest: Delicate Princess Tiara -->
+      <!-- Top Flourish Crest: Cross & Olive Branches -->
+      <img src="photos/floral-edge-right.png?v=3" alt="" class="floral-edge-swag edge-right" style="top: 28%;" aria-hidden="true" />
+      <img src="photos/floral-edge-left.png?v=3" alt="" class="floral-edge-swag edge-left" style="top: 56%;" aria-hidden="true" />
+
       <div class="hero-crown-flourish scroll-fade-in" aria-hidden="true">
-        <img src="photos/crown-flourish.svg" alt="" class="crown-flourish-img" style="width: 195px; max-width: 65%; height: auto; filter: drop-shadow(0 4px 14px rgba(212, 175, 55, 0.55)) drop-shadow(0 2px 6px rgba(74, 55, 32, 0.25));" />
+        <img src="photos/crown-flourish.svg?v=2" alt="" class="crown-flourish-img" style="width: 195px; max-width: 65%; height: auto; filter: drop-shadow(0 4px 12px rgba(184, 149, 78, 0.35));" />
       </div>
 
-      <!-- Celebrant Portrait Centerpiece -->
-      <div class="photo-stage scroll-fade-scale">
-        <div class="photo-viewport">
-          <img id="main-celebrant-img" src="photos/celebrant.jpg?v=12"
-            alt="Yatziri Zamudio" class="celebrant-photo celebrant-hero-photo" style="object-position: center 22%;" />
-        </div>
+      <!-- Watercolor First Holy Communion Centerpiece (Chalice, Host, Bible, Candle & Florals) -->
+      <div class="aj-centerpiece-stage scroll-fade-scale">
+        <img src="photos/communion-centerpiece.png?v=2" alt="Cáliz, hostia, pan, uvas y flores de Primera Comunión" class="aj-centerpiece-img" />
       </div>
 
       <!-- Invitation Text & Phrasing -->
       <div class="invitation-body-content">
 
-        <p class="parents-line" data-i18n="invite-parents">THE ZAMUDIO &amp; OROZCO FAMILY</p>
+        <p class="parents-line" data-i18n="invite-parents">CLAUDIA SALGADO Y ARTURO CASTAÑEDA</p>
 
-        <p class="invite-preamble" data-i18n="invite-preamble">CORDIALLY INVITES YOU TO CELEBRATE THE</p>
+        <p class="invite-preamble" data-i18n="invite-preamble">TIENEN EL HONOR DE INVITARLOS A LA</p>
 
-        <h1 class="quince-script-title" data-i18n="invite-quince">Quinceañera</h1>
+        <h1 class="quince-script-title" data-i18n="invite-quince">Primera Comunión</h1>
 
-        <p class="daughter-subtitle" data-i18n="invite-daughter">OF THEIR BELOVED DAUGHTER</p>
+        <p class="daughter-subtitle" data-i18n="invite-daughter">DE SUS QUERIDOS HIJOS</p>
 
-        <h2 class="celebrant-name" data-i18n="invite-celebrant">Yatziri<br>Zamudio</h2>
+        <h2 class="celebrant-name" data-i18n="invite-celebrant">Emilio y Paloma<br>Castañeda</h2>
 
         <!-- Classic Editorial Date & Time Box -->
         <div class="editorial-date-box">
-          <div class="date-month" data-i18n="invite-date-month">DEC</div>
+          <div class="date-month" data-i18n="invite-date-month">MAY</div>
           <div class="date-middle-row">
-            <span class="date-day-name" data-i18n="invite-date-day">SATURDAY</span>
-            <span class="date-day-num">18</span>
-            <span class="date-time" data-i18n="invite-date-time">AT 3:00 PM</span>
+            <span class="date-day-name" data-i18n="invite-date-day">SÁBADO</span>
+            <span class="date-day-num">15</span>
+            <span class="date-time" data-i18n="invite-date-time">A LAS 12:00 PM</span>
           </div>
           <div class="date-year">2027</div>
         </div>
 
-        <div class="hero-fleuron" aria-hidden="true">✦ &nbsp; ❦ &nbsp; ✦</div>
-
-<!-- Pure Elegant Typographic Countdown Directly Below Date Box -->
+        <!-- Live Countdown Directly Below Date Box -->
         <div class="pure-countdown-section scroll-fade-in" role="timer"
-          aria-label="Counting down the days for Yatziri Zamudio's Quinceañera">
-
-          <!-- Thematic Watermarks behind countdown -->
-          
-
+          aria-label="Cuenta regresiva para la Primera Comunión de Emilio y Paloma Castañeda">
           <div class="pt-header">
-            <h3 class="pt-caption" data-i18n="countdown-title">COUNTING DOWN TO THE QUINCEAÑERA</h3>
+            <h3 class="pt-caption" data-i18n="countdown-title">CUENTA REGRESIVA</h3>
           </div>
-
           <div class="pt-numbers-row pt-style-italic">
             <div class="pt-item">
               <span class="pt-big-num cd-val-days" id="cd-days">00</span>
-              <span class="pt-sublabel" data-i18n="cd-days">Days</span>
+              <span class="pt-sublabel" data-i18n="cd-days">Días</span>
             </div>
             <span class="pt-colon italic-fleuron" aria-hidden="true">❦</span>
             <div class="pt-item">
               <span class="pt-big-num cd-val-hours" id="cd-hours">00</span>
-              <span class="pt-sublabel" data-i18n="cd-hours">Hours</span>
+              <span class="pt-sublabel" data-i18n="cd-hours">Horas</span>
             </div>
             <span class="pt-colon italic-fleuron" aria-hidden="true">❦</span>
             <div class="pt-item">
               <span class="pt-big-num cd-val-mins" id="cd-mins">00</span>
-              <span class="pt-sublabel" data-i18n="cd-mins">Minutes</span>
+              <span class="pt-sublabel" data-i18n="cd-mins">Minutos</span>
             </div>
             <span class="pt-colon italic-fleuron" aria-hidden="true">❦</span>
             <div class="pt-item">
               <span class="pt-big-num cd-val-secs" id="cd-secs">00</span>
-              <span class="pt-sublabel" data-i18n="cd-secs">Seconds</span>
+              <span class="pt-sublabel" data-i18n="cd-secs">Segundos</span>
             </div>
           </div>
         </div>
 
         <!-- Location Details -->
-        <p class="venue-location-hint scroll-fade-in delay-1" data-i18n="invite-venue">CYPRESS VENUE • HOUSTON, TEXAS</p>
+        <p class="venue-location-hint scroll-fade-in delay-1" data-i18n="invite-venue">ST. PIUS V PARISH • CHICAGO, ILLINOIS</p>
 
       </div><!-- /.invitation-body-content -->
 
@@ -361,99 +263,53 @@
     <section id="program" class="invite-section program-section" aria-label="Program of Events">
 
       <div class="floral-divider-container scroll-fade-in" aria-hidden="true">
-        <img src="photos/floral-divider.png?v=10.00.0" alt="" class="floral-divider-img" />
+        <img src="photos/floral-divider.png?v=11" alt="" class="floral-divider-img" />
       </div>
 
+      <img src="photos/floral-edge-left.png?v=3" alt="" class="floral-edge-swag edge-left" aria-hidden="true" />
+      <img src="photos/floral-edge-right.png?v=3" alt="" class="floral-edge-swag edge-right" aria-hidden="true" />
+
       <div class="program-header scroll-fade-in">
-        <h2 class="program-title" data-i18n="program-title">SCHEDULE OF EVENTS</h2>
+        <h2 class="program-title venue-script-header" data-i18n="program-title">Itinerario</h2>
         <div class="title-accent-line"></div>
       </div>
 
-      
+      <!-- Editorial Itinerary with Church & Reception Icons -->
+      <div class="itinerary aj-itinerary">
 
-      <!-- Editorial Itinerary -->
-      <div class="itinerary">
-
-        <!-- 4:00 PM Religious Mass -->
-        <div class="itin-row scroll-fade-in">
-          <div class="itin-time">
-            <span class="itin-start">4:00 PM</span>
+        <!-- 12:00 PM Misa de Primera Comunión -->
+        <div class="itin-row aj-itin-row scroll-fade-in">
+          <div class="itin-time aj-itin-time">
+            <img src="photos/icon-church.svg?v=2" alt="" class="aj-itin-icon" width="42" height="42" aria-hidden="true" />
+            <span class="itin-start">12:00 PM</span>
           </div>
           <div class="itin-body">
-            <h3 class="itin-name" data-i18n="itin-mass">Religious Mass</h3>
-            <p class="itin-desc" data-i18n="itin-mass-desc">St. Michael Catholic Church • 1801 Sage Rd, Houston, TX</p>
-            <a href="https://www.google.com/maps/search/?api=1&query=St.+Michael+the+Archangel+Catholic+Church%2C+1801+Sage+Rd%2C+Houston%2C+TX+77056"
-              data-apple-url="https://maps.apple.com/?q=St.+Michael+the+Archangel+Catholic+Church&address=1801+Sage+Rd,+Houston,+TX+77056"
+            <h3 class="itin-name" data-i18n="itin-mass">Misa de Primera Comunión</h3>
+            <p class="itin-desc" data-i18n="itin-mass-desc">St. Pius V Parish<br />1919 S Ashland Ave, Chicago, IL 60608</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=St.+Pius+V+Parish%2C+1919+S+Ashland+Ave%2C+Chicago%2C+IL+60608"
+              data-apple-url="https://maps.apple.com/?q=St.+Pius+V+Parish&amp;address=1919+S+Ashland+Ave,+Chicago,+IL+60608"
               target="_blank" rel="noopener noreferrer" class="itin-link"
-              aria-label="Directions to St. Michael Catholic Church">
-              <span data-i18n="tl-btn-location">DIRECTIONS</span>
+              aria-label="Cómo llegar a St. Pius V Parish">
+              <span data-i18n="tl-btn-location">VER MAPA</span>
             </a>
           </div>
         </div>
 
-        <!-- 6:00 PM Grand Entrance -->
-        <div class="itin-row scroll-fade-in">
-          <div class="itin-time">
-            <span class="itin-start">6:00 PM</span>
+        <!-- 2:30 PM Recepción -->
+        <div class="itin-row aj-itin-row scroll-fade-in">
+          <div class="itin-time aj-itin-time">
+            <img src="photos/icon-reception.svg?v=2" alt="" class="aj-itin-icon" width="42" height="42" aria-hidden="true" />
+            <span class="itin-start">2:30 PM</span>
           </div>
           <div class="itin-body">
-            <h3 class="itin-name" data-i18n="itin-entrance">Grand Entrance</h3>
-            <p class="itin-desc" data-i18n="itin-entrance-desc">Welcoming the Quinceañera Yatziri</p>
-          </div>
-        </div>
-
-        <!-- 6:10 PM Dinner -->
-        <div class="itin-row scroll-fade-in">
-          <div class="itin-time">
-            <span class="itin-start">6:10 PM</span>
-          </div>
-          <div class="itin-body">
-            <h3 class="itin-name" data-i18n="itin-dinner">Dinner</h3>
-            <p class="itin-desc" data-i18n="itin-dinner-desc">Delicious banquet dinner shared together</p>
-          </div>
-        </div>
-
-        <!-- 7:45 PM Traditional Waltzes -->
-        <div class="itin-row scroll-fade-in">
-          <div class="itin-time">
-            <span class="itin-start">7:45 PM</span>
-          </div>
-          <div class="itin-body">
-            <h3 class="itin-name" data-i18n="itin-waltz">Traditional Waltzes</h3>
-            <p class="itin-desc" data-i18n="itin-waltz-desc">Yatziri’s honorary dances with father &amp; chambelanes</p>
-          </div>
-        </div>
-
-        <!-- 9:00 PM Party & Open Dance Floor -->
-        <div class="itin-row scroll-fade-in">
-          <div class="itin-time">
-            <span class="itin-start">9:00 PM</span>
-          </div>
-          <div class="itin-body">
-            <h3 class="itin-name" data-i18n="itin-party">Party &amp; Open Dance Floor</h3>
-            <p class="itin-desc" data-i18n="itin-party-desc">Music, celebration &amp; dancing</p>
-          </div>
-        </div>
-
-        <!-- 12:00 AM Banda -->
-        <div class="itin-row scroll-fade-in">
-          <div class="itin-time">
-            <span class="itin-start">12:00 AM</span>
-          </div>
-          <div class="itin-body">
-            <h3 class="itin-name" data-i18n="itin-banda">Live Banda</h3>
-            <p class="itin-desc" data-i18n="itin-banda-desc">Live regional banda music celebration</p>
-          </div>
-        </div>
-
-        <!-- 2:30 AM End of Celebration -->
-        <div class="itin-row scroll-fade-in">
-          <div class="itin-time">
-            <span class="itin-start">2:30 AM</span>
-          </div>
-          <div class="itin-body">
-            <h3 class="itin-name" data-i18n="itin-end">End of Celebration</h3>
-            <p class="itin-desc" data-i18n="itin-end-desc">Thank you for celebrating this unforgettable night!</p>
+            <h3 class="itin-name" data-i18n="itin-dinner">Recepción</h3>
+            <p class="itin-desc" data-i18n="itin-dinner-desc">Lacuna Lofts<br />2150 S Canalport Ave, Chicago, IL 60608</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Lacuna+Lofts%2C+2150+S+Canalport+Ave%2C+Chicago%2C+IL+60608"
+              data-apple-url="https://maps.apple.com/?q=Lacuna+Lofts&amp;address=2150+S+Canalport+Ave,+Chicago,+IL+60608"
+              target="_blank" rel="noopener noreferrer" class="itin-link"
+              aria-label="Cómo llegar a Lacuna Lofts">
+              <span data-i18n="tl-btn-location">VER MAPA</span>
+            </a>
           </div>
         </div>
 
@@ -461,302 +317,128 @@
 
     </section>
 
-    <!-- ─── ENRICHMENT MODULE 3: CEREMONY & RECEPTION VENUES ─── -->
-    <section id="reception-venue" class="invite-section venue-section" aria-label="Ceremony and Reception Venues">
+    <!-- ─── SECCIÓN: VERSÍCULO BÍBLICO Y PADRINOS ─── -->
+    <section id="welcome-message" class="invite-section message-section" aria-label="Versículo Bíblico y Padrinos">
+
+      <img src="photos/floral-edge-left.png?v=3" alt="" class="floral-edge-swag edge-left" style="top: 22%;" aria-hidden="true" />
+      <img src="photos/floral-edge-right.png?v=3" alt="" class="floral-edge-swag edge-right" style="top: 76%;" aria-hidden="true" />
 
       <div class="floral-divider-container scroll-fade-in" aria-hidden="true">
-        <img src="photos/divider-gold-filigree.svg" alt="" class="floral-divider-img svg-divider" />
-      </div>
-
-      <div class="program-header scroll-fade-in" style="position: relative;">
-        <h2 class="program-title" style="position: relative; z-index: 2;" data-i18n="venue-section-title">CEREMONY &amp; RECEPTION</h2>
-        <div class="title-accent-line" style="position: relative; z-index: 2;"></div>
-      </div>
-
-      <!-- 1. RELIGIOUS CEREMONY (MAP LEFT) -->
-      <div class="venue-stage venue-stage-church scroll-fade-scale">
-        <!-- Arch Map Mount with Princess Tiara Crest -->
-        <div class="venue-arch-container">
-          <div class="venue-crown-accent" aria-hidden="true">
-            <img src="photos/crown-flourish.svg" alt="" width="65" height="45" style="filter: drop-shadow(0 4px 10px rgba(184, 134, 11, 0.45));" />
-          </div>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=St.+Michael+the+Archangel+Catholic+Church%2C+1801+Sage+Rd%2C+Houston%2C+TX+77056"
-            target="_blank" rel="noopener noreferrer" class="venue-map-arch venue-photo-arch"
-            aria-label="St. Michael Catholic Church location on Google Maps">
-            <img src="photos/venue-church.jpg?v=2" alt="St. Michael Catholic Church Ceremony" class="venue-arch-img church-photo" />
-          </a>
-        </div>
-
-        <div class="venue-copy">
-          <span class="venue-role-badge" data-i18n="badge-ceremony">Ceremony &amp; Mass</span>
-          <h3 class="venue-title">St. Michael Church</h3>
-          <p class="venue-address">
-            1801 Sage Rd<br />Houston, TX 77056
-          </p>
-          <div class="venue-time-tag">
-            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="12" cy="12" r="10" />
-              <polyline points="12 6 12 12 16 14" />
-            </svg>
-            <span data-i18n="ceremony-time-desc">3:00 PM (Mass at 4:00 PM)</span>
-          </div>
-
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=St.+Michael+the+Archangel+Catholic+Church%2C+1801+Sage+Rd%2C+Houston%2C+TX+77056"
-            target="_blank" rel="noopener noreferrer" class="venue-elegant-map-btn">
-            <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
-              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
-            </svg>
-            <span data-i18n="venue-btn-open-maps">OPEN IN MAPS</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- Inter-Venue Separator -->
-      <div class="vignette-inter-separator" aria-hidden="true" style="margin: 2.2rem auto;">
-        <span class="v-line"></span>
-        <span class="v-leaf" style="font-size: 0.82rem; letter-spacing: 0.22em; color: var(--theme-primary);">✦ &nbsp; ⚜ &nbsp; ✦</span>
-        <span class="v-line"></span>
-      </div>
-
-      <!-- 2. RECEPTION VENUE (MAP RIGHT) -->
-      <div class="venue-stage venue-stage-reception scroll-fade-scale">
-        <div class="venue-copy">
-          <span class="venue-role-badge" data-i18n="badge-reception">Reception Venue</span>
-          <h3 class="venue-title">Cypress Venue</h3>
-          <p class="venue-address">
-            15301 FM 529, Suite 200<br />Houston, TX 77095
-          </p>
-          <div class="venue-time-tag">
-            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="10"></circle>
-              <polyline points="12 6 12 12 16 14"></polyline>
-            </svg>
-            <span data-i18n="reception-time-desc">4:00 PM – 2:30 AM</span>
-          </div>
-
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=Cypress+Venue%2C+15301+FM+529%2C+Suite+200%2C+Houston%2C+TX+77095"
-            target="_blank" rel="noopener noreferrer" class="venue-elegant-map-btn">
-            <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
-              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
-            </svg>
-            <span data-i18n="venue-btn-open-maps">OPEN IN MAPS</span>
-          </a>
-        </div>
-
-        <!-- Arch Map Mount with Princess Tiara Crest -->
-        <div class="venue-arch-container">
-          <div class="venue-crown-accent" aria-hidden="true">
-            <img src="photos/crown-flourish.svg" alt="" width="65" height="45" style="filter: drop-shadow(0 4px 10px rgba(184, 134, 11, 0.45));" />
-          </div>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=Cypress+Venue%2C+15301+FM+529%2C+Suite+200%2C+Houston%2C+TX+77095"
-            target="_blank" rel="noopener noreferrer" class="venue-map-arch venue-photo-arch"
-            aria-label="Cypress Venue Reception location on Google Maps">
-            <img src="photos/venue-reception.jpg?v=2" alt="Cypress Venue Reception" class="venue-arch-img reception-photo" />
-          </a>
-        </div>
-      </div>
-</section>
-
-    <!-- ══════════════════════════════════════════════════════════════
-         SECTION: COURT OF HONOR / CORTE DE HONOR
-    ══════════════════════════════════════════════════════════════ -->
-    <section id="court" class="invite-section court-section" aria-label="Court of Honor">
-
-      <div class="floral-divider-container scroll-fade-in" aria-hidden="true">
-        <img src="photos/floral-divider.png?v=10.0" alt="" class="floral-divider-img" />
-      </div>
-
-      <div class="court-header scroll-fade-in">
-        <div class="court-crown-motif" aria-hidden="true">
-          <img src="photos/crown-flourish.svg" width="38" height="28" alt="" style="filter: drop-shadow(0 2px 4px rgba(184, 134, 11, 0.35));" />
-        </div>
-        <h2 class="court-title" data-i18n="court-title">COURT OF HONOR</h2>
-        <div class="title-accent-line"></div>
-      </div>
-
-      <!-- Chambelanes (4) -->
-      <div class="court-roster-stage">
-        <div class="court-subgroup scroll-fade-in">
-          <h3 class="court-subgroup-title" data-i18n="court-chambelanes-title">CHAMBELANES</h3>
-          <div class="court-members-grid court-members-grid-4">
-
-            <div class="court-member-card">
-              <div class="court-char-box">
-                <span class="court-char">I</span>
-              </div>
-              <span class="court-member-name">Iker Zamarripa</span>
-            </div>
-
-            <div class="court-member-card">
-              <div class="court-char-box">
-                <span class="court-char">T</span>
-              </div>
-              <span class="court-member-name">Tadeo Magaña</span>
-            </div>
-
-            <div class="court-member-card">
-              <div class="court-char-box">
-                <span class="court-char">A</span>
-              </div>
-              <span class="court-member-name">Aldahir Santoyo</span>
-            </div>
-
-            <div class="court-member-card">
-              <div class="court-char-box">
-                <span class="court-char">U</span>
-              </div>
-              <span class="court-member-name">Uziel Peñaloza</span>
-            </div>
-
-          </div>
-        </div>
-      </div><!-- /.court-roster-stage -->
-
-    </section>
-
-    <!-- ─── END ENRICHMENT MODULE 3 ─── -->
-
-    <!-- ══════════════════════════════════════════════════════════════
-         SECTION 4: EVENT GUIDELINES (DRESS CODE)
-    ══════════════════════════════════════════════════════════════ -->
-    <section id="guidelines" class="invite-section guidelines-section" aria-label="Event Details">
-
-      <div class="floral-divider-container scroll-fade-in" aria-hidden="true">
-        <img src="photos/divider-botanical-branch.svg" alt="" class="floral-divider-img svg-divider" />
-      </div>
-
-      <div class="guidelines-wrapper">
-        <div class="details-grid">
-
-          <article class="detail-item scroll-fade-in">
-            <img class="detail-emblem" src="photos/emblem-black-attire.svg" alt="" width="44" height="44" aria-hidden="true" />
-            <h3 class="detail-script" data-i18n="dresscode-script">Dress Code</h3>
-            <span class="detail-rule" aria-hidden="true"></span>
-            <p class="detail-prose" data-i18n="dresscode-desc">We invite our guests to wear formal attire and dress to impress for Yatziri’s special celebration.</p>
-          </article>
-
-          <article class="detail-item scroll-fade-in delay-1">
-            <img class="detail-emblem" src="photos/emblem-dinner-banquet.svg?v=2" alt="" width="44" height="44" aria-hidden="true" />
-            <h3 class="detail-script" data-i18n="dinner-script">Dinner &amp; Banquet</h3>
-            <span class="detail-rule" aria-hidden="true"></span>
-            <p class="detail-prose" data-i18n="dinner-desc">Reception begins at 4:00 PM followed by dinner at 6:10 PM, waltz, party, and live music to celebrate Yatziri's Quinceañera.</p>
-          </article>
-
-          <article class="detail-item scroll-fade-in">
-            <img class="detail-emblem" src="photos/emblem-photos-memories.svg" alt="" width="44" height="44" aria-hidden="true" />
-            <h3 class="detail-script" data-i18n="photos-script">Photos &amp; Memories</h3>
-            <span class="detail-rule" aria-hidden="true"></span>
-            <p class="detail-prose" data-i18n="photos-desc">We invite you to take photos throughout the evening and share your favorite moments with Yatziri!</p>
-          </article>
-
-          <article class="detail-item scroll-fade-in delay-1">
-            <img class="detail-emblem" src="photos/emblem-wishing-well.svg" alt="" width="44" height="44" aria-hidden="true" />
-            <h3 class="detail-script" data-i18n="registry-script">A Note on Gifts</h3>
-            <span class="detail-rule" aria-hidden="true"></span>
-            <p class="detail-prose" data-i18n="registry-desc">Your presence at our celebration is the greatest gift of all. Should you wish to honor Yatziri with a gift, your love and thoughtfulness are warmly appreciated.</p>
-          </article>
-
-        </div>
-      </div>
-
-    </section>
-
-    <!-- ─── ENRICHMENT MODULE 2: CELEBRANT PORTRAIT & WELCOME NOTE ─── -->
-    <section id="welcome-message" class="invite-section message-section" aria-label="A Note from Yatziri Zamudio">
-      <div class="floral-divider-container scroll-fade-in" aria-hidden="true">
-        <img src="photos/divider-pearl-lace.svg" alt="" class="floral-divider-img svg-divider" />
+        <img src="photos/divider-gold-filigree.svg?v=2" alt="" class="floral-divider-img svg-divider" />
       </div>
 
       <div class="message-stage scroll-fade-scale">
-        
-        <!-- Arch Portrait -->
-        <div class="message-portrait-wrap" style="box-shadow: 0 12px 28px rgba(7, 42, 53, 0.14); border: none; margin-top: 0.5rem;">
-          <img src="photos/celebrant.jpg?v=12" alt="Yatziri Zamudio" class="message-portrait-img" style="object-position: center 22%;" />
+        <!-- Padrinos FIRST -->
+        <div class="aj-padrinos-block aj-padrinos-first scroll-fade-in">
+          <div class="program-header" style="margin-bottom: 0.4rem;">
+            <h2 class="program-title venue-script-header" style="margin-bottom: 0.2rem;">Nuestros Padrinos</h2>
+            <div class="title-accent-line"></div>
+          </div>
+          <p class="aj-padrinos-names">Martín Castañeda<br /><span class="aj-padrinos-amp">&amp;</span><br />Verónica Ochoa</p>
+        </div>
+
+        <!-- Bread & Grapes Accent + Bible Verse SECOND -->
+        <div class="floral-divider-container scroll-fade-in" aria-hidden="true" style="margin: 2.2rem auto 1.2rem;">
+          <img src="photos/bread-grapes-accent.png?v=1" alt="Pan de comunión, uvas y espigas de trigo" class="floral-divider-img aj-bread-grapes-img" />
         </div>
 
         <div class="message-copy" style="position: relative;">
-          <!-- Elegant Gold Filigree Watermark behind Quote -->
           <div class="card-bg-watermark-wrap wm-wrap-quote" aria-hidden="true" style="position: absolute; inset: -15px -10px; pointer-events: none; z-index: 1; overflow: visible; display: flex; justify-content: center; align-items: center;">
-            <img src="photos/divider-gold-filigree.svg" alt="" class="card-inline-watermark" style="width: 100%; max-width: 320px; height: auto; opacity: 0.16; filter: drop-shadow(0 2px 8px rgba(212,175,55,0.2)); pointer-events: none;" />
+            <img src="photos/divider-gold-filigree.svg?v=2" alt="" class="card-inline-watermark" style="width: 100%; max-width: 320px; height: auto; opacity: 0.16; pointer-events: none;" />
           </div>
 
           <span class="message-quote-mark" aria-hidden="true">&ldquo;</span>
           <p class="message-quote-text" data-i18n="message-quote" style="text-align: center; max-width: 360px; margin: 0 auto 0.75rem;">
-            With great joy and gratitude, I invite you to celebrate one of the most special moments of my life, my Quinceañera. As I begin this new chapter, I would love to share this unforgettable day surrounded by the people who mean the most to me. Your presence would make this celebration even more meaningful. I hope to celebrate this special day with you!
+            Dejad que los niños vengan a mí, y no se lo impidáis, porque de los tales es el reino de los cielos.
           </p>
-          <div class="vignette-ornament" aria-hidden="true" style="margin: 0.2rem 0 0.6rem;">✦ &nbsp; ❦ &nbsp; ✦</div>
-          <span class="message-signature" data-i18n="message-signature">Yatziri Zamudio</span>
+          <div class="title-accent-line" style="margin: 0.4rem auto 0.8rem;"></div>
+          <span class="message-signature" data-i18n="message-signature">Mateo 19:14</span>
         </div>
       </div>
     </section>
-    <!-- ─── END ENRICHMENT MODULE 2 ─── -->
 
     <!-- ══════════════════════════════════════════════════════════════
-         SECTION 5: RSVP & DETAILS
+         SECCIÓN: MESA DE REGALOS / LLUVIA DE SOBRES
     ══════════════════════════════════════════════════════════════ -->
-    <section id="rsvp" class="invite-section rsvp-section" aria-label="RSVP & Attendance Confirmation">
+    <section id="registry" class="invite-section guidelines-section" aria-label="Mesa de Regalos">
+
+      <img src="photos/floral-edge-right.png?v=3" alt="" class="floral-edge-swag edge-right" style="top: 18%;" aria-hidden="true" />
+      <img src="photos/floral-edge-left.png?v=3" alt="" class="floral-edge-swag edge-left" style="top: 72%;" aria-hidden="true" />
 
       <div class="floral-divider-container scroll-fade-in" aria-hidden="true">
-        <img src="photos/floral-divider.png?v=10.00.0" alt="" class="floral-divider-img" />
+        <img src="photos/divider-botanical-branch.svg?v=2" alt="" class="floral-divider-img svg-divider" />
       </div>
 
-      <!-- Giant Floral Intertwined RSVP Letters -->
-      <div class="giant-rsvp-stage scroll-fade-scale">
-        <div class="rsvp-letters-grid">
+      <div class="guidelines-wrapper">
+        <div class="details-grid">
+          <article class="detail-item scroll-fade-in">
+            <svg class="detail-emblem" viewBox="0 0 64 64" width="46" height="46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="giftGold" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#e5cb8f" />
+                  <stop offset="50%" stop-color="#b89042" />
+                  <stop offset="100%" stop-color="#d8ba76" />
+                </linearGradient>
+              </defs>
+              <rect x="8" y="18" width="48" height="32" rx="4" stroke="url(#giftGold)" stroke-width="2.1" fill="rgba(184, 144, 66, 0.06)" />
+              <path d="M9 20L32 37L55 20" stroke="url(#giftGold)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="32" cy="35.5" r="5.5" fill="#faf8f3" stroke="url(#giftGold)" stroke-width="1.8" />
+              <path d="M32 32.5V38.5M29.5 34.8H34.5" stroke="#6d8471" stroke-width="1.4" stroke-linecap="round" />
+              <path d="M22 14C25 11.5 29 12 32 15C35 12 39 11.5 42 14" stroke="#6d8471" stroke-width="1.5" stroke-linecap="round" fill="none" />
+            </svg>
+            <h3 class="detail-script" data-i18n="registry-script">Mesa de Regalos</h3>
+            <span class="detail-rule" aria-hidden="true"></span>
+            <p class="detail-prose" data-i18n="registry-desc">Su presencia y sus oraciones son el mayor regalo. Si desean tener un detalle con Emilio y Paloma, les agradecemos con mucho cariño una lluvia de sobres o una tarjeta de bendición en este día tan especial.</p>
+          </article>
+        </div>
+      </div>
 
-          <!-- Top Row: R and S with floral cluster -->
-          <div class="rsvp-row top-row">
-            <div class="rsvp-char-box">
-              <span class="rsvp-char">R</span>
-              <img src="photos/floral-divider.png?v=10.00.0" alt="" class="letter-floral floral-r" aria-hidden="true" />
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+         SECCIÓN FINAL: MONOGRAMA — E & P
+    ══════════════════════════════════════════════════════════════ -->
+    <section id="rsvp" class="invite-section rsvp-section" aria-label="Cierre y agradecimiento">
+
+      <img src="photos/floral-edge-left.png?v=3" alt="" class="floral-edge-swag edge-left" style="top: 34%;" aria-hidden="true" />
+      <img src="photos/floral-edge-right.png?v=3" alt="" class="floral-edge-swag edge-right" style="top: 72%;" aria-hidden="true" />
+
+      <div class="floral-divider-container scroll-fade-in" aria-hidden="true">
+        <img src="photos/floral-divider.png?v=11" alt="" class="floral-divider-img" />
+      </div>
+
+      <!-- Giant Gold, Sage & Silver Letters: E & P on one line -->
+      <div class="giant-rsvp-stage scroll-fade-scale aj-single-monogram-stage">
+        <div class="rsvp-letters-grid aj-monogram-grid aj-single-line-monogram">
+          <div class="rsvp-row aj-aj-row">
+            <div class="rsvp-char-box aj-char-box">
+              <span class="rsvp-char aj-single-char">E</span>
             </div>
-            <div class="rsvp-char-box">
-              <span class="rsvp-char">S</span>
-              <img src="photos/floral-divider.png?v=10.00.0" alt="" class="letter-floral floral-s" aria-hidden="true" />
+            <div class="rsvp-char-box aj-char-box aj-amp-box">
+              <span class="rsvp-char aj-single-char aj-amp-char">&amp;</span>
+            </div>
+            <div class="rsvp-char-box aj-char-box">
+              <span class="rsvp-char aj-single-char">P</span>
             </div>
           </div>
-
-          <!-- Bottom Row: V and P with floral cluster -->
-          <div class="rsvp-row bottom-row">
-            <div class="rsvp-char-box">
-              <span class="rsvp-char">V</span>
-              <img src="photos/floral-divider.png?v=10.00.0" alt="" class="letter-floral floral-v" aria-hidden="true" />
-            </div>
-            <div class="rsvp-char-box">
-              <span class="rsvp-char">P</span>
-              <img src="photos/floral-divider.png?v=10.00.0" alt="" class="letter-floral floral-p" aria-hidden="true" />
-            </div>
-          </div>
-
         </div>
       </div><!-- /.giant-rsvp-stage -->
 
-      <!-- Deadline Phrasing -->
+      <!-- Closing Blessing (no RSVP button) -->
       <div class="rsvp-callout-block">
-        
-        <!-- Subtle Botanical Watermark behind RSVP deadline -->
         <div class="text-bg-watermark-wrap" aria-hidden="true">
-          <img src="photos/floral-divider.png?v=10.00.0" alt=""
+          <img src="photos/floral-divider.png?v=11" alt=""
             class="text-bg-flower-watermark watermark-rsvp" style="opacity: 0.22;" />
         </div>
 
-        <p class="rsvp-deadline-text scroll-fade-in" data-i18n="rsvp-deadline">PLEASE CONFIRM YOUR ATTENDANCE BEFORE NOVEMBER 20, 2027</p>
-
-        <!-- Ribbon Banner Button -->
-        <div class="ribbon-btn-wrapper scroll-fade-in delay-1">
-          <button id="open-rsvp-modal-btn" class="blush-ribbon-btn" type="button">
-            <span class="ribbon-tail left"></span>
-            <span class="ribbon-center" data-i18n="rsvp-btn">CONFIRM ATTENDANCE</span>
-            <span class="ribbon-tail right"></span>
-          </button>
-        </div>
+        <p class="rsvp-deadline-text scroll-fade-in" data-i18n="rsvp-deadline">EMILIO Y PALOMA CASTAÑEDA<br /><span class="aj-closing-date">15 DE MAYO DE 2027</span></p>
 
         <p class="rsvp-instruction-text scroll-fade-in delay-2" data-i18n="rsvp-instruction">
-          CLICK THE BUTTON BELOW TO<br />CONFIRM YOUR ATTENDANCE
+          CON GRATITUD Y BENDICIÓN LOS ESPERAMOS<br />EN ESTE DÍA SAGRADO
         </p>
 
         <div class="rsvp-thank-you scroll-fade-in delay-3" data-i18n="rsvp-thankyou">
-          Thank You!
+          ¡Los esperamos con mucho cariño!
         </div>
       </div>
 
@@ -765,88 +447,9 @@
   </main>
   </div><!-- /.invitation-card-stage -->
 
-  <!-- ══════════════════════════════════════════════════════════════
-       INTERACTIVE RSVP MODAL / FORM
-  ══════════════════════════════════════════════════════════════ -->
-  <div id="rsvp-modal" class="rsvp-modal-overlay" aria-hidden="true" role="dialog" aria-modal="true"
-    aria-label="Confirm Attendance">
-    <div class="modal-card">
 
-      <button id="close-modal-btn" class="close-modal" aria-label="Close modal">&times;</button>
 
-      <div class="modal-header">
-        <h3 class="modal-title" data-i18n="modal-title">Confirm Attendance for Yatziri Zamudio's Quinceañera</h3>
-        <p class="modal-subtitle" data-i18n="modal-subtitle">Saturday, December 18, 2027 • Houston, Texas</p>
-      </div>
-
-      <form id="rsvp-form" class="modal-form" novalidate>
-
-        <div class="form-group">
-          <label for="guest-fullname" data-i18n="label-fullname">Full Name or Family *</label>
-          <input type="text" id="guest-fullname" name="fullname" placeholder="e.g. The Rodriguez Family" required
-            autofocus />
-        </div>
-
-        <div class="form-group">
-          <label for="guest-phone" data-i18n="label-phone">Phone Number (Optional)</label>
-          <input type="tel" id="guest-phone" name="phone" placeholder="(661) 555-0192" />
-        </div>
-
-        <div class="form-group" id="group-party-size">
-          <label for="guest-party-size" data-i18n="label-party">Number of Attendees (Optional)</label>
-          <select id="guest-party-size" name="partySize">
-            <option value="1" data-i18n="opt-party-1">1 Guest</option>
-            <option value="2" selected data-i18n="opt-party-2">2 Guests</option>
-            <option value="3" data-i18n="opt-party-3">3 Guests</option>
-            <option value="4" data-i18n="opt-party-4">4 Guests</option>
-            <option value="5+" data-i18n="opt-party-5">5+ Guests (Family)</option>
-          </select>
-        </div>
-
-        <div class="rsvp-action-buttons">
-          <button type="button" class="btn-rsvp-action btn-rsvp-accept" id="btn-rsvp-accept" data-i18n="btn-accept">
-            <span class="btn-rsvp-icon">✓</span>
-            <span class="btn-rsvp-text">YES, ATTENDING</span>
-          </button>
-          <button type="button" class="btn-rsvp-action btn-rsvp-decline" id="btn-rsvp-decline" data-i18n="btn-decline">
-            <span class="btn-rsvp-icon">✕</span>
-            <span class="btn-rsvp-text">CANNOT ATTEND</span>
-          </button>
-        </div>
-
-        <!-- Feedback message -->
-        <div id="modal-success-alert" class="modal-success" hidden>
-          <div class="success-check-badge" id="modal-success-badge">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4"
-              stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="20 6 9 17 4 12"></polyline>
-            </svg>
-          </div>
-          <h4 data-i18n="modal-success-title">Thank You So Much!</h4>
-          <p data-i18n="modal-success-desc">Your response has been saved successfully.</p>
-        </div>
-
-      </form>
-    </div>
-  </div>
-
-  <footer class="site-footer scroll-fade-in">
-    <div class="footer-crown" aria-hidden="true">
-      <span class="fc-line"></span>
-      <svg viewBox="0 0 48 24" width="34" height="17" fill="none" stroke="#5b9bd5" stroke-width="1.5"
-        stroke-linecap="round" stroke-linejoin="round">
-        <path d="M6 20h36M10 20l-4-12 10 5 8-9 8 9 10-5-4 12H10z" />
-        <circle cx="6" cy="7" r="1.4" fill="#dceefa" stroke="none" />
-        <circle cx="24" cy="4" r="1.7" fill="#dceefa" stroke="none" />
-        <circle cx="42" cy="7" r="1.4" fill="#dceefa" stroke="none" />
-      </svg>
-      <span class="fc-line"></span>
-    </div>
-    <p class="footer-names">Yatziri Zamudio • Quinceañera</p>
-    <p class="footer-date" data-i18n="footer-date">Saturday, December 18, 2027 • Houston, Texas</p>
-  </footer>
-
-  <script src="main.js?v=2.0.0"></script>
+  <script src="main.js?v=1.1.17"></script>
 </body>
 
 </html>

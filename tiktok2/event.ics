@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Disenos Luna//Aranza Pineda Quinceanera//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aranza-pineda-quinceanera-20270703@disenosluna.com
+DTSTAMP:20261226T183500Z
+DTSTART:20270703T200000Z
+DTEND:20270704T060000Z
+SUMMARY:Aranza Pineda's Quinceañera
+DESCRIPTION:Join us to celebrate Aranza Pineda's Quinceañera! Ceremony at St. Margaret Mary Catholic Church (1314 Fair Ave, San Antonio, TX 78223) at 3:00 PM, followed by reception at The Veranda (1746 Lockhill Selma Rd, San Antonio, TX 78213) starting at 5:00 PM until 1:00 AM.
+LOCATION:St. Margaret Mary Catholic Church, 1314 Fair Ave, San Antonio, TX 78223
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aranza Pineda's Quinceañera today!
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

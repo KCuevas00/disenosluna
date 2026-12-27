@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="recGold" gradientUnits="userSpaceOnUse" x1="18" y1="10" x2="46" y2="56">
+      <stop offset="0%" stop-color="#dec37e" />
+      <stop offset="50%" stop-color="#b48f42" />
+      <stop offset="100%" stop-color="#d2b267" />
+    </linearGradient>
+  </defs>
+  <!-- Botanical sprigs framing home / gathering icon -->
+  <path d="M12 52 C8 40, 10 26, 20 18" stroke="#8ea391" stroke-width="1.2" stroke-linecap="round" />
+  <path d="M52 52 C56 40, 54 26, 44 18" stroke="#8ea391" stroke-width="1.2" stroke-linecap="round" />
+  <!-- Delicate champagne flutes / celebration toast icon -->
+  <path d="M22 18 L27 32 C27.8 34.4 26.8 37 24.4 37.8 C22 38.6 19.6 37.2 18.8 34.8 L14 20.8 Z" stroke="#6d8372" stroke-width="1.5" stroke-linejoin="round" transform="rotate(-10 21 28)" />
+  <line x1="25" y1="38" x2="29" y2="51" stroke="#6d8372" stroke-width="1.5" stroke-linecap="round" />
+  <line x1="24" y1="52" x2="33" y2="49.5" stroke="url(#recGold)" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M42 18 L37 32 C36.2 34.4 37.2 37 39.6 37.8 C42 38.6 44.4 37.2 45.2 34.8 L50 20.8 Z" stroke="#6d8372" stroke-width="1.5" stroke-linejoin="round" transform="rotate(10 43 28)" />
+  <line x1="39" y1="38" x2="35" y2="51" stroke="#6d8372" stroke-width="1.5" stroke-linecap="round" />
+  <line x1="40" y1="52" x2="31" y2="49.5" stroke="url(#recGold)" stroke-width="1.5" stroke-linecap="round" />
+  <!-- Tiny gold sparkle / blessing star between -->
+  <path d="M32 10 L33.4 14.2 L37.6 15.6 L33.4 17 L32 21.2 L30.6 17 L26.4 15.6 L30.6 14.2 Z" fill="url(#recGold)" />
+  <circle cx="32" cy="24.5" r="1.2" fill="#b48f42" />
+  <!-- Base line -->
+  <line x1="12" y1="56" x2="52" y2="56" stroke="#b48f42" stroke-width="1.4" stroke-linecap="round" />
+</svg>

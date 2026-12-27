@@ -1,6 +1,6 @@
 /**
  * ═════════════════════════════════════════════════════════════════════
- * QUINCEAÑERA INVITATION — YATZIRI ZAMUDIO
+ * PRIMERA COMUNIÓN — EMILIO Y PALOMA CASTAÑEDA
  * Interactive Controller & RSVP
  * ═════════════════════════════════════════════════════════════════════
  */
@@ -9,9 +9,9 @@
  * 1. GOOGLE SHEETS RSVP ENDPOINT CONFIGURATION
  * ═════════════════════════════════════════════════════════════════════
  */
-const GOOGLE_SHEETS_RSVP_URL = 'https://script.google.com/macros/s/AKfycbw-sijLfCAhh7jIMivx0ru1eMGB5on5PS6N1NCoOfSbM4tnGo-ESCpsQJ4uaK8pNIPL/exec';
+const GOOGLE_SHEETS_RSVP_URL = '';
 const EVENT_SLUG = 'tiktok';
-const CLIENT_NAME = "Yatziri Zamudio's Quinceañera (Mockup)";
+const CLIENT_NAME = 'Primera Comunión — Emilio y Paloma Castañeda (Mockup)';
 const CLIENT_EMAIL = 'mockup@disenosluna.com';
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -55,41 +55,42 @@ document.addEventListener('DOMContentLoaded', () => {
   const translations = {
     en: {
       'entry-invited': "You're Invited!",
-      'entry-subtitle': "YATZIRI ZAMUDIO'S QUINCEAÑERA",
-      'seal-hint-desktop': '✦ CLICK TO OPEN ✦',
-      'seal-hint-mobile': '✦ TAP TO OPEN ✦',
-      'card-quince': 'XV Años',
-      'invite-parents': 'THE ZAMUDIO &amp; OROZCO FAMILY',
+      'entry-subtitle': "EMILIO &amp; PALOMA CASTAÑEDA'S FIRST COMMUNION",
+      'seal-hint-desktop': 'CLICK TO OPEN',
+      'seal-hint-mobile': 'TAP TO OPEN',
+      'card-quince': 'First Communion',
+      'invite-parents': 'CLAUDIA SALGADO &amp; ARTURO CASTAÑEDA',
       'invite-preamble': 'CORDIALLY INVITES YOU TO CELEBRATE THE',
-      'invite-quince': 'Quinceañera',
-      'invite-daughter': 'OF THEIR BELOVED DAUGHTER',
-      'invite-celebrant': 'Yatziri<br>Zamudio',
-      'invite-date-month': 'DEC',
+      'invite-quince': 'First Communion',
+      'invite-daughter': 'OF THEIR BELOVED CHILDREN',
+      'invite-celebrant': 'Emilio &amp; Paloma<br>Castañeda',
+      'invite-date-month': 'MAY',
       'invite-date-day': 'SATURDAY',
-      'invite-date-time': 'AT 3:00 PM',
-      'countdown-title': 'COUNTING DOWN TO THE QUINCEAÑERA',
-      'countdown-today': '🎉 Today Is the Big Day! 🎉',
-      'countdown-thankyou': 'Thank you for celebrating with us! 🎊',
+      'invite-date-time': 'AT 12:00 PM',
+      'countdown-title': 'COUNTING DOWN',
+      'countdown-today': 'Today Is the Big Day!',
+      'countdown-thankyou': 'Thank you for celebrating with us!',
       'cd-days': 'Days',
       'cd-hours': 'Hours',
       'cd-mins': 'Minutes',
       'cd-secs': 'Seconds',
-      'invite-venue': 'CYPRESS VENUE • HOUSTON, TEXAS',
-      'venue-section-title': 'CEREMONY &amp; RECEPTION',
-      'badge-ceremony': 'Ceremony &amp; Mass',
-      'ceremony-time-desc': '3:00 PM (Mass at 4:00 PM)',
+      'invite-venue': 'ST. PIUS V PARISH • CHICAGO, ILLINOIS',
+      'venue-section-title': 'Ceremony &amp; Reception',
+      'badge-ceremony': 'Ceremony',
+      'badge-ceremony-reception': 'Celebration Grounds',
+      'ceremony-time-desc': 'Ceremony: 4:00 PM',
       'badge-reception': 'Reception Venue',
-      'reception-time-desc': '4:00 PM – 2:30 AM',
+      'reception-time-desc': 'Reception: 4:00 PM – 2:30 AM',
       'venue-btn-open-maps': 'OPEN IN MAPS',
       'program-title': 'SCHEDULE OF EVENTS',
-      'itin-mass': 'Religious Mass',
-      'itin-mass-desc': 'St. Michael Catholic Church • 1801 Sage Rd, Houston, TX',
+      'itin-mass': 'Ceremony',
+      'itin-mass-desc': 'St. Pius V Parish<br />1919 S Ashland Ave, Chicago, IL 60608',
       'itin-entrance': 'Grand Entrance',
-      'itin-entrance-desc': 'Welcoming the Quinceañera Yatziri',
+      'itin-entrance-desc': 'Welcoming Emilio and Paloma',
       'itin-dinner': 'Dinner',
       'itin-dinner-desc': 'Delicious banquet dinner shared together',
       'itin-waltz': 'Traditional Waltzes',
-      'itin-waltz-desc': 'Yatziri’s honorary dances with father &amp; chambelanes',
+      'itin-waltz-desc': 'Family celebration and blessing',
       'itin-party': 'Party &amp; Open Dance Floor',
       'itin-party-desc': 'Music, celebration &amp; dancing',
       'itin-banda': 'Live Banda',
@@ -103,28 +104,25 @@ document.addEventListener('DOMContentLoaded', () => {
       'court-chambelanes-title': 'CHAMBELANES',
       'dresscode-title': 'DRESS CODE',
       'dresscode-subtitle': 'FORMAL ATTIRE',
-      'dresscode-script': 'Formal Attire',
-      'dresscode-desc': 'We invite our guests to wear formal attire for Yatziri’s special celebration.',
+      'dresscode-script': 'Dress Code',
+      'dresscode-desc': 'We invite our guests to wear semi-formal attire.',
       'dinner-title': 'DINNER &amp; BANQUET',
       'dinner-subtitle': 'RECEPTION BANQUET',
       'dinner-script': 'Dinner &amp; Banquet',
       'dinner-desc': 'Reception begins at 4:00 PM followed by dinner at 6:10 PM, traditional waltzes, party, and live banda.',
-      'contact-title': 'QUESTIONS &amp; INFORMATION',
-      'contact-subtitle': 'CONTACT',
-      'contact-script': 'Questions &amp; Info',
-      'contact-desc': 'For any questions or more information regarding the celebration, please contact:<br /><strong style="font-family: var(--font-serif); font-size: 1.15rem; color: var(--text-dark); display: block; margin-top: 0.35rem;">Familia Zamudio Orozco: (832) 492-7518</strong>',
       'photos-title': 'PHOTOS &amp; MEMORIES',
       'photos-subtitle': 'CAPTURE THE NIGHT',
       'photos-script': 'Photos &amp; Memories',
-      'photos-desc': 'We invite you to take photos throughout the evening and share your favorite moments with Yatziri!',
+      'photos-desc': 'Share your favorite moments from this blessed day!',
       'registry-title': 'A NOTE ON GIFTS',
       'registry-subtitle': 'YOUR PRESENCE IS OUR GIFT',
       'registry-script': 'A Note on Gifts',
-      'registry-desc': 'Your presence is the greatest gift I could ask for. However, if you wish to honor me with a gift, a monetary contribution would be greatly appreciated as I begin this new chapter of my life. Thank you for being part of my special day!',
+      'registry-desc': 'Your presence and prayers are our greatest gift. Envelopes with a blessing are warmly appreciated.',
       'message-quote': 'With great joy and gratitude, I invite you to celebrate one of the most special moments of my life, my Quinceañera. As I begin this new chapter, I would love to share this unforgettable day surrounded by the people who mean the most to me. Your presence would make this celebration even more meaningful. I hope to celebrate this special day with you!',
-      'message-signature': 'Yatziri Zamudio',
-      'rsvp-deadline': 'PLEASE CONFIRM YOUR ATTENDANCE BEFORE NOVEMBER 20, 2027',
+      'message-signature': 'Matthew 19:14',
+      'rsvp-deadline': 'PLEASE CONFIRM YOUR ATTENDANCE BEFORE APRIL 18, 2027',
       'rsvp-btn': 'CONFIRM ATTENDANCE',
+      'floating-rsvp-btn': 'RSVP NOW',
       'rsvp-instruction': 'CLICK THE BUTTON BELOW TO<br />CONFIRM YOUR ATTENDANCE',
       'rsvp-thankyou': 'Thank You!',
       'btn-accept': 'Joyfully Accept',
@@ -138,112 +136,71 @@ document.addEventListener('DOMContentLoaded', () => {
       'opt-party-4': '4 Guests',
       'opt-party-5': '5 Guests',
       'modal-title': 'RSVP',
-      'modal-subtitle': "YATZIRI ZAMUDIO'S QUINCEAÑERA",
+      'modal-subtitle': 'Saturday, May 15, 2027 • Chicago, Illinois',
       'modal-success-title': 'RSVP Received!',
       'modal-success-desc': 'Thank you for confirming your attendance. We look forward to celebrating with you!',
-      'modal-decline-desc': 'Thank you for letting us know. You will be missed on this special evening!',
-      'footer-date': 'Saturday, December 18, 2027 • Houston, Texas'
+      'footer-date': 'Saturday, May 15, 2027 • Chicago, Illinois',
+      'card-pass-for': 'Special Invitation For',
+      'pass-banner-tag': 'Special Guest Invitation',
+      'photos-btn': 'SHARE YOUR PHOTOS',
+      'photos-note': 'Shared Photo Album • No app needed',
+      'label-party-limit': 'Number of Attending Guests *'
     },
     es: {
       'entry-invited': '¡Estás Invitado!',
-      'entry-subtitle': 'XV AÑOS DE YATZIRI ZAMUDIO',
-      'seal-hint-desktop': '✦ CLIC PARA ABRIR ✦',
-      'seal-hint-mobile': '✦ TOCA PARA ABRIR ✦',
-      'card-quince': 'XV Años',
-      'invite-parents': 'LA FAMILIA ZAMUDIO Y OROZCO',
-      'invite-preamble': 'TIENEN EL HONOR DE INVITARLE A LA CELEBRACIÓN DE LOS',
-      'invite-quince': 'XV Años',
-      'invite-daughter': 'DE SU QUERIDA HIJA',
-      'invite-celebrant': 'Yatziri<br>Zamudio',
-      'invite-date-month': 'DIC',
+      'entry-subtitle': 'PRIMERA COMUNIÓN DE EMILIO Y PALOMA CASTAÑEDA',
+      'seal-hint-desktop': 'CLIC PARA ABRIR',
+      'seal-hint-mobile': 'TOCA PARA ABRIR',
+      'card-quince': 'Primera Comunión',
+      'invite-parents': 'CLAUDIA SALGADO Y ARTURO CASTAÑEDA',
+      'invite-preamble': 'TIENEN EL HONOR DE INVITARLOS A LA',
+      'invite-quince': 'Primera Comunión',
+      'invite-daughter': 'DE SUS QUERIDOS HIJOS',
+      'invite-celebrant': 'Emilio y Paloma<br>Castañeda',
+      'invite-date-month': 'MAY',
       'invite-date-day': 'SÁBADO',
-      'invite-date-time': 'A LAS 3:00 PM',
-      'countdown-title': 'CUENTA REGRESIVA PARA LOS XV AÑOS',
-      'countdown-today': '🎉 ¡Hoy es el gran día! 🎉',
-      'countdown-thankyou': '¡Gracias por celebrar con nosotros! 🎊',
+      'invite-date-time': 'A LAS 12:00 PM',
+      'countdown-title': 'CUENTA REGRESIVA',
+      'countdown-today': '¡Hoy es el gran día!',
+      'countdown-thankyou': '¡Gracias por acompañarnos en este día tan especial!',
       'cd-days': 'Días',
       'cd-hours': 'Horas',
       'cd-mins': 'Minutos',
       'cd-secs': 'Segundos',
-      'invite-venue': 'CYPRESS VENUE • HOUSTON, TEXAS',
-      'venue-section-title': 'CEREMONIA Y RECEPCIÓN',
-      'badge-ceremony': 'Ceremonia y Misa',
-      'ceremony-time-desc': '3:00 PM (Misa a las 4:00 PM)',
-      'badge-reception': 'Salón de Recepción',
-      'reception-time-desc': '4:00 PM – 2:30 AM',
+      'invite-venue': 'ST. PIUS V PARISH • CHICAGO, ILLINOIS',
+      'venue-section-title': 'Ceremonia y Recepción',
+      'badge-ceremony': 'Ceremonia Religiosa',
+      'badge-ceremony-reception': 'Ceremonia y Recepción',
+      'ceremony-time-desc': 'Misa: 12:00 PM',
+      'badge-reception': 'Recepción',
+      'reception-time-desc': 'Recepción: 2:30 PM',
       'venue-btn-open-maps': 'ABRIR EN MAPAS',
-      'program-title': 'ITINERARIO DEL EVENTO',
-      'itin-mass': 'Misa Religiosa',
-      'itin-mass-desc': 'St. Michael Catholic Church • 1801 Sage Rd, Houston, TX',
-      'itin-entrance': 'Entrada Triunfal',
-      'itin-entrance-desc': 'Bienvenida a Yatziri en sus XV Años',
-      'itin-dinner': 'Cena de Gala',
-      'itin-dinner-desc': 'Delicioso banquete para compartir juntos',
-      'itin-waltz': 'Valses Tradicionales',
-      'itin-waltz-desc': 'Los emotivos valses de honor con su padre y chambelanes',
-      'itin-party': 'Fiesta y Pista Abierta',
-      'itin-party-desc': 'Música, alegría y baile para todos',
-      'itin-banda': 'Música de Banda en Vivo',
-      'itin-banda-desc': 'Gran celebración con música de banda sinaloense en vivo',
-      'itin-end': 'Fin de la Celebración',
-      'itin-end-desc': '¡Gracias por celebrar esta noche inolvidable con nosotros!',
-      'tl-btn-location': 'DIRECCIÓN',
+      'program-title': 'Itinerario',
+      'itin-mass': 'Misa de Primera Comunión',
+      'itin-mass-desc': 'St. Pius V Parish<br />1919 S Ashland Ave, Chicago, IL 60608',
+      'itin-dinner': 'Recepción',
+      'itin-dinner-desc': 'Lacuna Lofts<br />2150 S Canalport Ave, Chicago, IL 60608',
+      'tl-btn-location': 'VER MAPA',
       'tl-btn-directions': 'CÓMO LLEGAR',
       'tl-btn-copy': 'COPIAR DIRECCIÓN',
-      'court-title': 'CORTE DE HONOR',
-      'court-chambelanes-title': 'CHAMBELANES',
-      'dresscode-title': 'CÓDIGO DE VESTIMENTA',
-      'dresscode-subtitle': 'VESTIMENTA FORMAL',
-      'dresscode-script': 'Vestimenta Formal',
-      'dresscode-desc': 'Invitamos cordialmente a nuestros invitados a vestir atuendo formal para la celebración de Yatziri.',
-      'dinner-title': 'CENA Y BANQUETE',
-      'dinner-subtitle': 'BANQUETE DE RECEPCIÓN',
-      'dinner-script': 'Cena y Banquete',
-      'dinner-desc': 'La recepción comienza a las 4:00 PM seguida de la cena a las 6:10 PM, valses de honor, fiesta y música de banda en vivo.',
-      'contact-title': 'PREGUNTAS E INFORMACIÓN',
-      'contact-subtitle': 'CONTACTO',
-      'contact-script': 'Preguntas e Información',
-      'contact-desc': 'Para cualquier pregunta o mayor información sobre la celebración, por favor contacte a:<br /><strong style="font-family: var(--font-serif); font-size: 1.15rem; color: var(--text-dark); display: block; margin-top: 0.35rem;">Familia Zamudio Orozco: (832) 492-7518</strong>',
-      'photos-title': 'FOTOS Y RECUERDOS',
-      'photos-subtitle': 'CAPTURA LA NOCHE',
-      'photos-script': 'Fotos y Recuerdos',
-      'photos-desc': '¡Te invitamos a tomar fotos durante toda la noche y compartir tus momentos favoritos con Yatziri!',
-      'registry-title': 'NOTA SOBRE REGALOS',
-      'registry-subtitle': 'SU PRESENCIA ES NUESTRO MEJOR REGALO',
-      'registry-script': 'Nota sobre Regalos',
-      'registry-desc': 'Su presencia es el mayor regalo que podría pedir. Sin embargo, si desean honrarme con un detalle, una contribución monetaria será muy apreciada al iniciar este nuevo capítulo de mi vida. ¡Gracias por ser parte de mi día especial!',
-      'message-quote': 'Con gran alegría y gratitud, los invito a celebrar uno de los momentos más especiales de mi vida, mis XV Años. Al comenzar este nuevo capítulo, me encantaría compartir este día inolvidable rodeada de las personas que más significan para mí. Su presencia hará que esta celebración sea aún más significativa. ¡Espero celebrar este día tan especial con ustedes!',
-      'message-signature': 'Yatziri Zamudio',
-      'rsvp-deadline': 'FAVOR DE CONFIRMAR SU ASISTENCIA ANTES DEL 20 DE NOVIEMBRE DE 2027',
-      'rsvp-btn': 'CONFIRMAR ASISTENCIA',
-      'rsvp-instruction': 'HAGA CLIC EN EL BOTÓN PARA<br />CONFIRMAR SU ASISTENCIA',
-      'rsvp-thankyou': '¡Muchas Gracias!',
-      'btn-accept': 'Acepto con gusto',
-      'btn-decline': 'Declino con pesar',
-      'label-fullname': 'Nombre Completo',
-      'label-party': 'Número de Personas (incluyéndote)',
-      'label-phone': 'Teléfono / WhatsApp',
-      'opt-party-1': '1 Persona',
-      'opt-party-2': '2 Personas',
-      'opt-party-3': '3 Personas',
-      'opt-party-4': '4 Personas',
-      'opt-party-5': '5 Personas',
-      'modal-title': 'CONFIRMAR ASISTENCIA',
-      'modal-subtitle': 'XV AÑOS DE YATZIRI ZAMUDIO',
-      'modal-success-title': '¡Confirmación Recibida!',
-      'modal-success-desc': '¡Gracias por confirmar su asistencia! Esperamos celebrar este día tan especial con usted.',
-      'modal-decline-desc': 'Gracias por avisarnos. ¡Lo extrañaremos en esta noche tan especial!',
-      'footer-date': 'Sábado, 18 de Diciembre de 2027 • Houston, Texas'
+      'message-quote': 'Dejad que los niños vengan a mí, y no se lo impidáis, porque de los tales es el reino de los cielos.',
+      'registry-script': 'Mesa de Regalos',
+      'registry-desc': 'Su presencia y sus oraciones son el mayor regalo. Si desean tener un detalle con Emilio y Paloma, les agradecemos con mucho cariño una lluvia de sobres o una tarjeta de bendición en este día tan especial.',
+      'message-signature': 'Mateo 19:14',
+      'rsvp-deadline': 'EMILIO Y PALOMA CASTAÑEDA<br /><span class="aj-closing-date">15 DE MAYO DE 2027</span>',
+      'rsvp-instruction': 'CON GRATITUD Y BENDICIÓN LOS ESPERAMOS<br />EN ESTE DÍA SAGRADO',
+      'rsvp-thankyou': '¡Los esperamos con mucho cariño!',
+      'footer-date': 'Sábado, 15 de mayo de 2027 • Chicago, Illinois'
     }
   };
 
-  let currentLang = 'en';
-  let userSelectedLang = false;
+  let currentLang = 'es';
+  let userSelectedLang = true;
 
-  function applyLanguage(lang = 'en') {
-    currentLang = lang;
-    document.documentElement.lang = lang;
-    const dict = translations[lang] || translations.en;
+  function applyLanguage(lang = 'es') {
+    currentLang = 'es';
+    document.documentElement.lang = 'es';
+    const dict = translations.es;
 
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.getAttribute('data-i18n');
@@ -264,6 +221,147 @@ document.addEventListener('DOMContentLoaded', () => {
       b.classList.toggle('active', on);
       b.setAttribute('aria-pressed', String(on));
     });
+
+    initPersonalizedFeatures(lang);
+  }
+
+  /* ═════════════════════════════════════════════════════════════
+   * PERSONALIZED GUEST PASS & INVITATION LIMIT SYSTEM
+   * ═════════════════════════════════════════════════════════════ */
+  const urlParams = new URLSearchParams(window.location.search);
+  const guestParam = (urlParams.get('to') || urlParams.get('guest') || urlParams.get('familia') || urlParams.get('nombre') || urlParams.get('name') || '').trim();
+  const rawLimit = urlParams.get('limit') || urlParams.get('pases') || urlParams.get('passes') || urlParams.get('guests') || urlParams.get('max');
+  const parsedLimit = rawLimit ? parseInt(rawLimit, 10) : null;
+  const guestLimit = (parsedLimit && !isNaN(parsedLimit) && parsedLimit > 0) ? parsedLimit : null;
+
+  function initPersonalizedFeatures(lang = 'en') {
+    // 1. Personalized Guest Pass Display
+    const cardPass = document.getElementById('card-personalized-pass');
+    const cardPassName = document.getElementById('card-pass-name');
+    const cardPassLimit = document.getElementById('card-pass-limit');
+
+    const pageBanner = document.getElementById('page-personalized-banner');
+    const pagePassName = document.getElementById('page-pass-name');
+    const pagePassSeats = document.getElementById('page-pass-seats');
+
+    const rsvpCallout = document.getElementById('rsvp-pass-callout');
+    const rsvpPassTo = document.getElementById('rsvp-pass-to');
+    const rsvpPassSeats = document.getElementById('rsvp-pass-seats');
+
+    const modalPartyGroup = document.getElementById('form-group-party');
+    const partySelect = document.getElementById('guest-party-size');
+    const partyHint = document.getElementById('party-size-hint');
+    const nameInput = document.getElementById('guest-fullname');
+
+    if (guestParam) {
+      // Envelope Card
+      if (cardPass && cardPassName) {
+        cardPass.hidden = false;
+        cardPassName.textContent = guestParam;
+        if (cardPassLimit) {
+          if (guestLimit) {
+            const numBadge = `<span class="card-num-highlight">${guestLimit}</span>`;
+            cardPassLimit.innerHTML = lang === 'es'
+              ? (guestLimit === 1 ? `${numBadge} Pase Personal` : `${numBadge} Pases Reservados`)
+              : (guestLimit === 1 ? `${numBadge} Reserved Seat` : `${numBadge} Reserved Seats`);
+          } else {
+            cardPassLimit.textContent = '';
+          }
+        }
+      }
+
+      // Page Banner
+      if (pageBanner && pagePassName) {
+        pageBanner.hidden = false;
+        pagePassName.textContent = guestParam;
+        if (pagePassSeats) {
+          if (guestLimit) {
+            const numBadge = `<span class="pass-num-highlight">${guestLimit}</span>`;
+            pagePassSeats.innerHTML = lang === 'es'
+              ? (guestLimit === 1 ? `${numBadge} Pase Personal Reservado` : `${numBadge} Pases Reservados para su Familia`)
+              : (guestLimit === 1 ? `${numBadge} Personal Reserved Seat` : `${numBadge} Reserved Seats for your Family`);
+          } else {
+            pagePassSeats.textContent = lang === 'es'
+              ? 'Esperamos contar con su distinguida presencia'
+              : 'We warmly look forward to celebrating with you';
+          }
+        }
+      }
+
+      // RSVP Callout
+      if (rsvpCallout && rsvpPassTo) {
+        rsvpCallout.hidden = false;
+        rsvpPassTo.textContent = guestParam;
+        if (rsvpPassSeats) {
+          if (guestLimit) {
+            const numBadge = `<span class="pass-num-highlight rsvp-num">${guestLimit}</span>`;
+            rsvpPassSeats.innerHTML = lang === 'es'
+              ? (guestLimit === 1 ? `${numBadge} Lugar Asignado` : `${numBadge} Lugares Asignados`)
+              : (guestLimit === 1 ? `${numBadge} Assigned Seat` : `${numBadge} Assigned Seats`);
+          } else {
+            rsvpPassSeats.textContent = '';
+          }
+        }
+      }
+
+      // RSVP Modal Full Name Input
+      if (nameInput && (!nameInput.value || nameInput.dataset.prefilled === 'true')) {
+        nameInput.value = guestParam;
+        nameInput.dataset.prefilled = 'true';
+      }
+    }
+
+    // Floating Bottom RSVP Pill Seat Badge
+    const floatingSep = document.getElementById('floating-rsvp-sep');
+    const floatingSeats = document.getElementById('floating-rsvp-seats');
+    if (floatingSeats && floatingSep) {
+      if (guestLimit) {
+        floatingSeats.textContent = lang === 'es'
+          ? (guestLimit === 1 ? '1 Lugar' : `${guestLimit} Lugares`)
+          : (guestLimit === 1 ? '1 Seat' : `${guestLimit} Seats`);
+        floatingSep.hidden = false;
+        floatingSeats.hidden = false;
+      } else {
+        floatingSep.hidden = true;
+        floatingSeats.hidden = true;
+      }
+    }
+
+    // Modal Party Size Select Dropdown
+    if (modalPartyGroup && partySelect) {
+      if (guestLimit) {
+        modalPartyGroup.hidden = false;
+        const prevVal = partySelect.value;
+        partySelect.innerHTML = '';
+        for (let i = guestLimit; i >= 1; i--) {
+          const opt = document.createElement('option');
+          opt.value = String(i);
+          if (i === guestLimit) {
+            opt.textContent = lang === 'es'
+              ? `${i} ${i === 1 ? 'persona' : 'personas'} (Todos / Máximo)`
+              : `${i} ${i === 1 ? 'person' : 'people'} (All / Max)`;
+          } else {
+            opt.textContent = lang === 'es'
+              ? `${i} ${i === 1 ? 'persona' : 'personas'}`
+              : `${i} ${i === 1 ? 'person' : 'people'}`;
+          }
+          partySelect.appendChild(opt);
+        }
+        if (prevVal && parseInt(prevVal, 10) <= guestLimit) {
+          partySelect.value = prevVal;
+        } else {
+          partySelect.value = String(guestLimit);
+        }
+
+        if (partyHint) {
+          partyHint.textContent = lang === 'es'
+            ? `* Límite asignado para su familia: máximo ${guestLimit} persona${guestLimit > 1 ? 's' : ''}`
+            : `* Assigned limit for your party: maximum ${guestLimit} guest${guestLimit > 1 ? 's' : ''}`;
+        }
+      } else {
+        modalPartyGroup.hidden = true;
+      }
+    }
   }
 
   const btnEs = document.getElementById('btn-lang-es');
@@ -271,7 +369,20 @@ document.addEventListener('DOMContentLoaded', () => {
   if (btnEs) btnEs.addEventListener('click', () => { userSelectedLang = true; applyLanguage('es'); });
   if (btnEn) btnEn.addEventListener('click', () => { userSelectedLang = true; applyLanguage('en'); });
 
-  // Language picker under the envelope (before the invitation is opened)
+  // Reference-style bilingual open buttons on the full-width envelope flap/pocket
+  document.querySelectorAll('.ref-open-btn').forEach(b => {
+    const handleOpenLang = (e) => {
+      e.stopPropagation();
+      e.preventDefault();
+      userSelectedLang = true;
+      applyLanguage(b.dataset.lang === 'es' ? 'es' : 'en');
+      openEnvelope();
+    };
+    b.addEventListener('click', handleOpenLang);
+    b.addEventListener('touchend', handleOpenLang, { passive: false });
+  });
+
+  // Language picker under the envelope (legacy fallback)
   document.querySelectorAll('.entry-lang-btn').forEach(b => {
     b.addEventListener('click', (e) => {
       e.stopPropagation();
@@ -281,12 +392,14 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // Default to English on startup unless specified by ?lang=
-  const urlParams = new URLSearchParams(window.location.search);
   const urlLang = urlParams.get('lang');
+  if (urlLang === 'es' || urlLang === 'en') {
+    userSelectedLang = true;
+  }
   if (urlParams.has('og_preview')) {
     document.body.classList.add('og-preview-mode');
   }
-  applyLanguage(urlLang === 'es' ? 'es' : 'en');
+  applyLanguage('es');
 
   // Collapsible utility tabs (Language bar top-left, audio bar top-right)
   let expandAudioBarFn = null;
@@ -337,7 +450,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initControlToggles();
 
   /* ─────────────────────────────────────────────────────────────
-     2. AUDIO CONTROLLER & SONG PREVIEW TICKER (Laufey - Winter Wonderland)
+     2. AUDIO CONTROLLER & SONG PREVIEW TICKER (Claude Debussy - Clair de Lune)
      ───────────────────────────────────────────────────────────── */
   const bgAudio = document.getElementById('bg-audio');
   const audioToggleBtn = document.getElementById('audio-toggle-btn');
@@ -364,9 +477,16 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  const SONG_START_OFFSET = 0.0;
+
   function playAudio() {
     if (!bgAudio) return;
     bgAudio.volume = 0.85;
+    if (bgAudio.currentTime < SONG_START_OFFSET) {
+      try {
+        bgAudio.currentTime = SONG_START_OFFSET;
+      } catch (e) {}
+    }
     const playPromise = bgAudio.play();
     if (playPromise !== undefined) {
       playPromise
@@ -392,7 +512,7 @@ document.addEventListener('DOMContentLoaded', () => {
     bgAudio.addEventListener('pause', () => updatePlayState(false));
     bgAudio.addEventListener('ended', () => {
       try {
-        bgAudio.currentTime = 0;
+        bgAudio.currentTime = SONG_START_OFFSET;
         bgAudio.play().catch(() => {});
       } catch (e) {}
       updatePlayState(false);
@@ -454,68 +574,8 @@ document.addEventListener('DOMContentLoaded', () => {
      3. BESPOKE LUXURY ENVELOPE ENTRY CONTROLLER, CONFETTI & PETALS ENGINE
      ───────────────────────────────────────────────────────────── */
 
-  // Canvas Falling Crystalline Snowflake Confetti Engine (Winter Wonderland Theme)
-  function drawCrystallineSnowflake(ctx, radius, variant = 0) {
-    ctx.beginPath();
-    if (variant === 2) {
-      // Soft delicate 6-petal rosette flake
-      for (let arm = 0; arm < 6; arm++) {
-        ctx.save();
-        ctx.rotate((arm * Math.PI) / 3);
-        ctx.moveTo(0, 0);
-        ctx.quadraticCurveTo(radius * 0.28, -radius * 0.45, 0, -radius);
-        ctx.quadraticCurveTo(-radius * 0.28, -radius * 0.45, 0, 0);
-        ctx.restore();
-      }
-      ctx.fill();
-    } else if (variant === 1) {
-      // Geometric 6-point winter crystal star
-      for (let i = 0; i < 12; i++) {
-        const angle = (i * Math.PI) / 6;
-        const r = i % 2 === 0 ? radius : radius * 0.36;
-        const x = Math.cos(angle) * r;
-        const y = Math.sin(angle) * r;
-        if (i === 0) ctx.moveTo(x, y);
-        else ctx.lineTo(x, y);
-      }
-      ctx.closePath();
-      ctx.fill();
-    } else {
-      // Classic branching 6-arm crystalline snowflake
-      ctx.lineWidth = Math.max(1.05, radius * 0.13);
-      ctx.lineCap = 'round';
-      for (let arm = 0; arm < 6; arm++) {
-        const angle = (arm * Math.PI) / 3;
-        const cos = Math.cos(angle);
-        const sin = Math.sin(angle);
-        const px = -sin;
-        const py = cos;
-        // Main stem
-        ctx.moveTo(0, 0);
-        ctx.lineTo(cos * radius, sin * radius);
-        // Outer V-branch at 65% length
-        const b1 = radius * 0.62;
-        const b1Len = radius * 0.28;
-        ctx.moveTo(cos * b1, sin * b1);
-        ctx.lineTo(cos * (b1 + b1Len * 0.72) + px * b1Len * 0.72, sin * (b1 + b1Len * 0.72) + py * b1Len * 0.72);
-        ctx.moveTo(cos * b1, sin * b1);
-        ctx.lineTo(cos * (b1 + b1Len * 0.72) - px * b1Len * 0.72, sin * (b1 + b1Len * 0.72) - py * b1Len * 0.72);
-        // Inner V-branch at 36% length
-        const b2 = radius * 0.34;
-        const b2Len = radius * 0.18;
-        ctx.moveTo(cos * b2, sin * b2);
-        ctx.lineTo(cos * (b2 + b2Len * 0.72) + px * b2Len * 0.72, sin * (b2 + b2Len * 0.72) + py * b2Len * 0.72);
-        ctx.moveTo(cos * b2, sin * b2);
-        ctx.lineTo(cos * (b2 + b2Len * 0.72) - px * b2Len * 0.72, sin * (b2 + b2Len * 0.72) - py * b2Len * 0.72);
-      }
-      ctx.stroke();
-      ctx.beginPath();
-      ctx.arc(0, 0, Math.max(1.2, radius * 0.14), 0, Math.PI * 2);
-      ctx.fill();
-    }
-  }
-
-  class WinterSnowflakeEngine {
+  // Canvas Petal & Multi-Shape Confetti Engine (Royal Sage Theme)
+  class WesternPetalConfettiEngine {
     constructor(canvasId) {
       this.canvas = document.getElementById(canvasId);
       if (!this.canvas) return;
@@ -534,34 +594,37 @@ document.addEventListener('DOMContentLoaded', () => {
       this.height = (this.canvas.height = window.innerHeight);
     }
 
-    createParticle(initialY = -28) {
+    createParticle(initialY = -25) {
       const isMobile = this.width < 600;
-      const variants = [0, 0, 1, 2];
-      const variant = variants[Math.floor(Math.random() * variants.length)];
+      const shapes = ['petal', 'ribbon', 'glitter', 'sequin', 'star'];
+      const shape = shapes[Math.floor(Math.random() * shapes.length)];
 
       const colors = [
-        'rgba(255, 255, 255, 0.96)', // Crisp snow white
-        'rgba(224, 242, 254, 0.95)', // Ice mist white-blue
-        'rgba(173, 214, 247, 0.94)', // Frost powder blue
-        'rgba(122, 181, 232, 0.90)', // Sky winter blue
-        'rgba(219, 238, 252, 0.95)', // Pale glacier blue
-        'rgba(244, 226, 178, 0.85)', // Soft starlight champagne glint
+        'rgba(196, 160, 82, 0.95)',  // Antique gold
+        'rgba(225, 200, 134, 0.95)', // Champagne gold
+        'rgba(109, 132, 113, 0.90)', // Soft sage eucalyptus
+        'rgba(155, 176, 158, 0.92)', // Pale sage green
+        'rgba(255, 255, 255, 0.98)', // Pure white silk
+        'rgba(182, 193, 201, 0.95)', // Brushed cool silver
+        'rgba(226, 232, 236, 0.95)', // Pearl silver
       ];
 
       return {
         x: Math.random() * this.width,
         y: initialY,
-        variant: variant,
-        size: isMobile ? (Math.random() * 6 + 6) : (Math.random() * 8 + 7),
-        speedY: Math.random() * 1.4 + 0.85,
-        speedX: Math.sin(Math.random() * Math.PI * 2) * 0.85,
+        shape: shape,
+        size: isMobile ? (Math.random() * 7 + 7) : (Math.random() * 10 + 8),
+        aspectRatio: Math.random() * 1.4 + 1.2,
+        speedY: Math.random() * 1.6 + 0.9,
+        speedX: Math.sin(Math.random() * Math.PI * 2) * 1.1,
         rotation: Math.random() * 360,
-        rotationSpeed: (Math.random() - 0.5) * 1.6,
-        swaySpeed: Math.random() * 0.02 + 0.01,
-        swayAmplitude: Math.random() * 28 + 14,
+        rotationSpeed: (Math.random() - 0.5) * 2.2,
+        swaySpeed: Math.random() * 0.025 + 0.012,
+        swayAmplitude: Math.random() * 32 + 16,
         time: Math.random() * 100,
-        opacity: Math.random() * 0.3 + 0.7,
-        color: colors[Math.floor(Math.random() * colors.length)]
+        opacity: Math.random() * 0.35 + 0.65,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        bend: Math.random() * 0.5 + 0.5
       };
     }
 
@@ -570,18 +633,18 @@ document.addEventListener('DOMContentLoaded', () => {
       this.hasTriggeredBurst = true;
       const isMobile = this.width < 600;
 
-      // 1. Snowfall shower across viewport
-      const topCount = isMobile ? 52 : 84;
+      // 1. High-volume top shower cascading across screen
+      const topCount = isMobile ? 55 : 85;
       for (let i = 0; i < topCount; i++) {
         const startY = (Math.random() * -0.65 * this.height) - 10;
         const p = this.createParticle(startY);
-        p.speedY = Math.random() * 2.4 + 1.4;
-        p.speedX = (Math.random() - 0.5) * 2.2;
-        p.rotationSpeed = (Math.random() - 0.5) * 3.2;
+        p.speedY = Math.random() * 3.2 + 1.8;
+        p.speedX = (Math.random() - 0.5) * 3.0;
+        p.rotationSpeed = (Math.random() - 0.5) * 4.5;
         this.particles.push(p);
       }
 
-      // 2. 360-degree radial snowflake flurry bursting from the wax seal
+      // 2. 360-degree radial blast exploding directly from envelope wax seal
       const seal = document.getElementById('wax-seal-btn');
       let originX = this.width / 2;
       let originY = this.height / 2;
@@ -593,16 +656,16 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       }
 
-      const ringCount = isMobile ? 34 : 54;
+      const ringCount = isMobile ? 32 : 50;
       for (let j = 0; j < ringCount; j++) {
         const p = this.createParticle(originY);
-        p.x = originX + (Math.random() - 0.5) * 60;
-        p.y = originY + (Math.random() - 0.5) * 45;
+        p.x = originX + (Math.random() - 0.5) * 70;
+        p.y = originY + (Math.random() - 0.5) * 50;
         const angle = Math.random() * Math.PI * 2;
-        const speed = Math.random() * 4.2 + 1.8;
+        const speed = Math.random() * 4.5 + 2.0;
         p.speedX = Math.cos(angle) * speed;
-        p.speedY = Math.sin(angle) * speed - 1.1;
-        p.rotationSpeed = (Math.random() - 0.5) * 4.5;
+        p.speedY = Math.sin(angle) * speed - 1.2;
+        p.rotationSpeed = (Math.random() - 0.5) * 5.5;
         this.particles.push(p);
       }
     }
@@ -622,7 +685,7 @@ document.addEventListener('DOMContentLoaded', () => {
       for (let i = 0; i < this.particles.length; i++) {
         const p = this.particles[i];
         p.time += p.swaySpeed;
-        p.x += Math.sin(p.time) * (p.swayAmplitude * 0.036) + p.speedX * 0.45;
+        p.x += Math.sin(p.time) * (p.swayAmplitude * 0.04) + p.speedX * 0.5;
         p.y += p.speedY;
         p.rotation += p.rotationSpeed;
 
@@ -631,17 +694,60 @@ document.addEventListener('DOMContentLoaded', () => {
         this.ctx.rotate((p.rotation * Math.PI) / 180);
 
         this.ctx.fillStyle = p.color;
-        this.ctx.strokeStyle = p.color;
         this.ctx.globalAlpha = p.opacity;
-        this.ctx.shadowBlur = 7;
-        this.ctx.shadowColor = 'rgba(72, 138, 199, 0.45)';
+        this.ctx.shadowBlur = 6;
+        this.ctx.shadowColor = 'rgba(109, 132, 113, 0.25)';
 
-        drawCrystallineSnowflake(this.ctx, p.size, p.variant);
+        if (p.shape === 'petal') {
+          this.ctx.scale(Math.cos(p.time * 0.8), p.bend);
+          this.ctx.beginPath();
+          this.ctx.moveTo(0, 0);
+          this.ctx.bezierCurveTo(-p.size * 0.7, -p.size * 0.5, -p.size * 0.8, p.size * 0.8, 0, p.size);
+          this.ctx.bezierCurveTo(p.size * 0.8, p.size * 0.8, p.size * 0.7, -p.size * 0.5, 0, 0);
+          this.ctx.closePath();
+          this.ctx.fill();
+        } else if (p.shape === 'ribbon') {
+          this.ctx.scale(Math.cos(p.time * 1.5), Math.sin(p.time * 0.8));
+          this.ctx.beginPath();
+          const w = p.size;
+          const h = p.size * p.aspectRatio;
+          this.ctx.rect(-w / 2, -h / 2, w, h);
+          this.ctx.fill();
+        } else if (p.shape === 'star') {
+          this.ctx.scale(Math.cos(p.time * 1.2), Math.cos(p.time * 1.2));
+          this.ctx.beginPath();
+          const s = p.size * 0.7;
+          this.ctx.moveTo(0, -s);
+          this.ctx.quadraticCurveTo(0, 0, s, 0);
+          this.ctx.quadraticCurveTo(0, 0, 0, s);
+          this.ctx.quadraticCurveTo(0, 0, -s, 0);
+          this.ctx.quadraticCurveTo(0, 0, 0, -s);
+          this.ctx.closePath();
+          this.ctx.fill();
+        } else if (p.shape === 'sequin') {
+          this.ctx.scale(Math.cos(p.time * 1.6), 1);
+          this.ctx.beginPath();
+          this.ctx.arc(0, 0, p.size * 0.45, 0, Math.PI * 2);
+          this.ctx.closePath();
+          this.ctx.fill();
+        } else {
+          // 'glitter' diamond
+          this.ctx.scale(Math.cos(p.time * 1.4), Math.sin(p.time * 1.4));
+          this.ctx.beginPath();
+          const d = p.size * 0.6;
+          this.ctx.moveTo(0, -d);
+          this.ctx.lineTo(d, 0);
+          this.ctx.lineTo(0, d);
+          this.ctx.lineTo(-d, 0);
+          this.ctx.closePath();
+          this.ctx.fill();
+        }
 
         this.ctx.restore();
 
+        // Check if fallen below viewport
         if (p.y > this.height + 30 || p.x < -40 || p.x > this.width + 40) {
-          const targetContinuousCount = isMobile ? 34 : 56;
+          const targetContinuousCount = isMobile ? 32 : 54;
           if (this.particles.length > targetContinuousCount) {
             this.particles.splice(i, 1);
             i--;
@@ -655,33 +761,13 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  const confettiPetalEngine = new WinterSnowflakeEngine('entry-canvas');
+  const confettiPetalEngine = new WesternPetalConfettiEngine('entry-canvas');
 
-  // Helper to build a crisp inline SVG snowflake DOM element for bursts
-  function createDomSnowflake(size, color) {
-    const svgNS = 'http://www.w3.org/2000/svg';
-    const svg = document.createElementNS(svgNS, 'svg');
-    svg.setAttribute('viewBox', '0 0 24 24');
-    svg.setAttribute('width', String(size));
-    svg.setAttribute('height', String(size));
-    svg.style.display = 'block';
-    svg.style.filter = 'drop-shadow(0 2px 5px rgba(59, 119, 171, 0.42))';
-
-    const path = document.createElementNS(svgNS, 'path');
-    path.setAttribute('d', 'M12 1v22M4.2 5.5l15.6 13M19.8 5.5L4.2 18.5M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5M3.8 8.8l3.3-.6-.9-3.3M20.2 15.2l-3.3.6.9 3.3M20.2 8.8l-3.3-.6.9-3.3M3.8 15.2l3.3.6-.9 3.3');
-    path.setAttribute('stroke', color);
-    path.setAttribute('stroke-width', '1.85');
-    path.setAttribute('stroke-linecap', 'round');
-    path.setAttribute('stroke-linejoin', 'round');
-    path.setAttribute('fill', 'none');
-    svg.appendChild(path);
-    return svg;
-  }
-
-  // DOM Snowflake Burst from Wax Seal
+  // DOM Physical Confetti Burst from Wax Seal (Gold, Sage Green, White, Silver)
   function triggerSealConfetti() {
-    const snowflakeColors = [
-      '#ffffff', '#e3f1fc', '#9cc9ee', '#67a6db', '#dceefa', '#f5e4bd'
+    const confettiColors = [
+      '#6d8471', '#8ea391', '#b8c7ba', '#c4a052', '#e5cd92',
+      '#b6c1c9', '#dfe5e9', '#ffffff', '#faf8f2', '#9fb0a2', '#d4b468'
     ];
     let originX = window.innerWidth / 2;
     let originY = window.innerHeight / 2;
@@ -694,24 +780,29 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }
 
-    const count = window.innerWidth < 600 ? 46 : 70;
+    const count = window.innerWidth < 600 ? 55 : 80;
     for (let i = 0; i < count; i++) {
-      const size = Math.round(14 + Math.random() * 14);
-      const color = snowflakeColors[Math.floor(Math.random() * snowflakeColors.length)];
-      const conf = createDomSnowflake(size, color);
-      conf.setAttribute('class', 'luxury-confetti-particle snowflake-confetti');
+      const conf = document.createElement('div');
+      conf.className = 'luxury-confetti-particle';
       conf.style.position = 'fixed';
       conf.style.zIndex = '99999';
-      conf.style.left = (originX - size / 2) + 'px';
-      conf.style.top = (originY - size / 2) + 'px';
+      conf.style.left = originX + 'px';
+      conf.style.top = originY + 'px';
+      const width = (5 + Math.random() * 8);
+      const height = (7 + Math.random() * 12);
+      conf.style.width = width + 'px';
+      conf.style.height = height + 'px';
+      conf.style.backgroundColor = confettiColors[Math.floor(Math.random() * confettiColors.length)];
+      conf.style.borderRadius = Math.random() > 0.4 ? '2px' : '50%';
+      conf.style.boxShadow = '0 2px 6px rgba(45, 79, 59, 0.3)';
       conf.style.pointerEvents = 'none';
 
       const angle = Math.random() * Math.PI * 2;
-      const velocity = 6 + Math.random() * 15;
+      const velocity = 8 + Math.random() * 18;
       let vx = Math.cos(angle) * velocity;
-      let vy = Math.sin(angle) * velocity - 2.4;
+      let vy = Math.sin(angle) * velocity - 2.8;
       let rotation = Math.random() * 360;
-      let rotSpeed = (Math.random() - 0.5) * 10;
+      let rotSpeed = (Math.random() - 0.5) * 16;
 
       document.body.appendChild(conf);
 
@@ -722,13 +813,13 @@ document.addEventListener('DOMContentLoaded', () => {
       const startTime = performance.now();
       function stepAnim(now) {
         const elapsed = (now - startTime) / 1000;
-        posX += vx * 0.985 + Math.sin(elapsed * 4 + i) * 0.35;
+        posX += vx * 0.98;
         posY += vy;
-        vy += 0.24; // gentle winter snow float
+        vy += 0.4; // gravity
         rotation += rotSpeed;
-        opacity -= 0.011;
+        opacity -= 0.015;
 
-        conf.style.transform = `translate(${posX}px, ${posY}px) rotate(${rotation}deg) scale(${Math.max(0.2, 1 - elapsed * 0.16)})`;
+        conf.style.transform = `translate(${posX}px, ${posY}px) rotate(${rotation}deg) scale(${Math.max(0, 1 - elapsed * 0.22)})`;
         conf.style.opacity = Math.max(0, opacity);
 
         if (opacity > 0 && posY < window.innerHeight + 100) {
@@ -750,18 +841,23 @@ document.addEventListener('DOMContentLoaded', () => {
     if (envelopeOpened) return;
     envelopeOpened = true;
 
-    // Default to English upon opening the invite unless Spanish was explicitly chosen
-    if (!userSelectedLang || currentLang !== 'es') {
-      applyLanguage('en');
-    }
+    // Always Spanish for Emilio y Paloma Castañeda
+    applyLanguage('es');
 
-    // 1. Open envelope flap and glide up invitation card
+    // 1. Begin opening flap & render actual invitation underneath immediately (it fades in slowly)
     if (overlay) {
       overlay.classList.add('is-opened');
     }
     if (envelope) {
       envelope.classList.add('is-opened');
     }
+    document.body.classList.add('site-entered');
+    document.documentElement.classList.add('site-entered');
+    const themeMeta = document.getElementById('theme-color-meta') || document.querySelector('meta[name="theme-color"]');
+    if (themeMeta) {
+      themeMeta.setAttribute('content', '#ffffff');
+    }
+    triggerScrollReveals();
 
     // 2. Trigger rich celebratory confetti & petals explosion
     try {
@@ -781,17 +877,11 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     } catch (err) {}
 
-    // 4. Smoothly fade out envelope overlay and unveil main site (1500ms)
+    // 4. Immediately begin slow, elegant dissolve of the entire envelope overlay (no lingering empty envelope)
     setTimeout(() => {
       if (overlay) {
         overlay.classList.add('fade-out');
       }
-      document.body.classList.add('site-entered');
-      const themeMeta = document.getElementById('theme-color-meta') || document.querySelector('meta[name="theme-color"]');
-      if (themeMeta) {
-        themeMeta.setAttribute('content', '#edf5fc');
-      }
-      document.documentElement.classList.add('site-entered');
       if (expandAudioBarFn) {
         expandAudioBarFn();
       }
@@ -799,9 +889,9 @@ document.addEventListener('DOMContentLoaded', () => {
       window.removeEventListener('touchmove', blockScrollUntilEntered);
       window.removeEventListener('keydown', blockKeysUntilEntered);
       triggerScrollReveals();
-    }, 1500);
+    }, 60);
 
-    // 5. Final cleanup of overlay (2350ms)
+    // 5. Final cleanup of overlay after the 1.35s cross-dissolve finishes (1650ms)
     setTimeout(() => {
       if (overlay) {
         overlay.style.display = 'none';
@@ -816,7 +906,7 @@ document.addEventListener('DOMContentLoaded', () => {
       setTimeout(() => {
         document.documentElement.style.scrollBehavior = '';
       }, 50);
-    }, 2350);
+    }, 1650);
 
     triggerScrollReveals();
   }
@@ -849,10 +939,10 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* ─────────────────────────────────────────────────────────────
-     4. COUNTDOWN TIMER ENGINE (SATURDAY, DECEMBER 18, 2027 AT 3:00 PM)
+     4. COUNTDOWN TIMER ENGINE (SÁBADO, 15 DE MAYO DE 2027 · 12:00 PM)
      ───────────────────────────────────────────────────────────── */
-  // JavaScript Date: Month is 0-indexed (0 = January)
-  const TARGET_DATE = new Date(2027, 11, 18, 15, 0, 0).getTime();
+  // JavaScript Date: Month is 0-indexed (4 = May)
+  const TARGET_DATE = new Date(2027, 4, 15, 12, 0, 0).getTime();
   const AFTER_EVENT_MS = 10 * 60 * 60 * 1000;
 
   const elDays = document.getElementById('cd-days');
@@ -946,60 +1036,80 @@ document.addEventListener('DOMContentLoaded', () => {
       ambHeight = ambCanvas.height = window.innerHeight;
     });
 
-    const snowflakes = [];
-    const count = window.innerWidth < 600 ? 22 : 38;
+    const bokehs = [];
+    const count = window.innerWidth < 600 ? 24 : 40;
 
     for (let i = 0; i < count; i++) {
-      const r = Math.random();
-      const particleColor = r > 0.4 ? '255, 255, 255' : (r > 0.15 ? '173, 214, 247' : '116, 174, 224');
-      snowflakes.push({
+      const isStarSparkle = Math.random() > 0.60;
+      let particleColor;
+      if (isStarSparkle) {
+        // Celestial stars: antique gold, silver, or pearl white
+        particleColor = Math.random() > 0.45 ? '196, 160, 82' : (Math.random() > 0.5 ? '182, 193, 201' : '255, 255, 255');
+      } else {
+        // Soft cloudy bokeh orbs: pearl white, pale sage, brushed silver, or soft gold
+        const r = Math.random();
+        particleColor = r > 0.62 ? '255, 255, 255' : (r > 0.38 ? '184, 199, 186' : (r > 0.18 ? '182, 193, 201' : '196, 160, 82'));
+      }
+
+      bokehs.push({
         x: Math.random() * ambWidth,
         y: Math.random() * ambHeight,
-        radius: Math.random() * 6 + 4.5,
-        speedY: Math.random() * 0.42 + 0.22,
-        speedX: (Math.random() - 0.5) * 0.22,
-        rotation: Math.random() * 360,
-        rotSpeed: (Math.random() - 0.5) * 0.8,
-        swayPhase: Math.random() * Math.PI * 2,
-        swaySpeed: Math.random() * 0.018 + 0.008,
-        variant: Math.floor(Math.random() * 3),
-        baseAlpha: Math.random() * 0.35 + 0.45,
+        radius: isStarSparkle ? (Math.random() * 8 + 4) : (Math.random() * 16 + 5),
+        speedY: (Math.random() * 0.20 + 0.05),
+        speedX: (Math.random() - 0.5) * 0.08,
+        baseAlpha: isStarSparkle ? (Math.random() * 0.35 + 0.25) : (Math.random() * 0.22 + 0.08),
+        twinklePhase: Math.random() * Math.PI * 2,
+        twinkleSpeed: Math.random() * 0.02 + 0.008,
+        isStar: isStarSparkle,
         color: particleColor
       });
     }
 
-    function renderAmbientSnow() {
+    function renderBokeh() {
       if (!ambCanvas.isConnected) return;
       ambCtx.clearRect(0, 0, ambWidth, ambHeight);
 
-      for (let i = 0; i < snowflakes.length; i++) {
-        const s = snowflakes[i];
-        s.swayPhase += s.swaySpeed;
-        s.y += s.speedY;
-        s.x += s.speedX + Math.sin(s.swayPhase) * 0.35;
-        s.rotation += s.rotSpeed;
+      for (let i = 0; i < bokehs.length; i++) {
+        const b = bokehs[i];
+        b.y += b.speedY;
+        b.x += b.speedX;
+        b.twinklePhase += b.twinkleSpeed;
 
-        if (s.y > ambHeight + 25) s.y = -25;
-        if (s.x > ambWidth + 25) s.x = -25;
-        if (s.x < -25) s.x = ambWidth + 25;
+        if (b.y > ambHeight + 30) b.y = -30;
+        if (b.x > ambWidth + 30) b.x = -30;
+        if (b.x < -30) b.x = ambWidth + 30;
 
-        const alpha = Math.max(0.25, Math.min(0.88, s.baseAlpha + Math.sin(s.swayPhase) * 0.12));
+        const dynamicAlpha = Math.max(0.08, Math.min(0.75, b.baseAlpha + Math.sin(b.twinklePhase) * 0.18));
 
         ambCtx.save();
-        ambCtx.translate(s.x, s.y);
-        ambCtx.rotate((s.rotation * Math.PI) / 180);
-        ambCtx.fillStyle = `rgba(${s.color}, ${alpha})`;
-        ambCtx.strokeStyle = `rgba(${s.color}, ${alpha})`;
-        ambCtx.shadowBlur = 6;
-        ambCtx.shadowColor = 'rgba(72, 138, 199, 0.38)';
-        drawCrystallineSnowflake(ambCtx, s.radius, s.variant);
+        ambCtx.fillStyle = `rgba(${b.color}, ${dynamicAlpha})`;
+        ambCtx.shadowBlur = b.isStar ? 14 : 8;
+        ambCtx.shadowColor = `rgba(${b.color}, 0.7)`;
+
+        if (b.isStar) {
+          // Render delicate 4-point star sparkle
+          const size = Math.max(5.5, b.radius * 1.25);
+          ambCtx.translate(b.x, b.y);
+          ambCtx.beginPath();
+          ambCtx.moveTo(0, -size);
+          ambCtx.quadraticCurveTo(0, 0, size, 0);
+          ambCtx.quadraticCurveTo(0, 0, 0, size);
+          ambCtx.quadraticCurveTo(0, 0, -size, 0);
+          ambCtx.quadraticCurveTo(0, 0, 0, -size);
+          ambCtx.fill();
+        } else {
+          // Render soft bokeh sphere
+          ambCtx.beginPath();
+          ambCtx.arc(b.x, b.y, b.radius, 0, Math.PI * 2);
+          ambCtx.fill();
+        }
         ambCtx.restore();
       }
 
-      requestAnimationFrame(renderAmbientSnow);
+      requestAnimationFrame(renderBokeh);
     }
 
-    renderAmbientSnow();
+    renderBokeh();
   }
 
   /* ─────────────────────────────────────────────────────────────
@@ -1030,8 +1140,24 @@ document.addEventListener('DOMContentLoaded', () => {
     document.body.classList.remove('modal-open');
   }
 
+  const floatingRsvpBar = document.getElementById('floating-rsvp-bar');
+  const floatingRsvpBtn = document.getElementById('floating-rsvp-btn');
+  const rsvpSection = document.getElementById('rsvp');
+
   if (openModalBtn) openModalBtn.addEventListener('click', openRsvpModal);
+  if (floatingRsvpBtn) floatingRsvpBtn.addEventListener('click', openRsvpModal);
   if (closeModalBtn) closeModalBtn.addEventListener('click', closeRsvpModal);
+
+  if (floatingRsvpBar && rsvpSection && 'IntersectionObserver' in window) {
+    const rsvpObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        floatingRsvpBar.classList.toggle('is-hidden', entry.isIntersecting);
+      });
+    }, {
+      threshold: 0.12
+    });
+    rsvpObserver.observe(rsvpSection);
+  }
 
   if (rsvpModal) {
     rsvpModal.addEventListener('click', (e) => {
@@ -1043,10 +1169,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const nameInput = document.getElementById('guest-fullname');
     const phoneInput = document.getElementById('guest-phone');
     const partySelect = document.getElementById('guest-party-size');
+    const modalPartyGroup = document.getElementById('form-group-party');
 
     const nameVal = nameInput ? nameInput.value.trim() : '';
     const phoneVal = phoneInput ? phoneInput.value.trim() : '';
-    const partyVal = partySelect ? partySelect.value : (isAttending ? '1' : '0');
+    let partyVal = (partySelect && modalPartyGroup && !modalPartyGroup.hidden) ? partySelect.value : (isAttending ? '1' : '0');
+    if (guestLimit && parseInt(partyVal, 10) > guestLimit) {
+      partyVal = String(guestLimit);
+    }
 
     if (!nameVal) {
       if (nameInput) {
@@ -1069,7 +1199,10 @@ document.addEventListener('DOMContentLoaded', () => {
       attendance: isAttending ? 'Joyfully Accept' : 'Regretfully Decline',
       partySize: isAttending ? partyVal : '0',
       guests: isAttending ? partyVal : '0',
-      notes: isAttending ? '' : 'Cannot attend',
+      assignedLimit: guestLimit ? String(guestLimit) : '',
+      notes: guestLimit
+        ? (isAttending ? `Confirmed ${partyVal} of ${guestLimit} assigned passes` : `Declined invitation (${guestLimit} assigned passes)`)
+        : (isAttending ? '' : 'Cannot attend'),
       guestName: nameVal,
       name: nameVal,
       attendance_es: isAttending ? 'Sí, Asistirá' : 'No Podrá Asistir',
@@ -1125,6 +1258,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (targetBtn) {
         targetBtn.innerHTML = currentLang === 'en' ? '<span>✓ Saved!</span>' : '<span>✓ ¡Guardado!</span>';
       }
+      document.body.classList.add('rsvp-submitted');
     } catch (err) {
       console.error('[RSVP Error]:', err);
       alert(currentLang === 'en'
@@ -1160,27 +1294,31 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function triggerRsvpConfetti() {
-    const snowflakeColors = [
-      '#ffffff', '#e3f1fc', '#9cc9ee', '#5b9bd5', '#dceefa', '#f5e4bd'
+    const confettiColors = [
+      '#6d8471', '#8ea391', '#b8c7ba', '#c4a052', '#e5cd92',
+      '#b6c1c9', '#dfe5e9', '#ffffff', '#faf8f2', '#9fb0a2', '#d4b468'
     ];
-    const count = window.innerWidth < 600 ? 48 : 72;
+    const count = window.innerWidth < 600 ? 55 : 80;
     for (let i = 0; i < count; i++) {
-      const size = Math.round(14 + Math.random() * 14);
-      const color = snowflakeColors[Math.floor(Math.random() * snowflakeColors.length)];
-      const conf = createDomSnowflake(size, color);
-      conf.setAttribute('class', 'luxury-confetti-particle snowflake-confetti');
+      const conf = document.createElement('div');
+      conf.className = 'luxury-confetti-particle';
       conf.style.position = 'fixed';
-      conf.style.zIndex = '99999';
+      conf.style.zIndex = '9999';
       conf.style.left = '50%';
       conf.style.top = '50%';
+      const width = 6 + Math.random() * 8;
+      const height = 8 + Math.random() * 12;
+      conf.style.width = width + 'px';
+      conf.style.height = height + 'px';
+      conf.style.backgroundColor = confettiColors[Math.floor(Math.random() * confettiColors.length)];
+      conf.style.borderRadius = Math.random() > 0.4 ? '2px' : '50%';
       conf.style.pointerEvents = 'none';
+      conf.style.boxShadow = '0 2px 6px rgba(45, 79, 59, 0.3)';
 
       const angle = Math.random() * Math.PI * 2;
-      const velocity = 7 + Math.random() * 15;
+      const velocity = 8 + Math.random() * 16;
       let vx = Math.cos(angle) * velocity;
-      let vy = Math.sin(angle) * velocity - 2.2;
-      let rotation = Math.random() * 360;
-      const rotSpeed = (Math.random() - 0.5) * 9;
+      let vy = Math.sin(angle) * velocity - 2.5;
 
       document.body.appendChild(conf);
 
@@ -1191,14 +1329,13 @@ document.addEventListener('DOMContentLoaded', () => {
       const anim = setInterval(() => {
         posX += vx * 0.98;
         posY += vy;
-        vy += 0.28; // gentle snow gravity
-        rotation += rotSpeed;
-        opacity -= 0.012;
+        vy += 0.4; // gravity
+        opacity -= 0.016;
 
-        conf.style.transform = `translate(${posX}px, ${posY}px) rotate(${rotation}deg)`;
-        conf.style.opacity = Math.max(0, opacity);
+        conf.style.transform = `translate(${posX}px, ${posY}px) rotate(${posX * 5}deg)`;
+        conf.style.opacity = opacity;
 
-        if (opacity <= 0 || posY > window.innerHeight + 100) {
+        if (opacity <= 0) {
           clearInterval(anim);
           conf.remove();
         }
@@ -1212,7 +1349,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const copyBtn = document.getElementById('copy-address-btn');
   if (copyBtn) {
     copyBtn.addEventListener('click', () => {
-      const address = copyBtn.getAttribute('data-address') || '3905 Club Rancho Dr, Palmdale, CA 93551';
+      const address = copyBtn.getAttribute('data-address') || '1919 S Ashland Ave, Chicago, IL 60608';
       const textSpan = copyBtn.querySelector('.copy-btn-text');
       const isEs = document.documentElement.lang === 'es';
 

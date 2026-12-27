@@ -1,55 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 96" fill="none">
   <defs>
-    <linearGradient id="tiaraSilver" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fffdfa"/>
-      <stop offset="25%" stop-color="#faedd7"/>
-      <stop offset="50%" stop-color="#dfbd82"/>
-      <stop offset="75%" stop-color="#c59b56"/>
-      <stop offset="100%" stop-color="#7a5522"/>
+    <linearGradient id="goldFlourish" gradientUnits="userSpaceOnUse" x1="90" y1="8" x2="150" y2="88">
+      <stop offset="0%" stop-color="#e5cb84" />
+      <stop offset="35%" stop-color="#c39d4e" />
+      <stop offset="68%" stop-color="#96722c" />
+      <stop offset="100%" stop-color="#d9bc73" />
+    </linearGradient>
+    <linearGradient id="silverLeaf" gradientUnits="userSpaceOnUse" x1="30" y1="20" x2="210" y2="70">
+      <stop offset="0%" stop-color="#9aa7b0" />
+      <stop offset="50%" stop-color="#c8d2d8" />
+      <stop offset="100%" stop-color="#8d9aa4" />
     </linearGradient>
   </defs>
 
-  <g stroke="url(#tiaraSilver)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <!-- Left Ornamental Flourish Scroll -->
-    <path d="M 60,75 C 90,75 115,55 140,55 C 170,55 195,78 215,78 C 225,78 232,70 230,62 C 227,52 215,50 205,58 C 195,66 200,80 212,82 C 228,84 240,65 242,55" stroke-width="2.2"/>
-    <path d="M 90,75 C 120,75 145,35 185,38 C 205,40 215,55 210,65" stroke-width="1.4" opacity="0.75"/>
-    <path d="M 40,78 C 50,78 55,72 50,68 C 44,63 35,70 42,80 C 52,90 75,85 105,75" stroke-width="1.5"/>
-
-    <!-- Right Ornamental Flourish Scroll (Mirror) -->
-    <path d="M 440,75 C 410,75 385,55 360,55 C 330,55 305,78 285,78 C 275,78 268,70 270,62 C 273,52 285,50 295,58 C 305,66 300,80 288,82 C 272,84 260,65 258,55" stroke-width="2.2"/>
-    <path d="M 410,75 C 380,75 355,35 315,38 C 295,40 285,55 290,65" stroke-width="1.4" opacity="0.75"/>
-    <path d="M 460,78 C 450,78 445,72 450,68 C 456,63 465,70 458,80 C 448,90 425,85 395,75" stroke-width="1.5"/>
-
-    <!-- Center Royal Crown / Tiara -->
-    <!-- Tiara Base Arc -->
-    <path d="M 215,82 Q 250,76 285,82" stroke-width="3"/>
-    <path d="M 218,87 Q 250,81 282,87" stroke-width="1.8"/>
-
-    <!-- Tiara Peaks and Jewels -->
-    <!-- Center Peak -->
-    <path d="M 250,38 L 244,68 Q 250,72 256,68 Z" fill="url(#tiaraSilver)" stroke-width="1.5"/>
-    <circle cx="250" cy="34" r="3.5" fill="url(#tiaraSilver)"/>
-    <circle cx="250" cy="48" r="2" fill="#ffffff"/>
-
-    <!-- Left Peak 1 -->
-    <path d="M 236,46 L 232,70 Q 237,73 242,70 Z" fill="url(#tiaraSilver)" stroke-width="1.2"/>
-    <circle cx="236" cy="42" r="2.8" fill="url(#tiaraSilver)"/>
-
-    <!-- Right Peak 1 -->
-    <path d="M 264,46 L 258,70 Q 263,73 268,70 Z" fill="url(#tiaraSilver)" stroke-width="1.2"/>
-    <circle cx="264" cy="42" r="2.8" fill="url(#tiaraSilver)"/>
-
-    <!-- Left Outer Peak -->
-    <path d="M 224,56 L 222,74 Q 226,76 230,74 Z" fill="url(#tiaraSilver)" stroke-width="1"/>
-    <circle cx="224" cy="53" r="2.2" fill="url(#tiaraSilver)"/>
-
-    <!-- Right Outer Peak -->
-    <path d="M 276,56 L 270,74 Q 274,76 278,74 Z" fill="url(#tiaraSilver)" stroke-width="1"/>
-    <circle cx="276" cy="53" r="2.2" fill="url(#tiaraSilver)"/>
-
-    <!-- Intricate Tiara Filigree Webbing -->
-    <path d="M 228,70 Q 236,58 244,68" stroke-width="1.4"/>
-    <path d="M 272,70 Q 264,58 256,68" stroke-width="1.4"/>
-    <path d="M 240,65 Q 250,54 260,65" stroke-width="1.6"/>
+  <!-- Central Latin Cross -->
+  <g stroke="url(#goldFlourish)" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="120" y1="10" x2="120" y2="82" stroke-width="2.4" />
+    <line x1="94" y1="34" x2="146" y2="34" stroke-width="2.4" />
+    <!-- Subtle inner fine glow lines -->
+    <line x1="120" y1="16" x2="120" y2="76" stroke="#fff9eb" stroke-width="0.6" opacity="0.7" />
+    <line x1="100" y1="34" x2="140" y2="34" stroke="#fff9eb" stroke-width="0.6" opacity="0.7" />
+    <!-- Trefoil / Flared tips -->
+    <circle cx="120" cy="9" r="2.2" fill="url(#goldFlourish)" stroke="none" />
+    <circle cx="93" cy="34" r="2.0" fill="url(#goldFlourish)" stroke="none" />
+    <circle cx="147" cy="34" r="2.0" fill="url(#goldFlourish)" stroke="none" />
+    <circle cx="120" cy="83" r="2.2" fill="url(#goldFlourish)" stroke="none" />
   </g>
+
+  <!-- Subtle halo rays behind cross intersection -->
+  <g stroke="url(#silverLeaf)" stroke-width="0.9" stroke-linecap="round" opacity="0.7">
+    <line x1="111" y1="25" x2="103" y2="17" />
+    <line x1="129" y1="25" x2="137" y2="17" />
+    <line x1="111" y1="43" x2="103" y2="51" />
+    <line x1="129" y1="43" x2="137" y2="51" />
+  </g>
+
+  <!-- Left olive / eucalyptus branch -->
+  <path d="M108 66 C86 66, 62 56, 32 48" stroke="#859a88" stroke-width="1.2" stroke-linecap="round" fill="none" />
+  <path d="M88 62 C82 54, 73 51, 66 54 C71 61, 80 64, 88 62 Z" fill="#9eb0a0" opacity="0.72" />
+  <path d="M74 58 C70 49, 61 46, 53 48 C58 56, 66 60, 74 58 Z" fill="#819684" opacity="0.62" />
+  <path d="M58 53 C52 46, 44 45, 38 48 C43 54, 51 56, 58 53 Z" fill="url(#silverLeaf)" opacity="0.75" />
+  <path d="M78 60 C72 68, 63 70, 56 66 C63 60, 71 58, 78 60 Z" fill="#9eb0a0" opacity="0.58" />
+  <path d="M54 53 C47 60, 38 61, 32 57 C39 51, 47 50, 54 53 Z" fill="#819684" opacity="0.52" />
+  <circle cx="29" cy="47" r="1.6" fill="url(#goldFlourish)" />
+  <circle cx="96" cy="65" r="1.4" fill="url(#silverLeaf)" />
+
+  <!-- Right olive / eucalyptus branch (mirrored) -->
+  <path d="M132 66 C154 66, 178 56, 208 48" stroke="#859a88" stroke-width="1.2" stroke-linecap="round" fill="none" />
+  <path d="M152 62 C158 54, 167 51, 174 54 C169 61, 160 64, 152 62 Z" fill="#9eb0a0" opacity="0.72" />
+  <path d="M166 58 C170 49, 179 46, 187 48 C182 56, 174 60, 166 58 Z" fill="#819684" opacity="0.62" />
+  <path d="M182 53 C188 46, 196 45, 202 48 C197 54, 189 56, 182 53 Z" fill="url(#silverLeaf)" opacity="0.75" />
+  <path d="M162 60 C168 68, 177 70, 184 66 C177 60, 169 58, 162 60 Z" fill="#9eb0a0" opacity="0.58" />
+  <path d="M186 53 C193 60, 202 61, 208 57 C201 51, 193 50, 186 53 Z" fill="#819684" opacity="0.52" />
+  <circle cx="211" cy="47" r="1.6" fill="url(#goldFlourish)" />
+  <circle cx="144" cy="65" r="1.4" fill="url(#silverLeaf)" />
+
+  <!-- Subtle bottom gold diamond accent -->
+  <path d="M120 88 L122.6 90.6 L120 93.2 L117.4 90.6 Z" fill="url(#goldFlourish)" opacity="0.85" />
 </svg>

@@ -1,36 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 36" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 44" fill="none">
   <defs>
-    <linearGradient id="pearlGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#aa8022" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#d4af37"/>
-      <stop offset="50%" stop-color="#fff5d1"/>
-      <stop offset="75%" stop-color="#d4af37"/>
-      <stop offset="100%" stop-color="#aa8022" stop-opacity="0"/>
+    <linearGradient id="divGold" gradientUnits="userSpaceOnUse" x1="18" y1="22" x2="342" y2="22">
+      <stop offset="0%" stop-color="#c9a557" stop-opacity="0" />
+      <stop offset="28%" stop-color="#c9a557" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#e5cb89" stop-opacity="1" />
+      <stop offset="72%" stop-color="#b49248" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#c9a557" stop-opacity="0" />
     </linearGradient>
-    <filter id="pearlShadow" x="-5%" y="-20%" width="110%" height="140%">
-      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#1e4670" flood-opacity="0.18"/>
-    </filter>
+    <linearGradient id="divSilver" gradientUnits="userSpaceOnUse" x1="56" y1="26" x2="304" y2="26">
+      <stop offset="0%" stop-color="#aeb9c1" stop-opacity="0" />
+      <stop offset="50%" stop-color="#aeb9c1" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#aeb9c1" stop-opacity="0" />
+    </linearGradient>
   </defs>
 
-  <g filter="url(#pearlShadow)">
-    <line x1="30" y1="18" x2="215" y2="18" stroke="url(#pearlGold)" stroke-width="1.2" stroke-linecap="round"/>
-    <line x1="285" y1="18" x2="470" y2="18" stroke="url(#pearlGold)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="18" y1="22" x2="152" y2="22" stroke="url(#divGold)" stroke-width="1" />
+  <line x1="208" y1="22" x2="342" y2="22" stroke="url(#divGold)" stroke-width="1" />
+  <line x1="56" y1="26" x2="148" y2="26" stroke="url(#divSilver)" stroke-width="0.6" />
+  <line x1="212" y1="26" x2="304" y2="26" stroke="url(#divSilver)" stroke-width="0.6" />
 
-    <!-- Left Graduated Pearl Drops -->
-    <circle cx="218" cy="18" r="1.6" fill="#fdfbf7" stroke="#d4af37" stroke-width="0.8"/>
-    <circle cx="225" cy="18" r="2.2" fill="#fdfbf7" stroke="#d4af37" stroke-width="0.8"/>
-    <circle cx="233" cy="18" r="2.8" fill="#fdfbf7" stroke="#d4af37" stroke-width="0.8"/>
-    <circle cx="241" cy="18" r="3.2" fill="#fdfbf7" stroke="#d4af37" stroke-width="0.8"/>
+  <!-- Small sage leaves flanking center -->
+  <path d="M164 22 C156 15, 148 15, 143 20 C149 24, 158 25, 164 22 Z" fill="#8ea391" opacity="0.75" />
+  <path d="M196 22 C204 15, 212 15, 217 20 C211 24, 202 25, 196 22 Z" fill="#8ea391" opacity="0.75" />
+  <circle cx="136" cy="22" r="1.4" fill="#c9a557" opacity="0.7" />
+  <circle cx="224" cy="22" r="1.4" fill="#c9a557" opacity="0.7" />
 
-    <!-- Right Graduated Pearl Drops (Mirrored) -->
-    <circle cx="282" cy="18" r="1.6" fill="#fdfbf7" stroke="#d4af37" stroke-width="0.8"/>
-    <circle cx="275" cy="18" r="2.2" fill="#fdfbf7" stroke="#d4af37" stroke-width="0.8"/>
-    <circle cx="267" cy="18" r="2.8" fill="#fdfbf7" stroke="#d4af37" stroke-width="0.8"/>
-    <circle cx="259" cy="18" r="3.2" fill="#fdfbf7" stroke="#d4af37" stroke-width="0.8"/>
-
-    <!-- Center Radiant Diamond Starburst with Ruby Core -->
-    <path d="M 250 8 L 252.5 15.5 L 260 18 L 252.5 20.5 L 250 28 L 247.5 20.5 L 240 18 L 247.5 15.5 Z" fill="#d4af37"/>
-    <circle cx="250" cy="18" r="3.5" fill="#5b9bd5" stroke="#d4af37" stroke-width="0.8"/>
-    <circle cx="249" cy="17" r="0.9" fill="#ffffff"/>
-  </g>
+  <!-- Center tiny cross -->
+  <line x1="180" y1="8" x2="180" y2="36" stroke="#b9964b" stroke-width="1.6" stroke-linecap="round" />
+  <line x1="170" y1="18" x2="190" y2="18" stroke="#b9964b" stroke-width="1.6" stroke-linecap="round" />
+  <circle cx="180" cy="18" r="1.4" fill="#fffaf0" />
 </svg>

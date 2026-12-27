@@ -1,22 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Disenos Luna//Yatziri Zamudio Quinceanera//EN
+PRODID:-//Disenos Luna//Emilio y Paloma Castaneda Primera Comunion//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:yatziri-zamudio-quinceanera-20271218@disenosluna.com
-DTSTAMP:20261217T235000Z
-DTSTART:20271218T210000Z
-DTEND:20271219T083000Z
-SUMMARY:Yatziri Zamudio's Winter Wonderland Quinceañera
-DESCRIPTION:Join us to celebrate Yatziri Zamudio's Winter Wonderland Quinceañera! Ceremony at St. Michael Catholic Church & Reception at Cypress Venue (15301 FM 529, Suite 200, Houston, TX 77095). Mass at 4:00 PM, followed by reception, dinner, traditional waltzes, party, and live banda until 2:30 AM.
-LOCATION:Cypress Venue, 15301 FM 529, Suite 200, Houston, TX 77095
+UID:emilio-paloma-castaneda-primera-comunion-20270515@disenosluna.com
+DTSTAMP:20261226T180000Z
+DTSTART:20270515T170000Z
+DTEND:20270515T230000Z
+SUMMARY:Primera Comunión — Emilio y Paloma Castañeda
+DESCRIPTION:Acompáñanos a celebrar la Primera Comunión de Emilio y Paloma Castañeda. Misa en St. Pius V Parish (1919 S Ashland Ave, Chicago, IL 60608) a las 12:00 PM, seguida de recepción en Lacuna Lofts (2150 S Canalport Ave, Chicago, IL 60608) a las 2:30 PM.
+LOCATION:St. Pius V Parish, 1919 S Ashland Ave, Chicago, IL 60608
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 SEQUENCE:0
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Yatziri Zamudio's Winter Wonderland Quinceañera today!
+DESCRIPTION:¡Hoy es la Primera Comunión de Emilio y Paloma Castañeda!
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
