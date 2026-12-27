@@ -7742,19 +7742,21 @@ body:not(.site-entered) {
   flex: 1 1 0 !important;
   min-width: 0 !important;
   width: auto !important;
-  align-items: flex-start !important;
-  text-align: left !important;
+  align-items: center !important;
+  text-align: center !important;
+  padding-left: 0 !important;
 }
 
 .venue-section .venue-copy .venue-badge {
-  padding: 0.04em 0.1em 0.06em 0 !important;
+  padding: 0.04em 0.12em 0.06em !important;
   margin-bottom: 0.08rem !important;
   font-size: clamp(1.85rem, 6.2vw, 2.3rem) !important;
+  text-align: center !important;
 }
 
 .venue-section .venue-copy .venue-title,
 .venue-section .venue-stage-reception .venue-copy .venue-title {
-  text-align: left !important;
+  text-align: center !important;
   font-size: clamp(0.92rem, 3.6vw, 1.12rem) !important;
   line-height: 1.2 !important;
   margin: 0.1rem 0 0.28rem !important;
@@ -7762,37 +7764,28 @@ body:not(.site-entered) {
 
 .venue-section .venue-copy .venue-address,
 .venue-section .venue-stage-reception .venue-copy .venue-address {
-  text-align: left !important;
+  text-align: center !important;
   font-size: clamp(0.64rem, 2.45vw, 0.72rem) !important;
   line-height: 1.38 !important;
   margin-bottom: 0.42rem !important;
 }
 
 .venue-section .venue-copy .venue-time-tag {
-  justify-content: flex-start !important;
-  text-align: left !important;
-  align-self: flex-start !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
+  justify-content: center !important;
+  text-align: center !important;
+  align-self: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
   font-size: clamp(0.62rem, 2.4vw, 0.70rem) !important;
 }
 
 .venue-section .venue-copy .venue-elegant-map-btn {
-  align-self: flex-start !important;
+  align-self: center !important;
   margin-top: 0.65rem !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
   padding: 0.45rem 0.85rem !important;
   font-size: 0.66rem !important;
-}
-
-.venue-section .floral-edge-swag.edge-left {
-  left: -36px !important;
-  opacity: 0.6 !important;
-}
-
-.venue-section .venue-copy {
-  padding-left: 0.25rem !important;
 }
 
 @media (max-width: 480px) {
