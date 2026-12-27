@@ -7642,3 +7642,60 @@ body:not(.site-entered) {
     max-width: 238px !important;
   }
 }
+
+
+/* ── Unified watercolor gold florals sizing tweaks ── */
+.hero-editorial-frame {
+  margin-bottom: 5.2rem !important;
+}
+
+.hero-floral-anchor {
+  bottom: -66px !important;
+  width: 96% !important;
+  max-width: 318px !important;
+}
+
+.floral-edge-swag {
+  width: clamp(46px, 12.5vw, 66px) !important;
+}
+
+.floral-edge-swag.edge-left {
+  left: -20px !important;
+}
+
+.floral-edge-swag.edge-right {
+  right: -20px !important;
+}
+
+.floral-edge-swag.hero-edge-right {
+  right: calc(-1.2rem - 20px) !important;
+}
+
+.floral-edge-swag.hero-edge-left {
+  left: calc(-1.2rem - 28px) !important;
+  top: 106% !important;
+}
+
+@media (min-width: 601px) {
+  .floral-edge-swag.hero-edge-right {
+    right: calc(-2.2rem - 24px) !important;
+  }
+  .floral-edge-swag.hero-edge-left {
+    left: calc(-2.2rem - 24px) !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-editorial-frame {
+    margin-bottom: 4.8rem !important;
+  }
+  .hero-floral-anchor {
+    bottom: -56px !important;
+    width: 102% !important;
+    max-width: 280px !important;
+  }
+}
+
+.floral-divider-img:not(.svg-divider) {
+  max-width: min(300px, 84%) !important;
+}
