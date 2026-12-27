@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
       'card-quince': 'XV Años',
       'invite-parents': 'HÉCTOR PINEDA &amp; SONIA GUZMÁN',
       'invite-preamble': 'CORDIALLY INVITES YOU TO CELEBRATE THE',
-      'invite-quince': 'Quinceañera',
+      'invite-quince': 'XV Años',
       'invite-daughter': 'OF THEIR BELOVED DAUGHTER',
       'invite-celebrant': 'Aranza<br>Pineda',
       'invite-date-month': 'JUL',
