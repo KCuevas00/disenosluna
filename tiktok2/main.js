@@ -493,13 +493,26 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  const SONG_START_OFFSET = 11.4; // Drum & bass drop measured on Amor — Emmanuel Cortés
+
+  function seekToSongStart() {
+    if (!bgAudio) return;
+    if (bgAudio.currentTime < SONG_START_OFFSET - 0.3) {
+      try {
+        bgAudio.currentTime = SONG_START_OFFSET;
+      } catch (e) {}
+    }
+  }
+
   function playAudio() {
     if (!bgAudio) return;
     bgAudio.volume = 0.85;
+    seekToSongStart();
     const playPromise = bgAudio.play();
     if (playPromise !== undefined) {
       playPromise
         .then(() => {
+          seekToSongStart();
           updatePlayState(true);
         })
         .catch((err) => {
@@ -516,12 +529,13 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   if (bgAudio) {
+    bgAudio.addEventListener('loadedmetadata', seekToSongStart, { once: true });
     bgAudio.addEventListener('play', () => updatePlayState(true));
     bgAudio.addEventListener('playing', () => updatePlayState(true));
     bgAudio.addEventListener('pause', () => updatePlayState(false));
     bgAudio.addEventListener('ended', () => {
       try {
-        bgAudio.currentTime = 0;
+        bgAudio.currentTime = SONG_START_OFFSET;
         bgAudio.play().catch(() => {});
       } catch (e) {}
       updatePlayState(false);
